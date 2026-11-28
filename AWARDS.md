@@ -17,12 +17,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
-| Willie Mays | San Francisco Giants | 64.0 | 37 | 14 | 12 | 4 |
+| Willie Mays | San Francisco Giants | 64.0 | 38 | 14 | 12 | 4 |
 | Josh Donaldson | Toronto Blue Jays | 61.0 | 32 | 11 | 16 | 4 |
 | Mickey Cochrane | Philadelphia Athletics | 60.0 | 35 | 13 | 9 | 5 |
 | Ozzie Smith | St. Louis Cardinals | 59.5 | 30 | 10 | 14 | 0 |
+| Barry Bonds | San Francisco Giants | 59.0 | 32 | 9 | 12 | 4 |
 | Honus Wagner | Pittsburgh Pirates | 59.0 | 34 | 14 | 10 | 2 |
-| Shohei Ohtani | Los Angeles Angels | 58.0 | 31 | 13 | 8 | 3 |
 
 ## Cy Young
 
@@ -37,11 +37,11 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Carl Hubbell | San Francisco Giants | 38.8 | 23.0 | 3 | 14 | 1 |
 | Roger Clemens | Boston Red Sox | 38.3 | 24.0 | 2 | 34 | 6 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
+| Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
 | Bob Gibson | St. Louis Cardinals | 33.5 | 24.1 | 2 | 19 | 4 |
 | Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
 | Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
-| Don Drysdale | Los Angeles Dodgers | 31.0 | 17.0 | 2 | 13 | 0 |
 | Tommy Bridges | Detroit Tigers | 29.5 | 17.0 | 2 | 16 | 1 |
 | Pedro Martinez | Montreal Expos | 28.5 | 24.0 | 2 | 26 | 9 |
 | Curt Schilling | Philadelphia Phillies | 28.4 | 16.0 | 2 | 15 | 2 |
