@@ -13,16 +13,16 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
+| Willie Mays | San Francisco Giants | 70.0 | 42 | 15 | 13 | 5 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
-| Willie Mays | San Francisco Giants | 64.0 | 38 | 14 | 12 | 4 |
-| Barry Bonds | San Francisco Giants | 62.0 | 34 | 9 | 13 | 4 |
-| Shohei Ohtani | Los Angeles Dodgers | 62.0 | 34 | 10 | 15 | 7 |
+| Shohei Ohtani | Los Angeles Dodgers | 63.5 | 35 | 10 | 15 | 7 |
+| Duke Snider | Los Angeles Dodgers | 63.0 | 34 | 12 | 12 | 4 |
+| Barry Bonds | San Francisco Giants | 62.5 | 34 | 9 | 13 | 4 |
+| Zack Wheat | Los Angeles Dodgers | 62.0 | 39 | 11 | 10 | 4 |
 | Josh Donaldson | Toronto Blue Jays | 61.0 | 32 | 11 | 16 | 4 |
-| Mickey Cochrane | Philadelphia Athletics | 60.0 | 35 | 13 | 9 | 5 |
-| Ozzie Smith | St. Louis Cardinals | 59.5 | 30 | 10 | 14 | 0 |
 
 ## Cy Young
 
@@ -58,11 +58,11 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Jonathan Papelbon | Boston Red Sox | 28.3 | 2 | 7.1 | 9 | 0 |
-| Robb Nen | San Francisco Giants | 27.9 | 3 | 6.0 | 6 | 1 |
 | Willie Hernandez | Detroit Tigers | 27.9 | 2 | 10.0 | 6 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
 | Lee Smith | Chicago Cubs | 26.8 | 3 | 6.0 | 7 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 26.7 | 2 | 10.0 | 3 | 3 |
+| Kenley Jansen | Los Angeles Dodgers | 26.5 | 1 | 9.2 | 13 | 2 |
 | Dennis Eckersley | Oakland Athletics | 26.3 | 3 | 5.1 | 9 | 2 |
 | Emmanuel Clase | Cleveland Guardians | 26.2 | 1 | 9.0 | 8 | 0 |
 | Clem Labine | Los Angeles Dodgers | 25.9 | 1 | 10.2 | 14 | 4 |
