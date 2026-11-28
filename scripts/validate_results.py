@@ -734,7 +734,9 @@ def documents(check: Check) -> None:
     # Hubbell ERA pin reset 2026-11-26 for W3-02 Game 2: his first earned
     # run of the tournament (1 ER in the 10-inning complete game, 30 outs)
     # moves the pin 0.00 to 0.39 (69 outs, 1 ER in the tournament).
-    check.expect("| Carl Hubbell | San Francisco Giants | 0.39 |" in leaders_text, "Hubbell ERA is 0.39")
+    # Hubbell ERA pin reset 2026-11-28 for W3-02 Game 7: 5 ER in 8.1 IP
+    # (25 outs) moves the pin 0.39 to 1.72 (94 outs, 6 ER in the tournament).
+    check.expect("| Carl Hubbell | San Francisco Giants | 1.72 |" in leaders_text, "Hubbell ERA is 1.72")
     check.expect("TODO for Joe" in (ROOT / "ROSTERS.md").read_text(encoding="utf-8"), "roster stubs")
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     script = (ROOT / "js" / "bracket.js").read_text(encoding="utf-8")
