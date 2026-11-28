@@ -17,10 +17,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
+| Willie Mays | San Francisco Giants | 64.0 | 37 | 14 | 12 | 4 |
 | Josh Donaldson | Toronto Blue Jays | 61.0 | 32 | 11 | 16 | 4 |
 | Mickey Cochrane | Philadelphia Athletics | 60.0 | 35 | 13 | 9 | 5 |
 | Ozzie Smith | St. Louis Cardinals | 59.5 | 30 | 10 | 14 | 0 |
-| Willie Mays | San Francisco Giants | 59.5 | 35 | 13 | 10 | 4 |
 | Honus Wagner | Pittsburgh Pirates | 59.0 | 34 | 14 | 10 | 2 |
 | Shohei Ohtani | Los Angeles Angels | 58.0 | 31 | 13 | 8 | 3 |
 
@@ -39,9 +39,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
 | Bob Gibson | St. Louis Cardinals | 33.5 | 24.1 | 2 | 19 | 4 |
+| Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
 | Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
 | Don Drysdale | Los Angeles Dodgers | 31.0 | 17.0 | 2 | 13 | 0 |
-| Dazzy Vance | Los Angeles Dodgers | 30.9 | 20.2 | 2 | 17 | 3 |
 | Tommy Bridges | Detroit Tigers | 29.5 | 17.0 | 2 | 16 | 1 |
 | Pedro Martinez | Montreal Expos | 28.5 | 24.0 | 2 | 26 | 9 |
 | Curt Schilling | Philadelphia Phillies | 28.4 | 16.0 | 2 | 15 | 2 |
@@ -58,12 +58,12 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Jonathan Papelbon | Boston Red Sox | 28.3 | 2 | 7.1 | 9 | 0 |
+| Robb Nen | San Francisco Giants | 27.9 | 3 | 6.0 | 6 | 1 |
 | Willie Hernandez | Detroit Tigers | 27.9 | 2 | 10.0 | 6 | 3 |
 | Lee Smith | Chicago Cubs | 26.8 | 3 | 6.0 | 7 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 26.7 | 2 | 10.0 | 3 | 3 |
 | Dennis Eckersley | Oakland Athletics | 26.3 | 3 | 5.1 | 9 | 2 |
 | Emmanuel Clase | Cleveland Guardians | 26.2 | 1 | 9.0 | 8 | 0 |
+| Clem Labine | Los Angeles Dodgers | 25.9 | 1 | 10.2 | 14 | 4 |
 | Francisco Rodríguez | Los Angeles Angels | 25.8 | 2 | 7.1 | 14 | 3 |
 | Pete Fairbanks | Tampa Bay Rays | 25.0 | 2 | 8.1 | 7 | 3 |
-| Jeff Zimmerman | Texas Rangers | 24.6 | 1 | 11.1 | 11 | 5 |
-| Mike Marshall | Los Angeles Dodgers | 24.5 | 3 | 4.1 | 2 | 0 |
