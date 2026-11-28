@@ -18,11 +18,11 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
 | Willie Mays | San Francisco Giants | 64.0 | 38 | 14 | 12 | 4 |
+| Barry Bonds | San Francisco Giants | 62.0 | 34 | 9 | 13 | 4 |
+| Shohei Ohtani | Los Angeles Dodgers | 62.0 | 34 | 10 | 15 | 7 |
 | Josh Donaldson | Toronto Blue Jays | 61.0 | 32 | 11 | 16 | 4 |
 | Mickey Cochrane | Philadelphia Athletics | 60.0 | 35 | 13 | 9 | 5 |
 | Ozzie Smith | St. Louis Cardinals | 59.5 | 30 | 10 | 14 | 0 |
-| Barry Bonds | San Francisco Giants | 59.0 | 32 | 9 | 12 | 4 |
-| Honus Wagner | Pittsburgh Pirates | 59.0 | 34 | 14 | 10 | 2 |
 
 ## Cy Young
 
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jonathan Papelbon | Boston Red Sox | 28.3 | 2 | 7.1 | 9 | 0 |
 | Robb Nen | San Francisco Giants | 27.9 | 3 | 6.0 | 6 | 1 |
 | Willie Hernandez | Detroit Tigers | 27.9 | 2 | 10.0 | 6 | 3 |
+| Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
 | Lee Smith | Chicago Cubs | 26.8 | 3 | 6.0 | 7 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 26.7 | 2 | 10.0 | 3 | 3 |
 | Dennis Eckersley | Oakland Athletics | 26.3 | 3 | 5.1 | 9 | 2 |
 | Emmanuel Clase | Cleveland Guardians | 26.2 | 1 | 9.0 | 8 | 0 |
 | Clem Labine | Los Angeles Dodgers | 25.9 | 1 | 10.2 | 14 | 4 |
 | Francisco Rodríguez | Los Angeles Angels | 25.8 | 2 | 7.1 | 14 | 3 |
-| Pete Fairbanks | Tampa Bay Rays | 25.0 | 2 | 8.1 | 7 | 3 |
