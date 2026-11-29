@@ -816,15 +816,15 @@ These names are not on the active roster.
 
 ### Lineup slots that have batted
 
-- Slot 1: Pete Rose (`rosepe01`) in R1-09-G1 (same starter in 11 later games)
-- Slot 2: Joe Morgan (`morgajo02`) in R1-09-G1 (same starter in 11 later games)
-- Slot 3: Frank Robinson (`robinfr02`) in R1-09-G1 (same starter in 11 later games)
-- Slot 4: Johnny Bench (`benchjo01`) in R1-09-G1 (same starter in 11 later games)
-- Slot 5: Joey Votto (`vottojo01`) in R1-09-G1 (same starter in 11 later games)
-- Slot 6: George Foster (`fostege01`) in R1-09-G1; George Foster (`fostege01`) in R1-09-G2; George Foster (`fostege01`) in R1-09-G3; Vada Pinson (`pinsova01`) in R1-09-G4; Vada Pinson (`pinsova01`) in R1-09-G5; Vada Pinson (`pinsova01`) in R1-09-G6; Ted Kluszewski (`kluszte01`) in R1-09-G7; George Foster (`fostege01`) in W2-08-G1; George Foster (`fostege01`) in W2-08-G2; George Foster (`fostege01`) in W2-08-G3; George Foster (`fostege01`) in W2-08-G4; George Foster (`fostege01`) in W2-08-G5
-- Slot 7: Tony Perez (`perezto01`) in R1-09-G1; Tony Perez (`perezto01`) in R1-09-G2; Tony Perez (`perezto01`) in R1-09-G3; Tony Perez (`perezto01`) in R1-09-G4; Tony Perez (`perezto01`) in R1-09-G5; Tony Perez (`perezto01`) in R1-09-G6; George Foster (`fostege01`) in R1-09-G7; Tony Perez (`perezto01`) in W2-08-G1; Tony Perez (`perezto01`) in W2-08-G2; Tony Perez (`perezto01`) in W2-08-G3; Tony Perez (`perezto01`) in W2-08-G4; Tony Perez (`perezto01`) in W2-08-G5
-- Slot 8: Eric Davis (`daviser01`) in R1-09-G1 (same starter in 11 later games)
-- Slot 9: Barry Larkin (`larkiba01`) in R1-09-G1 (same starter in 11 later games)
+- Slot 1: Pete Rose (`rosepe01`) in R1-09-G1 (same starter in 12 later games)
+- Slot 2: Joe Morgan (`morgajo02`) in R1-09-G1 (same starter in 12 later games)
+- Slot 3: Frank Robinson (`robinfr02`) in R1-09-G1 (same starter in 12 later games)
+- Slot 4: Johnny Bench (`benchjo01`) in R1-09-G1 (same starter in 12 later games)
+- Slot 5: Joey Votto (`vottojo01`) in R1-09-G1 (same starter in 12 later games)
+- Slot 6: George Foster (`fostege01`) in R1-09-G1; George Foster (`fostege01`) in R1-09-G2; George Foster (`fostege01`) in R1-09-G3; Vada Pinson (`pinsova01`) in R1-09-G4; Vada Pinson (`pinsova01`) in R1-09-G5; Vada Pinson (`pinsova01`) in R1-09-G6; Ted Kluszewski (`kluszte01`) in R1-09-G7; George Foster (`fostege01`) in W2-08-G1; George Foster (`fostege01`) in W2-08-G2; George Foster (`fostege01`) in W2-08-G3; George Foster (`fostege01`) in W2-08-G4; George Foster (`fostege01`) in W2-08-G5; George Foster (`fostege01`) in L2-03-G1
+- Slot 7: Tony Perez (`perezto01`) in R1-09-G1; Tony Perez (`perezto01`) in R1-09-G2; Tony Perez (`perezto01`) in R1-09-G3; Tony Perez (`perezto01`) in R1-09-G4; Tony Perez (`perezto01`) in R1-09-G5; Tony Perez (`perezto01`) in R1-09-G6; George Foster (`fostege01`) in R1-09-G7; Tony Perez (`perezto01`) in W2-08-G1; Tony Perez (`perezto01`) in W2-08-G2; Tony Perez (`perezto01`) in W2-08-G3; Tony Perez (`perezto01`) in W2-08-G4; Tony Perez (`perezto01`) in W2-08-G5; Tony Perez (`perezto01`) in L2-03-G1
+- Slot 8: Eric Davis (`daviser01`) in R1-09-G1 (same starter in 12 later games)
+- Slot 9: Barry Larkin (`larkiba01`) in R1-09-G1 (same starter in 12 later games)
 
 ### Substitutes who have batted
 
@@ -846,6 +846,7 @@ These names are not on the active roster.
 - Jose Rijo (`rijojo01`) started W2-08-G3
 - Dolf Luque (`luquedo01`) started W2-08-G4
 - Jim Maloney (`malonji01`) started W2-08-G5
+- Noodles Hahn (`hahnno01`) started L2-03-G1
 
 ### Relievers who have appeared
 
@@ -2493,21 +2494,22 @@ No personnel, batting-order, rotation, bench or bullpen changes were authorized:
 
 ### Lineup slots that have batted
 
-- Slot 1: Fernando Tatis Jr. (`tatisfe02`) in R1-07-G1 (same starter in 10 later games)
-- Slot 2: Tony Gwynn (`gwynnto01`) in R1-07-G1 (same starter in 10 later games)
-- Slot 3: Dave Winfield (`winfida01`) in R1-07-G1 (same starter in 10 later games)
-- Slot 4: Ken Caminiti (`caminke01`) in R1-07-G1; Ken Caminiti (`caminke01`) in R1-07-G2; Ken Caminiti (`caminke01`) in R1-07-G3; Gary Sheffield (`sheffga01`) in R1-07-G4; Ken Caminiti (`caminke01`) in L1-07-G1; Ken Caminiti (`caminke01`) in L1-07-G2; Ken Caminiti (`caminke01`) in L1-07-G3; Ken Caminiti (`caminke01`) in L1-07-G4; Ken Caminiti (`caminke01`) in L1-07-G5; Ken Caminiti (`caminke01`) in L1-07-G6; Ken Caminiti (`caminke01`) in L1-07-G7
-- Slot 5: Adrian Gonzalez (`gonzaad01`) in R1-07-G1; Adrian Gonzalez (`gonzaad01`) in R1-07-G2; Adrian Gonzalez (`gonzaad01`) in R1-07-G3; Adrian Gonzalez (`gonzaad01`) in R1-07-G4; Adrian Gonzalez (`gonzaad01`) in L1-07-G1; Adrian Gonzalez (`gonzaad01`) in L1-07-G2; Adrian Gonzalez (`gonzaad01`) in L1-07-G3; Adrian Gonzalez (`gonzaad01`) in L1-07-G4; Adrian Gonzalez (`gonzaad01`) in L1-07-G5; Adrian Gonzalez (`gonzaad01`) in L1-07-G6; Gary Sheffield (`sheffga01`) in L1-07-G7
-- Slot 6: Manny Machado (`machama01`) in R1-07-G1 (same starter in 10 later games)
-- Slot 7: Gene Tenace (`tenacge01`) in R1-07-G1; Gene Tenace (`tenacge01`) in R1-07-G2; Gene Tenace (`tenacge01`) in R1-07-G3; Benito Santiago (`santibe01`) in R1-07-G4; Gene Tenace (`tenacge01`) in L1-07-G1; Gene Tenace (`tenacge01`) in L1-07-G2; Gene Tenace (`tenacge01`) in L1-07-G3; Gene Tenace (`tenacge01`) in L1-07-G4; Gene Tenace (`tenacge01`) in L1-07-G5; Gene Tenace (`tenacge01`) in L1-07-G6; Gene Tenace (`tenacge01`) in L1-07-G7
-- Slot 8: Steve Finley (`finlest01`) in R1-07-G1 (same starter in 10 later games)
-- Slot 9: Mark Loretta (`loretma01`) in R1-07-G1 (same starter in 10 later games)
+- Slot 1: Fernando Tatis Jr. (`tatisfe02`) in R1-07-G1 (same starter in 11 later games)
+- Slot 2: Tony Gwynn (`gwynnto01`) in R1-07-G1 (same starter in 11 later games)
+- Slot 3: Dave Winfield (`winfida01`) in R1-07-G1 (same starter in 11 later games)
+- Slot 4: Ken Caminiti (`caminke01`) in R1-07-G1; Ken Caminiti (`caminke01`) in R1-07-G2; Ken Caminiti (`caminke01`) in R1-07-G3; Gary Sheffield (`sheffga01`) in R1-07-G4; Ken Caminiti (`caminke01`) in L1-07-G1; Ken Caminiti (`caminke01`) in L1-07-G2; Ken Caminiti (`caminke01`) in L1-07-G3; Ken Caminiti (`caminke01`) in L1-07-G4; Ken Caminiti (`caminke01`) in L1-07-G5; Ken Caminiti (`caminke01`) in L1-07-G6; Ken Caminiti (`caminke01`) in L1-07-G7; Ken Caminiti (`caminke01`) in L2-03-G1
+- Slot 5: Adrian Gonzalez (`gonzaad01`) in R1-07-G1; Adrian Gonzalez (`gonzaad01`) in R1-07-G2; Adrian Gonzalez (`gonzaad01`) in R1-07-G3; Adrian Gonzalez (`gonzaad01`) in R1-07-G4; Adrian Gonzalez (`gonzaad01`) in L1-07-G1; Adrian Gonzalez (`gonzaad01`) in L1-07-G2; Adrian Gonzalez (`gonzaad01`) in L1-07-G3; Adrian Gonzalez (`gonzaad01`) in L1-07-G4; Adrian Gonzalez (`gonzaad01`) in L1-07-G5; Adrian Gonzalez (`gonzaad01`) in L1-07-G6; Gary Sheffield (`sheffga01`) in L1-07-G7; Adrian Gonzalez (`gonzaad01`) in L2-03-G1
+- Slot 6: Manny Machado (`machama01`) in R1-07-G1 (same starter in 11 later games)
+- Slot 7: Gene Tenace (`tenacge01`) in R1-07-G1; Gene Tenace (`tenacge01`) in R1-07-G2; Gene Tenace (`tenacge01`) in R1-07-G3; Benito Santiago (`santibe01`) in R1-07-G4; Gene Tenace (`tenacge01`) in L1-07-G1; Gene Tenace (`tenacge01`) in L1-07-G2; Gene Tenace (`tenacge01`) in L1-07-G3; Gene Tenace (`tenacge01`) in L1-07-G4; Gene Tenace (`tenacge01`) in L1-07-G5; Gene Tenace (`tenacge01`) in L1-07-G6; Gene Tenace (`tenacge01`) in L1-07-G7; Gene Tenace (`tenacge01`) in L2-03-G1
+- Slot 8: Steve Finley (`finlest01`) in R1-07-G1 (same starter in 11 later games)
+- Slot 9: Mark Loretta (`loretma01`) in R1-07-G1 (same starter in 11 later games)
 
 ### Substitutes who have batted
 
 - Brian Giles (`gilesbr02`), slot 10
 - Gary Sheffield (`sheffga01`), slot 10
 - Adrian Gonzalez (`gonzaad01`), slot 10
+- Benito Santiago (`santibe01`), slot 10
 
 ### Starts, in the order the games were played
 
@@ -2522,6 +2524,7 @@ No personnel, batting-order, rotation, bench or bullpen changes were authorized:
 - Eric Show (`shower01`) started L1-07-G5
 - Jake Peavy (`peavyja01`) started L1-07-G6
 - Randy Jones (`jonesra01`) started L1-07-G7
+- Jake Peavy (`peavyja01`) started L2-03-G1
 
 ### Relievers who have appeared
 
@@ -2533,6 +2536,7 @@ No personnel, batting-order, rotation, bench or bullpen changes were authorized:
 - Eric Show (`shower01`), first seen in R1-07-G3
 - Trevor Hoffman (`hoffmtr01`), first seen in R1-07-G4
 - Andy Ashby (`ashbyan01`), first seen in L1-07-G1
+- Ed Whitson (`whitsed01`), first seen in L2-03-G1
 
 ## 27. Montreal Expos (MON)
 
