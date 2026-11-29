@@ -22,7 +22,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Barry Bonds | San Francisco Giants | 64.5 | 35 | 10 | 13 | 4 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
 | Shohei Ohtani | Los Angeles Dodgers | 64.5 | 36 | 10 | 15 | 7 |
-| Josh Donaldson | Toronto Blue Jays | 61.0 | 32 | 11 | 16 | 4 |
+| Ken Caminiti | San Diego Padres | 62.0 | 37 | 9 | 15 | 6 |
 
 ## Cy Young
 
@@ -52,9 +52,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
+| Aroldis Chapman | Cincinnati Reds | 41.8 | 4 | 12.0 | 17 | 6 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Craig Kimbrel | Atlanta Braves | 39.1 | 5 | 6.0 | 9 | 1 |
-| Aroldis Chapman | Cincinnati Reds | 34.4 | 3 | 11.0 | 16 | 6 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
