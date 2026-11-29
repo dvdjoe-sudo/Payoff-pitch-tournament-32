@@ -15,6 +15,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
+| Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Duke Snider | Los Angeles Dodgers | 66.0 | 37 | 12 | 12 | 4 |
 | Zack Wheat | Los Angeles Dodgers | 66.0 | 42 | 11 | 11 | 4 |
@@ -22,7 +23,6 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Barry Bonds | San Francisco Giants | 64.5 | 35 | 10 | 13 | 4 |
 | Bill Freehan | Detroit Tigers | 64.5 | 36 | 10 | 18 | 6 |
 | Shohei Ohtani | Los Angeles Dodgers | 64.5 | 36 | 10 | 15 | 7 |
-| Eric Davis | Cincinnati Reds | 62.5 | 30 | 13 | 15 | 5 |
 
 ## Cy Young
 
@@ -66,4 +66,4 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Ryan Helsley | St. Louis Cardinals | 26.7 | 2 | 10.0 | 3 | 3 |
 | Dennis Eckersley | Oakland Athletics | 26.3 | 3 | 5.1 | 9 | 2 |
 | Emmanuel Clase | Cleveland Guardians | 26.2 | 1 | 9.0 | 8 | 0 |
-| Francisco Rodríguez | Los Angeles Angels | 25.8 | 2 | 7.1 | 14 | 3 |
+| Clay Carroll | Cincinnati Reds | 26.2 | 1 | 10.1 | 5 | 1 |
