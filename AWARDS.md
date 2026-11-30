@@ -16,9 +16,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
 | Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
+| Honus Wagner | Pittsburgh Pirates | 68.0 | 39 | 17 | 11 | 3 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Duke Snider | Los Angeles Dodgers | 66.0 | 37 | 12 | 12 | 4 |
-| Honus Wagner | Pittsburgh Pirates | 66.0 | 38 | 16 | 11 | 3 |
 | Zack Wheat | Los Angeles Dodgers | 66.0 | 42 | 11 | 11 | 4 |
 | Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
 | Barry Bonds | San Francisco Giants | 64.5 | 35 | 10 | 13 | 4 |
@@ -55,10 +55,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Aroldis Chapman | Cincinnati Reds | 50.0 | 5 | 13.0 | 20 | 6 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Craig Kimbrel | Atlanta Braves | 39.1 | 5 | 6.0 | 9 | 1 |
-| Jonathan Papelbon | Boston Red Sox | 36.1 | 3 | 8.1 | 11 | 0 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
+| Jonathan Papelbon | Boston Red Sox | 30.7 | 3 | 9.0 | 13 | 5 |
 | Willie Hernandez | Detroit Tigers | 27.9 | 2 | 10.0 | 6 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
 | Clem Labine | Los Angeles Dodgers | 27.0 | 1 | 11.0 | 15 | 4 |

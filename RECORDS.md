@@ -30,6 +30,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Dizzy Dean (St. Louis Cardinals), R1-05-G2: 10 K in 6.0 IP.
 - Gaylord Perry (San Francisco Giants), W3-02-G4: 10 K in 9.0 IP.
 - Roger Clemens (Boston Red Sox), W3-03-G2: 10 K in 8.0 IP.
+- Cy Young (Boston Red Sox), W3-03-G3: 10 K in 8.0 IP.
 
 ## Games with 10 or more runs
 
@@ -74,3 +75,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - New York Yankees scored 15 against Cleveland Guardians in W3-01-G1.
 - Los Angeles Dodgers scored 13 against San Francisco Giants in W3-02-G1.
 - Cincinnati Reds scored 11 against San Diego Padres in L2-03-G1.
+- Pittsburgh Pirates scored 10 against Boston Red Sox in W3-03-G3.
