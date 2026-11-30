@@ -31,6 +31,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Gaylord Perry (San Francisco Giants), W3-02-G4: 10 K in 9.0 IP.
 - Roger Clemens (Boston Red Sox), W3-03-G2: 10 K in 8.0 IP.
 - Cy Young (Boston Red Sox), W3-03-G3: 10 K in 8.0 IP.
+- Lefty Grove (Boston Red Sox), W3-03-G5: 10 K in 8.0 IP.
 
 ## Games with 10 or more runs
 

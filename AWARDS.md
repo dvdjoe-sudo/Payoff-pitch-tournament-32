@@ -11,18 +11,18 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
+| Honus Wagner | Pittsburgh Pirates | 75.5 | 41 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
+| Ralph Kiner | Pittsburgh Pirates | 70.0 | 39 | 12 | 16 | 7 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
 | Nomar Garciaparra | Boston Red Sox | 69.0 | 39 | 10 | 18 | 5 |
 | Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
-| Honus Wagner | Pittsburgh Pirates | 68.0 | 39 | 17 | 11 | 3 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
+| Barry Bonds | Pittsburgh Pirates | 67.0 | 36 | 11 | 16 | 5 |
 | Duke Snider | Los Angeles Dodgers | 66.0 | 37 | 12 | 12 | 4 |
 | Zack Wheat | Los Angeles Dodgers | 66.0 | 42 | 11 | 11 | 4 |
-| Rogers Hornsby | St. Louis Cardinals | 65.5 | 35 | 13 | 12 | 3 |
-| Barry Bonds | Pittsburgh Pirates | 65.0 | 36 | 11 | 15 | 5 |
 
 ## Cy Young
 
@@ -59,6 +59,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
+| Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Willie Hernandez | Detroit Tigers | 27.9 | 2 | 10.0 | 6 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
 | Clem Labine | Los Angeles Dodgers | 27.0 | 1 | 11.0 | 15 | 4 |
@@ -66,4 +67,3 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Ryan Helsley | St. Louis Cardinals | 26.7 | 2 | 10.0 | 3 | 3 |
 | Dennis Eckersley | Oakland Athletics | 26.3 | 3 | 5.1 | 9 | 2 |
 | Emmanuel Clase | Cleveland Guardians | 26.2 | 1 | 9.0 | 8 | 0 |
-| Clay Carroll | Cincinnati Reds | 26.2 | 1 | 10.1 | 5 | 1 |
