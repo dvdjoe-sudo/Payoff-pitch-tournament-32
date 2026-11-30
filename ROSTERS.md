@@ -1551,15 +1551,20 @@ Joe Sambito moves to bullpen spot 5 and Dave Smith to spot 6, retaining their le
 
 ### Lineup slots that have batted
 
-- Slot 1: Craig Biggio (`biggicr01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 2: Yordan Alvarez (`alvaryo01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 3: Jeff Bagwell (`bagweje01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 4: José Altuve (`altuvjo01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 5: Lance Berkman (`berkmla01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 6: Alex Bregman (`bregmal01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 7: Carlos Correa (`correca01`) in R1-16-G1 (same starter in 8 later games)
-- Slot 8: José Cruz (`cruzjo01`) in R1-16-G1; José Cruz (`cruzjo01`) in R1-16-G2; José Cruz (`cruzjo01`) in R1-16-G3; Moisés Alou (`aloumo01`) in R1-16-G4; Moisés Alou (`aloumo01`) in R1-16-G5; José Cruz (`cruzjo01`) in W2-03-G1; José Cruz (`cruzjo01`) in W2-03-G2; José Cruz (`cruzjo01`) in W2-03-G3; Moisés Alou (`aloumo01`) in W2-03-G4
-- Slot 9: César Cedeño (`cedence01`) in R1-16-G1 (same starter in 8 later games)
+- Slot 1: Craig Biggio (`biggicr01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 2: Yordan Alvarez (`alvaryo01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 3: Jeff Bagwell (`bagweje01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 4: José Altuve (`altuvjo01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 5: Lance Berkman (`berkmla01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 6: Alex Bregman (`bregmal01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 7: Carlos Correa (`correca01`) in R1-16-G1 (same starter in 9 later games)
+- Slot 8: José Cruz (`cruzjo01`) in R1-16-G1; José Cruz (`cruzjo01`) in R1-16-G2; José Cruz (`cruzjo01`) in R1-16-G3; Moisés Alou (`aloumo01`) in R1-16-G4; Moisés Alou (`aloumo01`) in R1-16-G5; José Cruz (`cruzjo01`) in W2-03-G1; José Cruz (`cruzjo01`) in W2-03-G2; José Cruz (`cruzjo01`) in W2-03-G3; Moisés Alou (`aloumo01`) in W2-03-G4; José Cruz (`cruzjo01`) in L2-07-G1
+- Slot 9: César Cedeño (`cedence01`) in R1-16-G1 (same starter in 9 later games)
+
+### Substitutes who have batted
+
+- Moisés Alou (`aloumo01`), slot 10
+- George Springer (`springe01`), slot 11
 
 ### Starts, in the order the games were played
 
@@ -1572,6 +1577,7 @@ Joe Sambito moves to bullpen spot 5 and Dave Smith to spot 6, retaining their le
 - Roy Oswalt (`oswalro01`) started W2-03-G2
 - Mike Scott (`scottmi03`) started W2-03-G3
 - Nolan Ryan (`ryanno01`) started W2-03-G4
+- Justin Verlander (`verlaju01`) started L2-07-G1
 
 ### Relievers who have appeared
 
@@ -1834,15 +1840,15 @@ All previously created player cards and previously played games, scores, box sco
 
 ### Lineup slots that have batted
 
-- Slot 1: Ichiro Suzuki (`suzukic01`) in R1-14-G1 (same starter in 7 later games)
-- Slot 2: Alex Rodriguez (`rodrial01`) in R1-14-G1 (same starter in 7 later games)
-- Slot 3: Ken Griffey Jr. (`griffke02`) in R1-14-G1 (same starter in 7 later games)
-- Slot 4: Edgar Martínez (`martied01`) in R1-14-G1 (same starter in 7 later games)
-- Slot 5: Raúl Ibañez (`ibanera01`) in R1-14-G1; Raúl Ibañez (`ibanera01`) in R1-14-G2; Raúl Ibañez (`ibanera01`) in R1-14-G3; Raúl Ibañez (`ibanera01`) in R1-14-G4; Jay Buhner (`buhneja01`) in L1-04-G1; Jay Buhner (`buhneja01`) in L1-04-G2; Jay Buhner (`buhneja01`) in L1-04-G3; Jay Buhner (`buhneja01`) in L1-04-G4
-- Slot 6: Cal Raleigh (`raleica01`) in R1-14-G1 (same starter in 7 later games)
-- Slot 7: John Olerud (`olerujo01`) in R1-14-G1; John Olerud (`olerujo01`) in R1-14-G2; John Olerud (`olerujo01`) in R1-14-G3; John Olerud (`olerujo01`) in R1-14-G4; John Olerud (`olerujo01`) in L1-04-G1; John Olerud (`olerujo01`) in L1-04-G2; Alvin Davis (`davisal01`) in L1-04-G3; Alvin Davis (`davisal01`) in L1-04-G4
-- Slot 8: Bret Boone (`boonebr01`) in R1-14-G1 (same starter in 7 later games)
-- Slot 9: Kyle Seager (`seageky01`) in R1-14-G1; Kyle Seager (`seageky01`) in R1-14-G2; Kyle Seager (`seageky01`) in R1-14-G3; Kyle Seager (`seageky01`) in R1-14-G4; Kyle Seager (`seageky01`) in L1-04-G1; Kyle Seager (`seageky01`) in L1-04-G2; Adrián Beltré (`beltrad01`) in L1-04-G3; Adrián Beltré (`beltrad01`) in L1-04-G4
+- Slot 1: Ichiro Suzuki (`suzukic01`) in R1-14-G1 (same starter in 8 later games)
+- Slot 2: Alex Rodriguez (`rodrial01`) in R1-14-G1 (same starter in 8 later games)
+- Slot 3: Ken Griffey Jr. (`griffke02`) in R1-14-G1 (same starter in 8 later games)
+- Slot 4: Edgar Martínez (`martied01`) in R1-14-G1 (same starter in 8 later games)
+- Slot 5: Raúl Ibañez (`ibanera01`) in R1-14-G1; Raúl Ibañez (`ibanera01`) in R1-14-G2; Raúl Ibañez (`ibanera01`) in R1-14-G3; Raúl Ibañez (`ibanera01`) in R1-14-G4; Jay Buhner (`buhneja01`) in L1-04-G1; Jay Buhner (`buhneja01`) in L1-04-G2; Jay Buhner (`buhneja01`) in L1-04-G3; Jay Buhner (`buhneja01`) in L1-04-G4; Raúl Ibañez (`ibanera01`) in L2-07-G1
+- Slot 6: Cal Raleigh (`raleica01`) in R1-14-G1 (same starter in 8 later games)
+- Slot 7: John Olerud (`olerujo01`) in R1-14-G1; John Olerud (`olerujo01`) in R1-14-G2; John Olerud (`olerujo01`) in R1-14-G3; John Olerud (`olerujo01`) in R1-14-G4; John Olerud (`olerujo01`) in L1-04-G1; John Olerud (`olerujo01`) in L1-04-G2; Alvin Davis (`davisal01`) in L1-04-G3; Alvin Davis (`davisal01`) in L1-04-G4; John Olerud (`olerujo01`) in L2-07-G1
+- Slot 8: Bret Boone (`boonebr01`) in R1-14-G1 (same starter in 8 later games)
+- Slot 9: Kyle Seager (`seageky01`) in R1-14-G1; Kyle Seager (`seageky01`) in R1-14-G2; Kyle Seager (`seageky01`) in R1-14-G3; Kyle Seager (`seageky01`) in R1-14-G4; Kyle Seager (`seageky01`) in L1-04-G1; Kyle Seager (`seageky01`) in L1-04-G2; Adrián Beltré (`beltrad01`) in L1-04-G3; Adrián Beltré (`beltrad01`) in L1-04-G4; Kyle Seager (`seageky01`) in L2-07-G1
 
 ### Substitutes who have batted
 
@@ -1860,6 +1866,7 @@ All previously created player cards and previously played games, scores, box sco
 - Félix Hernández (`hernafe02`) started L1-04-G2
 - Jamie Moyer (`moyerja01`) started L1-04-G3
 - Mark Langston (`langsma01`) started L1-04-G4
+- Randy Johnson (`johnsra05`) started L2-07-G1
 
 ### Relievers who have appeared
 
