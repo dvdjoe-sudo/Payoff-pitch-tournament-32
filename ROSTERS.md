@@ -223,15 +223,15 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 
 ### Lineup slots that have batted
 
-- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 13 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 13 later games)
+- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1; David Ortiz (`ortizda01`) in R1-03-G2; David Ortiz (`ortizda01`) in R1-03-G3; David Ortiz (`ortizda01`) in R1-03-G4; David Ortiz (`ortizda01`) in R1-03-G5; David Ortiz (`ortizda01`) in R1-03-G6; David Ortiz (`ortizda01`) in R1-03-G7; David Ortiz (`ortizda01`) in W2-03-G1; David Ortiz (`ortizda01`) in W2-03-G2; David Ortiz (`ortizda01`) in W2-03-G3; David Ortiz (`ortizda01`) in W2-03-G4; David Ortiz (`ortizda01`) in W3-03-G1; David Ortiz (`ortizda01`) in W3-03-G2; David Ortiz (`ortizda01`) in W3-03-G3; Carl Yastrzemski (`yastrca01`) in W3-03-G4
+- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 14 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 14 later games)
 
 ### Substitutes who have batted
 
@@ -254,6 +254,7 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 - Pedro Martinez (`martipe02`) started W3-03-G1
 - Roger Clemens (`clemero02`) started W3-03-G2
 - Cy Young (`youngcy01`) started W3-03-G3
+- Smoky Joe Wood (`woodjo02`) started W3-03-G4
 
 ### Relievers who have appeared
 
@@ -713,15 +714,15 @@ Grant Jackson shifts to bullpen slot 5 and Sam Leever to bullpen slot 6, preserv
 
 ### Lineup slots that have batted
 
-- Slot 1: Honus Wagner (`wagneho01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 2: Andrew McCutchen (`mccutan01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 3: Roberto Clemente (`clemero01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 4: Barry Bonds (`bondsba01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 5: Willie Stargell (`stargwi01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 6: Ralph Kiner (`kinerra01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 7: Manny Sanguillen (`sanguma01`) in R1-08-G1 (same starter in 12 later games)
-- Slot 8: Pie Traynor (`traynpi01`) in R1-08-G1; Pie Traynor (`traynpi01`) in R1-08-G2; Tommy Leach (`leachto01`) in R1-08-G3; Tommy Leach (`leachto01`) in R1-08-G4; Tommy Leach (`leachto01`) in R1-08-G5; Pie Traynor (`traynpi01`) in W2-08-G1; Pie Traynor (`traynpi01`) in W2-08-G2; Pie Traynor (`traynpi01`) in W2-08-G3; Pie Traynor (`traynpi01`) in W2-08-G4; Pie Traynor (`traynpi01`) in W2-08-G5; Pie Traynor (`traynpi01`) in W3-03-G1; Pie Traynor (`traynpi01`) in W3-03-G2; Pie Traynor (`traynpi01`) in W3-03-G3
-- Slot 9: Bill Mazeroski (`mazerbi01`) in R1-08-G1 (same starter in 12 later games)
+- Slot 1: Honus Wagner (`wagneho01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 2: Andrew McCutchen (`mccutan01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 3: Roberto Clemente (`clemero01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 4: Barry Bonds (`bondsba01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 5: Willie Stargell (`stargwi01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 6: Ralph Kiner (`kinerra01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 7: Manny Sanguillen (`sanguma01`) in R1-08-G1 (same starter in 13 later games)
+- Slot 8: Pie Traynor (`traynpi01`) in R1-08-G1; Pie Traynor (`traynpi01`) in R1-08-G2; Tommy Leach (`leachto01`) in R1-08-G3; Tommy Leach (`leachto01`) in R1-08-G4; Tommy Leach (`leachto01`) in R1-08-G5; Pie Traynor (`traynpi01`) in W2-08-G1; Pie Traynor (`traynpi01`) in W2-08-G2; Pie Traynor (`traynpi01`) in W2-08-G3; Pie Traynor (`traynpi01`) in W2-08-G4; Pie Traynor (`traynpi01`) in W2-08-G5; Pie Traynor (`traynpi01`) in W3-03-G1; Pie Traynor (`traynpi01`) in W3-03-G2; Pie Traynor (`traynpi01`) in W3-03-G3; Pie Traynor (`traynpi01`) in W3-03-G4
+- Slot 9: Bill Mazeroski (`mazerbi01`) in R1-08-G1 (same starter in 13 later games)
 
 ### Substitutes who have batted
 
@@ -747,6 +748,7 @@ Grant Jackson shifts to bullpen slot 5 and Sam Leever to bullpen slot 6, preserv
 - Paul Skenes (`skenepa01`) started W3-03-G1
 - Wilbur Cooper (`coopewi01`) started W3-03-G2
 - Babe Adams (`adamsba01`) started W3-03-G3
+- John Candelaria (`candejo01`) started W3-03-G4
 
 ### Relievers who have appeared
 
