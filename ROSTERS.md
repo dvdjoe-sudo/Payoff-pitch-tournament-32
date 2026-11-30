@@ -321,15 +321,15 @@ The amendment takes effect only after the completed R1-04 Detroit–Arizona seri
 
 ### Lineup slots that have batted
 
-- Slot 1: Ty Cobb (`cobbty01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 2: Charlie Gehringer (`gehrich01`) in R1-04-G1; Charlie Gehringer (`gehrich01`) in R1-04-G2; Charlie Gehringer (`gehrich01`) in R1-04-G3; Charlie Gehringer (`gehrich01`) in R1-04-G4; Charlie Gehringer (`gehrich01`) in R1-04-G5; Charlie Gehringer (`gehrich01`) in R1-04-G6; Charlie Gehringer (`gehrich01`) in W2-04-G1; Charlie Gehringer (`gehrich01`) in W2-04-G2; Charlie Gehringer (`gehrich01`) in W2-04-G3; Charlie Gehringer (`gehrich01`) in W2-04-G4; Charlie Gehringer (`gehrich01`) in W2-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G1; Lou Whitaker (`whitalo01`) in W3-04-G2
-- Slot 3: Al Kaline (`kalinal01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 4: Hank Greenberg (`greenha01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 5: Miguel Cabrera (`cabremi01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 6: Bobby Veach (`veachbo01`) in R1-04-G1; Bobby Veach (`veachbo01`) in R1-04-G2; Harry Heilmann (`heilmha01`) in R1-04-G3; Harry Heilmann (`heilmha01`) in R1-04-G4; Harry Heilmann (`heilmha01`) in R1-04-G5; Bobby Veach (`veachbo01`) in R1-04-G6; Sam Crawford (`crawfsa01`) in W2-04-G1; Sam Crawford (`crawfsa01`) in W2-04-G2; Sam Crawford (`crawfsa01`) in W2-04-G3; Sam Crawford (`crawfsa01`) in W2-04-G4; Sam Crawford (`crawfsa01`) in W2-04-G5; Sam Crawford (`crawfsa01`) in W3-04-G1; Sam Crawford (`crawfsa01`) in W3-04-G2
-- Slot 7: Bill Freehan (`freehbi01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 8: George Kell (`kellge01`) in R1-04-G1 (same starter in 12 later games)
-- Slot 9: Alan Trammell (`trammal01`) in R1-04-G1 (same starter in 12 later games)
+- Slot 1: Ty Cobb (`cobbty01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 2: Charlie Gehringer (`gehrich01`) in R1-04-G1; Charlie Gehringer (`gehrich01`) in R1-04-G2; Charlie Gehringer (`gehrich01`) in R1-04-G3; Charlie Gehringer (`gehrich01`) in R1-04-G4; Charlie Gehringer (`gehrich01`) in R1-04-G5; Charlie Gehringer (`gehrich01`) in R1-04-G6; Charlie Gehringer (`gehrich01`) in W2-04-G1; Charlie Gehringer (`gehrich01`) in W2-04-G2; Charlie Gehringer (`gehrich01`) in W2-04-G3; Charlie Gehringer (`gehrich01`) in W2-04-G4; Charlie Gehringer (`gehrich01`) in W2-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G1; Lou Whitaker (`whitalo01`) in W3-04-G2; Lou Whitaker (`whitalo01`) in W3-04-G3
+- Slot 3: Al Kaline (`kalinal01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 4: Hank Greenberg (`greenha01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 5: Miguel Cabrera (`cabremi01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 6: Bobby Veach (`veachbo01`) in R1-04-G1; Bobby Veach (`veachbo01`) in R1-04-G2; Harry Heilmann (`heilmha01`) in R1-04-G3; Harry Heilmann (`heilmha01`) in R1-04-G4; Harry Heilmann (`heilmha01`) in R1-04-G5; Bobby Veach (`veachbo01`) in R1-04-G6; Sam Crawford (`crawfsa01`) in W2-04-G1; Sam Crawford (`crawfsa01`) in W2-04-G2; Sam Crawford (`crawfsa01`) in W2-04-G3; Sam Crawford (`crawfsa01`) in W2-04-G4; Sam Crawford (`crawfsa01`) in W2-04-G5; Sam Crawford (`crawfsa01`) in W3-04-G1; Sam Crawford (`crawfsa01`) in W3-04-G2; Sam Crawford (`crawfsa01`) in W3-04-G3
+- Slot 7: Bill Freehan (`freehbi01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 8: George Kell (`kellge01`) in R1-04-G1 (same starter in 13 later games)
+- Slot 9: Alan Trammell (`trammal01`) in R1-04-G1 (same starter in 13 later games)
 
 ### Substitutes who have batted
 
@@ -351,6 +351,7 @@ The amendment takes effect only after the completed R1-04 Detroit–Arizona seri
 - Tommy Bridges (`bridgto01`) started W2-04-G5
 - Hal Newhouser (`newhoha01`) started W3-04-G1
 - Justin Verlander (`verlaju01`) started W3-04-G2
+- Mickey Lolich (`lolicmi01`) started W3-04-G3
 
 ### Relievers who have appeared
 
@@ -526,15 +527,15 @@ These names are not on the active roster.
 
 ### Lineup slots that have batted
 
-- Slot 1: Ryne Sandberg (`sandbry01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 2: Anthony Rizzo (`rizzoan01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 3: Ron Santo (`santoro01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 4: Sammy Sosa (`sosasa01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 5: Billy Williams (`willibi01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 6: Ernie Banks (`bankser01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 7: Hack Wilson (`wilsoha01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 8: Gabby Hartnett (`hartnga01`) in R1-06-G1 (same starter in 10 later games)
-- Slot 9: Pete Crow-Armstrong (`crowape01`) in R1-06-G1 (same starter in 10 later games)
+- Slot 1: Ryne Sandberg (`sandbry01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 2: Anthony Rizzo (`rizzoan01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 3: Ron Santo (`santoro01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 4: Sammy Sosa (`sosasa01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 5: Billy Williams (`willibi01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 6: Ernie Banks (`bankser01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 7: Hack Wilson (`wilsoha01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 8: Gabby Hartnett (`hartnga01`) in R1-06-G1 (same starter in 11 later games)
+- Slot 9: Pete Crow-Armstrong (`crowape01`) in R1-06-G1 (same starter in 11 later games)
 
 ### Substitutes who have batted
 
@@ -553,6 +554,7 @@ These names are not on the active roster.
 - Pete Alexander (`alexape01`) started W2-06-G4
 - Fergie Jenkins (`jenkife01`) started W3-04-G1
 - Mordecai Brown (`brownmo01`) started W3-04-G2
+- Rick Reuschel (`reuscri01`) started W3-04-G3
 
 ### Relievers who have appeared
 
@@ -561,6 +563,7 @@ These names are not on the active roster.
 - Pedro Strop (`stroppe01`), first seen in R1-06-G2
 - Sean Marshall (`marshse01`), first seen in R1-06-G2
 - Kerry Wood (`woodke02`), first seen in R1-06-G2
+- Hippo Vaughn (`vaughhi01`), first seen in W3-04-G3
 
 ## 7. Atlanta Braves (ATL)
 

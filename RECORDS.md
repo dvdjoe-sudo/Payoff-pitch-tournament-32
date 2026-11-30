@@ -80,3 +80,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Cincinnati Reds scored 11 against San Diego Padres in L2-03-G1.
 - Pittsburgh Pirates scored 10 against Boston Red Sox in W3-03-G3.
 - Boston Red Sox scored 10 against Pittsburgh Pirates in W3-03-G6.
+- Detroit Tigers scored 12 against Chicago Cubs in W3-04-G3.
