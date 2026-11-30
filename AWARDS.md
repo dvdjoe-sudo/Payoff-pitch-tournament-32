@@ -11,18 +11,18 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
-| Honus Wagner | Pittsburgh Pirates | 75.5 | 41 | 19 | 12 | 3 |
+| Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
+| Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Ralph Kiner | Pittsburgh Pirates | 70.0 | 39 | 12 | 16 | 7 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
-| Nomar Garciaparra | Boston Red Sox | 69.0 | 39 | 10 | 18 | 5 |
+| Jimmie Foxx | Boston Red Sox | 69.0 | 38 | 14 | 15 | 6 |
 | Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
-| Barry Bonds | Pittsburgh Pirates | 67.0 | 36 | 11 | 16 | 5 |
-| Duke Snider | Los Angeles Dodgers | 66.0 | 37 | 12 | 12 | 4 |
-| Zack Wheat | Los Angeles Dodgers | 66.0 | 42 | 11 | 11 | 4 |
+| Barry Bonds | Pittsburgh Pirates | 67.5 | 36 | 11 | 16 | 5 |
+| Ted Williams | Boston Red Sox | 67.0 | 37 | 12 | 11 | 3 |
 
 ## Cy Young
 
@@ -30,10 +30,10 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
+| Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Greg Maddux | Atlanta Braves | 49.9 | 36.0 | 4 | 23 | 9 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
-| Pedro Martinez | Boston Red Sox | 44.4 | 31.0 | 2 | 37 | 6 |
 | Warren Spahn | Atlanta Braves | 42.9 | 41.0 | 4 | 26 | 17 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
