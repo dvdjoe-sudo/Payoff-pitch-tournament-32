@@ -9,7 +9,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
-| Bill Freehan | Detroit Tigers | 83.0 | 47 | 13 | 22 | 8 |
+| Bill Freehan | Detroit Tigers | 89.0 | 51 | 14 | 23 | 9 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
@@ -34,6 +34,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Greg Maddux | Atlanta Braves | 49.9 | 36.0 | 4 | 23 | 9 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
+| Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Warren Spahn | Atlanta Braves | 42.9 | 41.0 | 4 | 26 | 17 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
@@ -43,7 +44,6 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
 | Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
 | Mordecai Brown | Chicago Cubs | 30.8 | 24.1 | 2 | 13 | 5 |
-| Tommy Bridges | Detroit Tigers | 29.5 | 17.0 | 2 | 16 | 1 |
 | Pedro Martinez | Montreal Expos | 28.5 | 24.0 | 2 | 26 | 9 |
 
 ## Reliever

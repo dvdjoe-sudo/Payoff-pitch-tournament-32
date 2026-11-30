@@ -34,6 +34,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Cy Young (Boston Red Sox), W3-03-G3: 10 K in 8.0 IP.
 - Lefty Grove (Boston Red Sox), W3-03-G5: 10 K in 8.0 IP.
 - Justin Verlander (Detroit Tigers), W3-04-G2: 10 K in 7.0 IP.
+- Tommy Bridges (Detroit Tigers), W3-04-G4: 10 K in 9.0 IP.
 
 ## Games with 10 or more runs
 
