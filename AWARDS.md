@@ -13,6 +13,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
+| Bill Freehan | Detroit Tigers | 74.5 | 42 | 12 | 20 | 7 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
@@ -22,7 +23,6 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
 | Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
 | Barry Bonds | Pittsburgh Pirates | 67.5 | 36 | 11 | 16 | 5 |
-| Ted Williams | Boston Red Sox | 67.0 | 37 | 12 | 11 | 3 |
 
 ## Cy Young
 
