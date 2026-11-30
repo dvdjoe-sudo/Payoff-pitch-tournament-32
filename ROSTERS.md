@@ -1147,15 +1147,15 @@ Firpo Marberry takes bullpen slot 4, and Jhoan Duran and Taylor Rogers move to b
 
 ### Lineup slots that have batted
 
-- Slot 1: Rod Carew (`carewro01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 2: Joe Mauer (`mauerjo01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 3: Kirby Puckett (`puckeki01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 4: Harmon Killebrew (`killeha01`) in R1-12-G1; Harmon Killebrew (`killeha01`) in R1-12-G2; Byron Buxton (`buxtoby01`) in R1-12-G3; Byron Buxton (`buxtoby01`) in R1-12-G4; Goose Goslin (`gosligo01`) in R1-12-G5; Harmon Killebrew (`killeha01`) in W2-06-G1; Harmon Killebrew (`killeha01`) in W2-06-G2; Harmon Killebrew (`killeha01`) in W2-06-G3; Harmon Killebrew (`killeha01`) in W2-06-G4
-- Slot 5: Goose Goslin (`gosligo01`) in R1-12-G1; Goose Goslin (`gosligo01`) in R1-12-G2; Harmon Killebrew (`killeha01`) in R1-12-G3; Harmon Killebrew (`killeha01`) in R1-12-G4; Harmon Killebrew (`killeha01`) in R1-12-G5; Goose Goslin (`gosligo01`) in W2-06-G1; Goose Goslin (`gosligo01`) in W2-06-G2; Goose Goslin (`gosligo01`) in W2-06-G3; Goose Goslin (`gosligo01`) in W2-06-G4
-- Slot 6: Tony Oliva (`olivato01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 7: Kent Hrbek (`hrbekke01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 8: Joe Cronin (`cronijo01`) in R1-12-G1 (same starter in 8 later games)
-- Slot 9: Gary Gaetti (`gaettga01`) in R1-12-G1 (same starter in 8 later games)
+- Slot 1: Rod Carew (`carewro01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 2: Joe Mauer (`mauerjo01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 3: Kirby Puckett (`puckeki01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 4: Harmon Killebrew (`killeha01`) in R1-12-G1; Harmon Killebrew (`killeha01`) in R1-12-G2; Byron Buxton (`buxtoby01`) in R1-12-G3; Byron Buxton (`buxtoby01`) in R1-12-G4; Goose Goslin (`gosligo01`) in R1-12-G5; Harmon Killebrew (`killeha01`) in W2-06-G1; Harmon Killebrew (`killeha01`) in W2-06-G2; Harmon Killebrew (`killeha01`) in W2-06-G3; Harmon Killebrew (`killeha01`) in W2-06-G4; Harmon Killebrew (`killeha01`) in L2-04-G1
+- Slot 5: Goose Goslin (`gosligo01`) in R1-12-G1; Goose Goslin (`gosligo01`) in R1-12-G2; Harmon Killebrew (`killeha01`) in R1-12-G3; Harmon Killebrew (`killeha01`) in R1-12-G4; Harmon Killebrew (`killeha01`) in R1-12-G5; Goose Goslin (`gosligo01`) in W2-06-G1; Goose Goslin (`gosligo01`) in W2-06-G2; Goose Goslin (`gosligo01`) in W2-06-G3; Goose Goslin (`gosligo01`) in W2-06-G4; Goose Goslin (`gosligo01`) in L2-04-G1
+- Slot 6: Tony Oliva (`olivato01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 7: Kent Hrbek (`hrbekke01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 8: Joe Cronin (`cronijo01`) in R1-12-G1 (same starter in 9 later games)
+- Slot 9: Gary Gaetti (`gaettga01`) in R1-12-G1 (same starter in 9 later games)
 
 ### Substitutes who have batted
 
@@ -1176,6 +1176,7 @@ Firpo Marberry takes bullpen slot 4, and Jhoan Duran and Taylor Rogers move to b
 - Johan Santana (`santajo01`) started W2-06-G2
 - Bert Blyleven (`blylebe01`) started W2-06-G3
 - Frank Viola (`violafr01`) started W2-06-G4
+- Walter Johnson (`johnswa01`) started L2-04-G1
 
 ### Relievers who have appeared
 
@@ -2427,15 +2428,15 @@ All historical cards, prior box scores, completed games, FAC/dice logs and tourn
 
 ### Lineup slots that have batted
 
-- Slot 1: Roberto Alomar (`alomaro01`) in R1-08-G1 (same starter in 10 later games)
-- Slot 2: Tony Fernandez (`fernato01`) in R1-08-G1 (same starter in 10 later games)
-- Slot 3: Josh Donaldson (`donaljo02`) in R1-08-G1 (same starter in 10 later games)
-- Slot 4: Carlos Delgado (`delgaca01`) in R1-08-G1 (same starter in 10 later games)
-- Slot 5: Jose Bautista (`bautijo02`) in R1-08-G1; Jose Bautista (`bautijo02`) in R1-08-G2; Fred McGriff (`mcgrifr01`) in R1-08-G3; Fred McGriff (`mcgrifr01`) in R1-08-G4; Fred McGriff (`mcgrifr01`) in R1-08-G5; Jose Bautista (`bautijo02`) in L1-08-G1; Jose Bautista (`bautijo02`) in L1-08-G2; Jose Bautista (`bautijo02`) in L1-08-G3; Jose Bautista (`bautijo02`) in L1-08-G4; Jose Bautista (`bautijo02`) in L1-08-G5; Jose Bautista (`bautijo02`) in L1-08-G6
-- Slot 6: George Bell (`bellge02`) in R1-08-G1; George Bell (`bellge02`) in R1-08-G2; George Bell (`bellge02`) in R1-08-G3; Joe Carter (`cartejo01`) in R1-08-G4; Joe Carter (`cartejo01`) in R1-08-G5; George Bell (`bellge02`) in L1-08-G1; George Bell (`bellge02`) in L1-08-G2; George Bell (`bellge02`) in L1-08-G3; George Bell (`bellge02`) in L1-08-G4; George Bell (`bellge02`) in L1-08-G5; George Bell (`bellge02`) in L1-08-G6
-- Slot 7: Jesse Barfield (`barfije01`) in R1-08-G1 (same starter in 10 later games)
-- Slot 8: Devon White (`whitede03`) in R1-08-G1; Devon White (`whitede03`) in R1-08-G2; Devon White (`whitede03`) in R1-08-G3; Lloyd Moseby (`mosebll01`) in R1-08-G4; Lloyd Moseby (`mosebll01`) in R1-08-G5; Devon White (`whitede03`) in L1-08-G1; Devon White (`whitede03`) in L1-08-G2; Devon White (`whitede03`) in L1-08-G3; Devon White (`whitede03`) in L1-08-G4; Devon White (`whitede03`) in L1-08-G5; Devon White (`whitede03`) in L1-08-G6
-- Slot 9: Ernie Whitt (`whitter01`) in R1-08-G1 (same starter in 10 later games)
+- Slot 1: Roberto Alomar (`alomaro01`) in R1-08-G1 (same starter in 11 later games)
+- Slot 2: Tony Fernandez (`fernato01`) in R1-08-G1 (same starter in 11 later games)
+- Slot 3: Josh Donaldson (`donaljo02`) in R1-08-G1 (same starter in 11 later games)
+- Slot 4: Carlos Delgado (`delgaca01`) in R1-08-G1 (same starter in 11 later games)
+- Slot 5: Jose Bautista (`bautijo02`) in R1-08-G1; Jose Bautista (`bautijo02`) in R1-08-G2; Fred McGriff (`mcgrifr01`) in R1-08-G3; Fred McGriff (`mcgrifr01`) in R1-08-G4; Fred McGriff (`mcgrifr01`) in R1-08-G5; Jose Bautista (`bautijo02`) in L1-08-G1; Jose Bautista (`bautijo02`) in L1-08-G2; Jose Bautista (`bautijo02`) in L1-08-G3; Jose Bautista (`bautijo02`) in L1-08-G4; Jose Bautista (`bautijo02`) in L1-08-G5; Jose Bautista (`bautijo02`) in L1-08-G6; Jose Bautista (`bautijo02`) in L2-04-G1
+- Slot 6: George Bell (`bellge02`) in R1-08-G1; George Bell (`bellge02`) in R1-08-G2; George Bell (`bellge02`) in R1-08-G3; Joe Carter (`cartejo01`) in R1-08-G4; Joe Carter (`cartejo01`) in R1-08-G5; George Bell (`bellge02`) in L1-08-G1; George Bell (`bellge02`) in L1-08-G2; George Bell (`bellge02`) in L1-08-G3; George Bell (`bellge02`) in L1-08-G4; George Bell (`bellge02`) in L1-08-G5; George Bell (`bellge02`) in L1-08-G6; George Bell (`bellge02`) in L2-04-G1
+- Slot 7: Jesse Barfield (`barfije01`) in R1-08-G1 (same starter in 11 later games)
+- Slot 8: Devon White (`whitede03`) in R1-08-G1; Devon White (`whitede03`) in R1-08-G2; Devon White (`whitede03`) in R1-08-G3; Lloyd Moseby (`mosebll01`) in R1-08-G4; Lloyd Moseby (`mosebll01`) in R1-08-G5; Devon White (`whitede03`) in L1-08-G1; Devon White (`whitede03`) in L1-08-G2; Devon White (`whitede03`) in L1-08-G3; Devon White (`whitede03`) in L1-08-G4; Devon White (`whitede03`) in L1-08-G5; Devon White (`whitede03`) in L1-08-G6; Devon White (`whitede03`) in L2-04-G1
+- Slot 9: Ernie Whitt (`whitter01`) in R1-08-G1 (same starter in 11 later games)
 
 ### Substitutes who have batted
 
@@ -2455,6 +2456,7 @@ All historical cards, prior box scores, completed games, FAC/dice logs and tourn
 - Pat Hentgen (`hentgpa01`) started L1-08-G4
 - Kevin Gausman (`gausmke01`) started L1-08-G5
 - Dave Stieb (`stiebda01`) started L1-08-G6
+- Dave Stieb (`stiebda01`) started L2-04-G1
 
 ### Relievers who have appeared
 

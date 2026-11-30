@@ -19,6 +19,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Hal Newhouser (Detroit Tigers), W3-04-G1: 12 K in 9.0 IP.
 - Grover Cleveland Alexander (Philadelphia Phillies), L1-01-G3: 11 K in 7.2 IP.
 - Lefty Grove (Philadelphia Athletics), L1-03-G1: 11 K in 9.0 IP.
+- Walter Johnson (Minnesota Twins), L2-04-G1: 11 K in 9.0 IP.
 - Pedro Martinez (Boston Red Sox), R1-03-G1: 11 K in 9.0 IP.
 - Pedro Martinez (Boston Red Sox), R1-03-G6: 11 K in 8.0 IP.
 - Josh Hader (Milwaukee Brewers), R1-10-G5: 11 K in 5.2 IP.
