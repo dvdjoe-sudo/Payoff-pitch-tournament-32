@@ -9,20 +9,20 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
-| Bill Freehan | Detroit Tigers | 89.5 | 51 | 14 | 23 | 9 |
+| Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
+| Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
+| Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
+| Hank Greenberg | Detroit Tigers | 70.5 | 36 | 13 | 16 | 4 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Ralph Kiner | Pittsburgh Pirates | 70.0 | 39 | 12 | 16 | 7 |
 | Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
 | Jimmie Foxx | Boston Red Sox | 69.0 | 38 | 14 | 15 | 6 |
-| Eric Davis | Cincinnati Reds | 68.5 | 34 | 14 | 16 | 6 |
-| Mickey Mantle | New York Yankees | 68.0 | 37 | 13 | 14 | 6 |
-| Barry Bonds | Pittsburgh Pirates | 67.5 | 36 | 11 | 16 | 5 |
 
 ## Cy Young
 
@@ -40,11 +40,11 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
+| Hal Newhouser | Detroit Tigers | 34.7 | 38.1 | 3 | 36 | 18 |
 | Bob Gibson | St. Louis Cardinals | 33.5 | 24.1 | 2 | 19 | 4 |
 | Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
 | Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
 | Mordecai Brown | Chicago Cubs | 30.8 | 24.1 | 2 | 13 | 5 |
-| Pedro Martinez | Montreal Expos | 28.5 | 24.0 | 2 | 26 | 9 |
 
 ## Reliever
 
