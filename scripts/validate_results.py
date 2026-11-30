@@ -730,7 +730,9 @@ def documents(check: Check) -> None:
     check.expect(sample[0] == sample[1], "score graphic matches the script")
     check.expect("LEADERS.md" in (ROOT / "LEADERBOARDS.md").read_text(encoding="utf-8"), "old leaderboard file points at the one board")
     leaders_text = (ROOT / "LEADERS.md").read_text(encoding="utf-8")
-    check.expect("| Roger Clemens | Boston Red Sox | 2.25 |" in leaders_text, "Clemens ERA is 2.25")
+    # Clemens ERA pin reset 2026-11-29 for W3-03 Game 2: 3 ER in 8.0 IP
+    # (24 outs) moves the pin 2.25 to 2.53 (96 outs, 9 ER in the tournament).
+    check.expect("| Roger Clemens | Boston Red Sox | 2.53 |" in leaders_text, "Clemens ERA is 2.53")
     # Hubbell ERA pin reset 2026-11-26 for W3-02 Game 2: his first earned
     # run of the tournament (1 ER in the 10-inning complete game, 30 outs)
     # moves the pin 0.00 to 0.39 (69 outs, 1 ER in the tournament).
