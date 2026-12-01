@@ -216,7 +216,7 @@
    "name": "Chicago White Sox",
    "index": 764.1,
    "game_wins": 8,
-   "game_losses": 5,
+   "game_losses": 6,
    "series_wins": 1,
    "series_losses": 1,
    "eliminated": false,
@@ -313,7 +313,7 @@
    "code": "OAK",
    "name": "Oakland Athletics",
    "index": 800.6,
-   "game_wins": 7,
+   "game_wins": 8,
    "game_losses": 9,
    "series_wins": 1,
    "series_losses": 1,
@@ -2427,13 +2427,14 @@
    },
    "wins": {
     "CWS": 3,
-    "OAK": 1
+    "OAK": 2
    },
    "games": [
     "L2-05-G1",
     "L2-05-G2",
     "L2-05-G3",
-    "L2-05-G4"
+    "L2-05-G4",
+    "L2-05-G5"
    ],
    "status": "in-progress",
    "winner": null,
@@ -191435,6 +191436,823 @@
     "OAK": {}
    },
    "detail": "games/L2-05-G4.json"
+  },
+  {
+   "id": "L2-05-G5",
+   "series_id": "L2-05",
+   "game_in_series": 5,
+   "date": "2026-11-30",
+   "away": "OAK",
+   "home": "CWS",
+   "teams": {
+    "OAK": "Oakland Athletics",
+    "CWS": "Chicago White Sox"
+   },
+   "score": {
+    "OAK": 4,
+    "CWS": 1
+   },
+   "line": {
+    "OAK": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    "CWS": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "winner": "OAK",
+   "wls": {
+    "W": {
+     "team": "OAK",
+     "player_id": "zitoba01",
+     "name": "Barry Zito"
+    },
+    "L": {
+     "team": "CWS",
+     "player_id": "buehrma01",
+     "name": "Mark Buehrle"
+    },
+    "S": {
+     "team": "OAK",
+     "player_id": "fingero01",
+     "name": "Rollie Fingers"
+    }
+   },
+   "resolutions": null,
+   "batting": [
+    {
+     "team": "OAK",
+     "player_id": "henderi01",
+     "name": "Rickey Henderson",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 2,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 1,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "bandosa01",
+     "name": "Sal Bando",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "jacksre01",
+     "name": "Reggie Jackson",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "mcgwima01",
+     "name": "Mark McGwire",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 3,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "cansejo01",
+     "name": "Jos\u00e9 Canseco",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 2,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "tejadmi01",
+     "name": "Miguel Tejada",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "murphdw01",
+     "name": "Dwayne Murphy",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 3,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "steinte01",
+     "name": "Terry Steinbach",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 3,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "ellisma01",
+     "name": "Mark Ellis",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "jonesfi01",
+     "name": "Fielder Jones",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "collied01",
+     "name": "Eddie Collins",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 1,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "thomafr04",
+     "name": "Frank Thomas",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 1,
+     "bb": 0,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "minosmi01",
+     "name": "Minnie Mi\u00f1oso",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "jacksjo01",
+     "name": "Joe Jackson",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 2,
+     "hbp": 1,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "venturo01",
+     "name": "Robin Ventura",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "ordonma01",
+     "name": "Magglio Ord\u00f3\u00f1ez",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "applilu01",
+     "name": "Luke Appling",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "fiskca01",
+     "name": "Carlton Fisk",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 1,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    }
+   ],
+   "pitching": [
+    {
+     "team": "OAK",
+     "player_id": "zitoba01",
+     "name": "Barry Zito",
+     "appearance_order": 1,
+     "outs": 15,
+     "h": 2,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 5,
+     "hr": 0,
+     "hb": 1,
+     "bf": 18,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "OAK",
+     "player_id": "hendrli01",
+     "name": "Liam Hendriks",
+     "appearance_order": 2,
+     "outs": 3,
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 0,
+     "hr": 0,
+     "hb": 0,
+     "bf": 3,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "OAK",
+     "player_id": "fingero01",
+     "name": "Rollie Fingers",
+     "appearance_order": 3,
+     "outs": 9,
+     "h": 3,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
+     "k": 5,
+     "hr": 1,
+     "hb": 0,
+     "bf": 12,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "buehrma01",
+     "name": "Mark Buehrle",
+     "appearance_order": 1,
+     "outs": 21,
+     "h": 5,
+     "r": 2,
+     "er": 2,
+     "bb": 6,
+     "k": 7,
+     "hr": 0,
+     "hb": 0,
+     "bf": 32,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "CWS",
+     "player_id": "thigpbo01",
+     "name": "Bobby Thigpen",
+     "appearance_order": 2,
+     "outs": 0,
+     "h": 1,
+     "r": 2,
+     "er": 2,
+     "bb": 2,
+     "k": 0,
+     "hr": 0,
+     "hb": 0,
+     "bf": 3,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "foulkke01",
+     "name": "Keith Foulke",
+     "appearance_order": 3,
+     "outs": 6,
+     "h": 3,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 3,
+     "hr": 0,
+     "hb": 0,
+     "bf": 9,
+     "entry_diff": null,
+     "entry_inning": null
+    }
+   ],
+   "errors_by": [
+    {
+     "errors": 1,
+     "name": "Terry Steinbach",
+     "player_id": "steinte01",
+     "team": "OAK"
+    },
+    {
+     "errors": 1,
+     "name": "Minnie Mi\u00f1oso",
+     "player_id": "minosmi01",
+     "team": "CWS"
+    }
+   ],
+   "team_errors": {
+    "OAK": 1,
+    "CWS": 1
+   },
+   "defense": {
+    "CWS": {
+     "pb": {},
+     "players": {
+      "applilu01": {
+       "a": 4,
+       "e": 0,
+       "name": "Luke Appling",
+       "po": 2
+      },
+      "collied01": {
+       "a": 1,
+       "e": 0,
+       "name": "Eddie Collins",
+       "po": 0
+      },
+      "fiskca01": {
+       "a": 0,
+       "e": 0,
+       "name": "Carlton Fisk",
+       "po": 10
+      },
+      "jonesfi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Fielder Jones",
+       "po": 2
+      },
+      "minosmi01": {
+       "a": 0,
+       "e": 1,
+       "name": "Minnie Mi\u00f1oso",
+       "po": 1
+      },
+      "ordonma01": {
+       "a": 1,
+       "e": 0,
+       "name": "Magglio Ord\u00f3\u00f1ez",
+       "po": 2
+      },
+      "thomafr04": {
+       "a": 0,
+       "e": 0,
+       "name": "Frank Thomas",
+       "po": 8
+      },
+      "venturo01": {
+       "a": 2,
+       "e": 0,
+       "name": "Robin Ventura",
+       "po": 2
+      }
+     },
+     "wp": {
+      "buehrma01": 1
+     }
+    },
+    "OAK": {
+     "pb": {},
+     "players": {
+      "bandosa01": {
+       "a": 2,
+       "e": 0,
+       "name": "Sal Bando",
+       "po": 1
+      },
+      "ellisma01": {
+       "a": 3,
+       "e": 0,
+       "name": "Mark Ellis",
+       "po": 0
+      },
+      "jacksre01": {
+       "a": 0,
+       "e": 0,
+       "name": "Reggie Jackson",
+       "po": 3
+      },
+      "mcgwima01": {
+       "a": 0,
+       "e": 0,
+       "name": "Mark McGwire",
+       "po": 9
+      },
+      "murphdw01": {
+       "a": 0,
+       "e": 0,
+       "name": "Dwayne Murphy",
+       "po": 3
+      },
+      "olsonma02": {
+       "a": 0,
+       "e": 0,
+       "name": "Matt Olson",
+       "po": 1
+      },
+      "steinte01": {
+       "a": 0,
+       "e": 1,
+       "name": "Terry Steinbach",
+       "po": 10
+      },
+      "tejadmi01": {
+       "a": 3,
+       "e": 0,
+       "name": "Miguel Tejada",
+       "po": 0
+      },
+      "zitoba01": {
+       "a": 1,
+       "e": 0,
+       "name": "Barry Zito",
+       "po": 0
+      }
+     },
+     "wp": {}
+    }
+   },
+   "final_grades": {
+    "Dick Williams": {
+     "backfired": 2,
+     "by_type": {
+      "Defensive sub": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 1
+      },
+      "Left pitcher in": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      },
+      "Pitching change": {
+       "backfired": 0,
+       "count": 2,
+       "neutral": 1,
+       "paid_off": 1
+      },
+      "Steal": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      }
+     },
+     "decisions": 5,
+     "neutral": 1,
+     "paid_off": 2,
+     "team": "OAK"
+    },
+    "Fielder Jones": {
+     "backfired": 5,
+     "by_type": {
+      "Hit and run": {
+       "backfired": 2,
+       "count": 2,
+       "neutral": 0,
+       "paid_off": 0
+      },
+      "Pitching change": {
+       "backfired": 1,
+       "count": 2,
+       "neutral": 0,
+       "paid_off": 1
+      },
+      "Sacrifice bunt": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      },
+      "Steal": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      }
+     },
+     "decisions": 6,
+     "neutral": 0,
+     "paid_off": 1,
+     "team": "CWS"
+    }
+   },
+   "fatigue_end_states": {},
+   "game_recap": "Oakland 4, Chicago 1 at Guaranteed Rate Field. Losers Round 2, Series 5 (L2-05), Game 5: the #22 Oakland Athletics (manager Dick Williams) against the #14 Chicago White Sox (manager Fielder Jones), the series formed with Game 1 under the Losers Round 2 reseed, home pattern Chicago for Games 1, 2, 5 and 7. Both clubs entered 1-1 in series, so the loser of this series is eliminated. Barry Zito is the player of the game and takes the win (5.0 IP, 2 H, 0 ER, 5 SO, 1 HBP), Mark Buehrle takes the loss (7.0 IP, 5 H, 2 ER, 6 BB, 7 SO, 1 WP), and Rollie Fingers saves it with three innings of relief (3.0 IP, 3 H, 1 ER, 5 SO), the game's only home run, Frank Thomas's solo shot in the 9th, his only blemish. Oakland scored in the 3rd on Mark Ellis's RBI double and in the 4th on Terry Steinbach's RBI single, both off Buehrle, and put it away in the 8th: Bobby Thigpen opened the inning, faced three batters and got nobody out (1 H, 2 BB, 2 ER), Keith Foulke relieved and stranded one of the three runners he inherited, but the other two scored on Rickey Henderson's two-run single (IR Foulke 3/2). Liam Hendriks takes the hold as printed (a scoreless 6th with a two-run lead). Chicago managed five hits and no walks against Zito, Hendriks and Fingers and did not score until Thomas's 9th-inning homer. Two errors, one a side (Steinbach for Oakland, Mi\u00f1oso for Chicago), confirmed by the rebuilt count (OAK 1 / CWS 1); every run on both sides earned. No double plays, no DP-coded rows and no printed GIDP for either club, so no GIDP-practice divergence. One substitute: Matt Olson replaced McGwire at 1B on defense, matching the rows' sub marker. Defense booked from the printed fielding sections (OAK 27 PO / 9 A / 1 E; CWS 27 PO / 8 A / 1 E, DP participation 0 both; Ord\u00f3\u00f1ez credited an outfield assist; catching tails as the Rec carries them: Steinbach and Fisk each PB 0, SBA 1, 1 SB against, 0 CS; Buehrle threw the game's one wild pitch; Zito hit one batter). Graded decisions booked as printed, matching the export's Decisions summary (Dick Williams 5 (2/2/1): pitching changes 2 (1/0/1), steal 1 (0/1/0), left pitcher in 1 (0/1/0), defensive sub 1 (1/0/0); Fielder Jones 6 (1/5/0): sacrifice bunt 1 (0/1/0), hit and run 2 (0/2/0), steal 1 (0/1/0), pitching changes 2 (1/1/0)). Rec extra list booked exactly as printed: H Hendriks, IR Foulke 3/2. The export's header date reads 2026-12-01; the Rec stamp (2026-12-01T07:40:38Z) settles the played date as 2026-11-30 PT. Availability compliance: Cicotte and Hudson, listed in the Rec's unavailable block from Game 4, both sat; Honeycutt (6 outs in Game 4, capped at 3 outs) did not pitch. Game 6 availability: Buehrle, Zito and Fingers unavailable; Foulke (6 outs) capped at 3 outs; everyone else free.",
+   "series_recap": "Chicago leads the series 3-2; Oakland stays alive and faces elimination again in Game 6.",
+   "rng_seed": 0,
+   "scoring_plays": [],
+   "injuries": [],
+   "n41": null,
+   "caps_in": {
+    "OAK": {},
+    "CWS": {}
+   },
+   "caps_out": {
+    "OAK": {},
+    "CWS": {}
+   },
+   "detail": "games/L2-05-G5.json"
   }
  ]
 }
