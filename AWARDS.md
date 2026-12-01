@@ -36,6 +36,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Warren Spahn | Atlanta Braves | 42.9 | 41.0 | 4 | 26 | 17 |
+| Ed Walsh | Chicago White Sox | 42.7 | 29.2 | 4 | 20 | 9 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
@@ -44,7 +45,6 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Bob Gibson | St. Louis Cardinals | 33.5 | 24.1 | 2 | 19 | 4 |
 | Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
 | Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
-| Mordecai Brown | Chicago Cubs | 30.8 | 24.1 | 2 | 13 | 5 |
 
 ## Reliever
 
@@ -53,9 +53,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aroldis Chapman | Cincinnati Reds | 50.0 | 5 | 13.0 | 20 | 6 |
+| Bobby Jenks | Chicago White Sox | 44.4 | 5 | 10.0 | 6 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Craig Kimbrel | Atlanta Braves | 39.1 | 5 | 6.0 | 9 | 1 |
-| Bobby Jenks | Chicago White Sox | 38.1 | 4 | 9.0 | 4 | 1 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
