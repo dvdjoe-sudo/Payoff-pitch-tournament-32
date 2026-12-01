@@ -15,6 +15,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
+| Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
@@ -22,7 +23,6 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Hank Greenberg | Detroit Tigers | 70.5 | 36 | 13 | 16 | 4 |
 | Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Ralph Kiner | Pittsburgh Pirates | 70.0 | 39 | 12 | 16 | 7 |
-| Freddie Freeman | Atlanta Braves | 69.5 | 40 | 10 | 16 | 6 |
 
 ## Cy Young
 

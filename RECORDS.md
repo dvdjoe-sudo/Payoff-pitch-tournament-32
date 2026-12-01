@@ -86,3 +86,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Detroit Tigers scored 17 against Chicago Cubs in W3-04-G6.
 - Minnesota Twins scored 10 against Toronto Blue Jays in L2-04-G3.
 - Seattle Mariners scored 13 against Houston Astros in L2-07-G5.
+- Houston Astros scored 11 against Seattle Mariners in L2-07-G6.
