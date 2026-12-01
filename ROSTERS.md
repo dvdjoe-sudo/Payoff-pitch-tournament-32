@@ -1364,15 +1364,15 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 
 ### Lineup slots that have batted
 
-- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1
-- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 9 later games)
-- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 9 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 9 later games)
+- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1; Chet Lemon (`lemonch01`) in L2-05-G2
+- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 10 later games)
+- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 10 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 10 later games)
 
 ### Substitutes who have batted
 
@@ -1391,6 +1391,7 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 - Ted Lyons (`lyonste01`) started W2-04-G4
 - Mark Buehrle (`buehrma01`) started W2-04-G5
 - Ed Walsh (`walshed01`) started L2-05-G1
+- Red Faber (`faberre01`) started L2-05-G2
 
 ### Relievers who have appeared
 
@@ -2151,21 +2152,22 @@ This approval does **not** resolve the separate PED eligibility discussion and d
 
 ### Lineup slots that have batted
 
-- Slot 1: Rickey Henderson (`henderi01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 2: Sal Bando (`bandosa01`) in R1-11-G1; Sal Bando (`bandosa01`) in R1-11-G2; Eric Chavez (`chaveer01`) in R1-11-G3; Eric Chavez (`chaveer01`) in R1-11-G4; Eric Chavez (`chaveer01`) in R1-11-G5; Sal Bando (`bandosa01`) in R1-11-G6; Sal Bando (`bandosa01`) in W2-01-G1; Sal Bando (`bandosa01`) in W2-01-G2; Sal Bando (`bandosa01`) in W2-01-G3; Sal Bando (`bandosa01`) in W2-01-G4; Sal Bando (`bandosa01`) in W2-01-G5; Sal Bando (`bandosa01`) in W2-01-G6; Sal Bando (`bandosa01`) in L2-05-G1
-- Slot 3: Reggie Jackson (`jacksre01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 4: Mark McGwire (`mcgwima01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 5: José Canseco (`cansejo01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 6: Miguel Tejada (`tejadmi01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 7: Dwayne Murphy (`murphdw01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 8: Terry Steinbach (`steinte01`) in R1-11-G1 (same starter in 12 later games)
-- Slot 9: Mark Ellis (`ellisma01`) in R1-11-G1 (same starter in 12 later games)
+- Slot 1: Rickey Henderson (`henderi01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 2: Sal Bando (`bandosa01`) in R1-11-G1; Sal Bando (`bandosa01`) in R1-11-G2; Eric Chavez (`chaveer01`) in R1-11-G3; Eric Chavez (`chaveer01`) in R1-11-G4; Eric Chavez (`chaveer01`) in R1-11-G5; Sal Bando (`bandosa01`) in R1-11-G6; Sal Bando (`bandosa01`) in W2-01-G1; Sal Bando (`bandosa01`) in W2-01-G2; Sal Bando (`bandosa01`) in W2-01-G3; Sal Bando (`bandosa01`) in W2-01-G4; Sal Bando (`bandosa01`) in W2-01-G5; Sal Bando (`bandosa01`) in W2-01-G6; Sal Bando (`bandosa01`) in L2-05-G1; Eric Chavez (`chaveer01`) in L2-05-G2
+- Slot 3: Reggie Jackson (`jacksre01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 4: Mark McGwire (`mcgwima01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 5: José Canseco (`cansejo01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 6: Miguel Tejada (`tejadmi01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 7: Dwayne Murphy (`murphdw01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 8: Terry Steinbach (`steinte01`) in R1-11-G1 (same starter in 13 later games)
+- Slot 9: Mark Ellis (`ellisma01`) in R1-11-G1 (same starter in 13 later games)
 
 ### Substitutes who have batted
 
 - Eric Chavez (`chaveer01`), slot 2
 - Matt Olson (`olsonma02`), slot 4
 - Bert Campaneris (`campabe01`), slot 6
+- Matt Olson (`olsonma02`), slot 10
 
 ### Starts, in the order the games were played
 
@@ -2182,6 +2184,7 @@ This approval does **not** resolve the separate PED eligibility discussion and d
 - Barry Zito (`zitoba01`) started W2-01-G5
 - Catfish Hunter (`hunteca01`) started W2-01-G6
 - Catfish Hunter (`hunteca01`) started L2-05-G1
+- Vida Blue (`bluevi01`) started L2-05-G2
 
 ### Relievers who have appeared
 
