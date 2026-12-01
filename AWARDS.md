@@ -61,8 +61,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
+| Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
-| Dennis Eckersley | Oakland Athletics | 28.7 | 3 | 6.1 | 10 | 2 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
 | Clem Labine | Los Angeles Dodgers | 27.0 | 1 | 11.0 | 15 | 4 |
