@@ -66,4 +66,4 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
-| Clem Labine | Los Angeles Dodgers | 27.0 | 1 | 11.0 | 15 | 4 |
+| Joe Berry | Philadelphia Athletics | 27.2 | 0 | 13.2 | 11 | 3 |
