@@ -19,10 +19,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
+| Jimmie Foxx | Philadelphia Athletics | 74.0 | 41 | 12 | 17 | 6 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
-| Jimmie Foxx | Philadelphia Athletics | 73.5 | 41 | 12 | 17 | 6 |
+| Mickey Cochrane | Philadelphia Athletics | 72.5 | 40 | 18 | 10 | 6 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
-| Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 
 ## Cy Young
 
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
+| Joe Berry | Philadelphia Athletics | 29.9 | 0 | 15.0 | 11 | 3 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
-| Joe Berry | Philadelphia Athletics | 27.2 | 0 | 13.2 | 11 | 3 |
