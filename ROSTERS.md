@@ -1672,15 +1672,19 @@ Barry's original converted card stays in the historical card catalog, and the or
 
 ### Lineup slots that have batted
 
-- Slot 1: Eddie Collins (`collied01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 2: Mickey Cochrane (`cochrmi01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 3: Al Simmons (`simmoal01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 4: Jimmie Foxx (`foxxji01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 5: Bob Johnson (`johnsbo01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 6: Home Run Baker (`bakerfr01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 7: Wally Moses (`moseswa01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 8: Eddie Joost (`joosted01`) in R1-16-G1 (same starter in 15 later games)
-- Slot 9: Ferris Fain (`fainfe01`) in R1-16-G1; Ferris Fain (`fainfe01`) in R1-16-G2; Ferris Fain (`fainfe01`) in R1-16-G3; Amos Strunk (`strunam01`) in R1-16-G4; Amos Strunk (`strunam01`) in R1-16-G5; Ferris Fain (`fainfe01`) in L1-03-G1; Ferris Fain (`fainfe01`) in L1-03-G2; Ferris Fain (`fainfe01`) in L1-03-G3; Elmer Valo (`valoel01`) in L1-03-G4; Elmer Valo (`valoel01`) in L1-03-G5; Elmer Valo (`valoel01`) in L1-03-G6; Ferris Fain (`fainfe01`) in L2-08-G1; Ferris Fain (`fainfe01`) in L2-08-G2; Ferris Fain (`fainfe01`) in L2-08-G3; Ferris Fain (`fainfe01`) in L2-08-G4; Max Bishop (`bishoma01`) in L2-08-G5
+- Slot 1: Eddie Collins (`collied01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 2: Mickey Cochrane (`cochrmi01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 3: Al Simmons (`simmoal01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 4: Jimmie Foxx (`foxxji01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 5: Bob Johnson (`johnsbo01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 6: Home Run Baker (`bakerfr01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 7: Wally Moses (`moseswa01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 8: Eddie Joost (`joosted01`) in R1-16-G1 (same starter in 16 later games)
+- Slot 9: Ferris Fain (`fainfe01`) in R1-16-G1; Ferris Fain (`fainfe01`) in R1-16-G2; Ferris Fain (`fainfe01`) in R1-16-G3; Amos Strunk (`strunam01`) in R1-16-G4; Amos Strunk (`strunam01`) in R1-16-G5; Ferris Fain (`fainfe01`) in L1-03-G1; Ferris Fain (`fainfe01`) in L1-03-G2; Ferris Fain (`fainfe01`) in L1-03-G3; Elmer Valo (`valoel01`) in L1-03-G4; Elmer Valo (`valoel01`) in L1-03-G5; Elmer Valo (`valoel01`) in L1-03-G6; Ferris Fain (`fainfe01`) in L2-08-G1; Ferris Fain (`fainfe01`) in L2-08-G2; Ferris Fain (`fainfe01`) in L2-08-G3; Ferris Fain (`fainfe01`) in L2-08-G4; Max Bishop (`bishoma01`) in L2-08-G5; Max Bishop (`bishoma01`) in L2-08-G6
+
+### Substitutes who have batted
+
+- Ferris Fain (`fainfe01`), slot 10
 
 ### Starts, in the order the games were played
 
@@ -1700,6 +1704,7 @@ Barry's original converted card stays in the historical card catalog, and the or
 - Rube Waddell (`wadderu01`) started L2-08-G3
 - Chief Bender (`bendech01`) started L2-08-G4
 - Jack Coombs (`coombja01`) started L2-08-G5
+- Lefty Grove (`grovele01`) started L2-08-G6
 
 ### Relievers who have appeared
 
@@ -1710,7 +1715,7 @@ Barry's original converted card stays in the historical card catalog, and the or
 
 ## 18. Kansas City Royals (KC)
 
-Bracket: losers. Series losses: 1. Full 26 Index: 647.4.
+Bracket: eliminated. Series losses: 2. Full 26 Index: 647.4.
 
 Manager: Ned Yost (10 seasons).
 
@@ -1766,15 +1771,15 @@ These approvals are prospective only. All genuine original card bodies, includin
 
 ### Lineup slots that have batted
 
-- Slot 1: Willie Wilson (`wilsowi02`) in R1-15-G1 (same starter in 13 later games)
-- Slot 2: Danny Tartabull (`tartada01`) in R1-15-G1; Danny Tartabull (`tartada01`) in R1-15-G2; Danny Tartabull (`tartada01`) in R1-15-G3; Danny Tartabull (`tartada01`) in R1-15-G4; Danny Tartabull (`tartada01`) in R1-15-G5; Danny Tartabull (`tartada01`) in W2-02-G1; Carlos Beltrán (`beltrca01`) in W2-02-G2; Carlos Beltrán (`beltrca01`) in W2-02-G3; Carlos Beltrán (`beltrca01`) in W2-02-G4; Danny Tartabull (`tartada01`) in L2-08-G1; Danny Tartabull (`tartada01`) in L2-08-G2; Danny Tartabull (`tartada01`) in L2-08-G3; Danny Tartabull (`tartada01`) in L2-08-G4; Danny Tartabull (`tartada01`) in L2-08-G5
-- Slot 3: George Brett (`brettge01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 4: Bobby Witt Jr. (`wittbo02`) in R1-15-G1 (same starter in 13 later games)
-- Slot 5: Mike Sweeney (`sweenmi01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 6: Amos Otis (`otisam01`) in R1-15-G1; Amos Otis (`otisam01`) in R1-15-G2; Amos Otis (`otisam01`) in R1-15-G3; Amos Otis (`otisam01`) in R1-15-G4; Carlos Beltrán (`beltrca01`) in R1-15-G5; Amos Otis (`otisam01`) in W2-02-G1; Danny Tartabull (`tartada01`) in W2-02-G2; Danny Tartabull (`tartada01`) in W2-02-G3; Danny Tartabull (`tartada01`) in W2-02-G4; Amos Otis (`otisam01`) in L2-08-G1; Amos Otis (`otisam01`) in L2-08-G2; Amos Otis (`otisam01`) in L2-08-G3; Amos Otis (`otisam01`) in L2-08-G4; Amos Otis (`otisam01`) in L2-08-G5
-- Slot 7: Alex Gordon (`gordoal01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 8: Salvador Pérez (`perezsa02`) in R1-15-G1 (same starter in 13 later games)
-- Slot 9: Frank White (`whitefr01`) in R1-15-G1; Frank White (`whitefr01`) in R1-15-G2; Frank White (`whitefr01`) in R1-15-G3; Frank White (`whitefr01`) in R1-15-G4; Frank White (`whitefr01`) in R1-15-G5; Frank White (`whitefr01`) in W2-02-G1; Frank White (`whitefr01`) in W2-02-G2; Frank White (`whitefr01`) in W2-02-G3; Frank White (`whitefr01`) in W2-02-G4; Frank White (`whitefr01`) in L2-08-G1; Frank White (`whitefr01`) in L2-08-G2; Whit Merrifield (`merriwh01`) in L2-08-G3; Whit Merrifield (`merriwh01`) in L2-08-G4; Whit Merrifield (`merriwh01`) in L2-08-G5
+- Slot 1: Willie Wilson (`wilsowi02`) in R1-15-G1 (same starter in 14 later games)
+- Slot 2: Danny Tartabull (`tartada01`) in R1-15-G1; Danny Tartabull (`tartada01`) in R1-15-G2; Danny Tartabull (`tartada01`) in R1-15-G3; Danny Tartabull (`tartada01`) in R1-15-G4; Danny Tartabull (`tartada01`) in R1-15-G5; Danny Tartabull (`tartada01`) in W2-02-G1; Carlos Beltrán (`beltrca01`) in W2-02-G2; Carlos Beltrán (`beltrca01`) in W2-02-G3; Carlos Beltrán (`beltrca01`) in W2-02-G4; Danny Tartabull (`tartada01`) in L2-08-G1; Danny Tartabull (`tartada01`) in L2-08-G2; Danny Tartabull (`tartada01`) in L2-08-G3; Danny Tartabull (`tartada01`) in L2-08-G4; Danny Tartabull (`tartada01`) in L2-08-G5; Danny Tartabull (`tartada01`) in L2-08-G6
+- Slot 3: George Brett (`brettge01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 4: Bobby Witt Jr. (`wittbo02`) in R1-15-G1 (same starter in 14 later games)
+- Slot 5: Mike Sweeney (`sweenmi01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 6: Amos Otis (`otisam01`) in R1-15-G1; Amos Otis (`otisam01`) in R1-15-G2; Amos Otis (`otisam01`) in R1-15-G3; Amos Otis (`otisam01`) in R1-15-G4; Carlos Beltrán (`beltrca01`) in R1-15-G5; Amos Otis (`otisam01`) in W2-02-G1; Danny Tartabull (`tartada01`) in W2-02-G2; Danny Tartabull (`tartada01`) in W2-02-G3; Danny Tartabull (`tartada01`) in W2-02-G4; Amos Otis (`otisam01`) in L2-08-G1; Amos Otis (`otisam01`) in L2-08-G2; Amos Otis (`otisam01`) in L2-08-G3; Amos Otis (`otisam01`) in L2-08-G4; Amos Otis (`otisam01`) in L2-08-G5; Amos Otis (`otisam01`) in L2-08-G6
+- Slot 7: Alex Gordon (`gordoal01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 8: Salvador Pérez (`perezsa02`) in R1-15-G1 (same starter in 14 later games)
+- Slot 9: Frank White (`whitefr01`) in R1-15-G1; Frank White (`whitefr01`) in R1-15-G2; Frank White (`whitefr01`) in R1-15-G3; Frank White (`whitefr01`) in R1-15-G4; Frank White (`whitefr01`) in R1-15-G5; Frank White (`whitefr01`) in W2-02-G1; Frank White (`whitefr01`) in W2-02-G2; Frank White (`whitefr01`) in W2-02-G3; Frank White (`whitefr01`) in W2-02-G4; Frank White (`whitefr01`) in L2-08-G1; Frank White (`whitefr01`) in L2-08-G2; Whit Merrifield (`merriwh01`) in L2-08-G3; Whit Merrifield (`merriwh01`) in L2-08-G4; Whit Merrifield (`merriwh01`) in L2-08-G5; Whit Merrifield (`merriwh01`) in L2-08-G6
 - Slot 10: John Mayberry (`maybejo01`) in W2-02-G1; Hal McRae (`mcraeha01`) in W2-02-G2; John Mayberry (`maybejo01`) in W2-02-G3; Darrell Porter (`porteda02`) in W2-02-G4
 - Slot 11: Darrell Porter (`porteda02`) in W2-02-G1; Darrell Porter (`porteda02`) in W2-02-G3; John Mayberry (`maybejo01`) in W2-02-G4
 - Slot 12: Hal McRae (`mcraeha01`) in W2-02-G1
@@ -1809,6 +1814,7 @@ These approvals are prospective only. All genuine original card bodies, includin
 - Mark Gubicza (`gubicma01`) started L2-08-G3
 - Zack Greinke (`greinza01`) started L2-08-G4
 - David Cone (`coneda01`) started L2-08-G5
+- Kevin Appier (`appieke01`) started L2-08-G6
 
 ### Relievers who have appeared
 
