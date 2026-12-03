@@ -14,6 +14,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
+| Mike Trout | Los Angeles Angels | 75.0 | 33 | 14 | 16 | 2 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
@@ -21,7 +22,6 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Carlos Delgado | Toronto Blue Jays | 70.5 | 38 | 10 | 18 | 5 |
 | Hank Greenberg | Detroit Tigers | 70.5 | 36 | 13 | 16 | 4 |
-| Mike Trout | Los Angeles Angels | 70.5 | 31 | 13 | 16 | 2 |
 | Ralph Kiner | Pittsburgh Pirates | 70.0 | 39 | 12 | 16 | 7 |
 
 ## Cy Young
@@ -39,12 +39,12 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Ed Walsh | Chicago White Sox | 42.7 | 29.2 | 4 | 20 | 9 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
+| Jim Palmer | Baltimore Orioles | 36.7 | 27.0 | 3 | 19 | 7 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
 | Hal Newhouser | Detroit Tigers | 34.7 | 38.1 | 3 | 36 | 18 |
 | Bob Gibson | St. Louis Cardinals | 33.5 | 24.1 | 2 | 19 | 4 |
 | Dazzy Vance | Los Angeles Dodgers | 31.2 | 26.1 | 2 | 24 | 8 |
-| Lefty Grove | Philadelphia Athletics | 31.1 | 24.1 | 3 | 23 | 10 |
 
 ## Reliever
 

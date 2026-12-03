@@ -87,3 +87,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Minnesota Twins scored 10 against Toronto Blue Jays in L2-04-G3.
 - Seattle Mariners scored 13 against Houston Astros in L2-07-G5.
 - Houston Astros scored 11 against Seattle Mariners in L2-07-G6.
+- Baltimore Orioles scored 12 against Los Angeles Angels in L2-06-G1.
