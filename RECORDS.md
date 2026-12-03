@@ -11,6 +11,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 ## Ten or more strikeouts
 
 - Roger Clemens (Boston Red Sox), R1-03-G7: 16 K in 8.2 IP.
+- Nolan Ryan (Los Angeles Angels), L2-06-G2: 14 K in 8.0 IP.
 - Roger Clemens (Boston Red Sox), R1-03-G2: 14 K in 7.1 IP.
 - Nolan Ryan (Los Angeles Angels), L1-05-G2: 13 K in 8.0 IP.
 - Tommy Bridges (Detroit Tigers), R1-04-G4: 13 K in 7.2 IP.
