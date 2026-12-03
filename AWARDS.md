@@ -14,7 +14,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
-| Mike Trout | Los Angeles Angels | 75.0 | 33 | 14 | 16 | 2 |
+| Mike Trout | Los Angeles Angels | 76.5 | 34 | 14 | 16 | 2 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
