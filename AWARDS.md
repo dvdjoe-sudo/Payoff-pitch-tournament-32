@@ -11,12 +11,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
+| Mickey Cochrane | Philadelphia Athletics | 86.5 | 48 | 19 | 14 | 7 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Jimmie Foxx | Philadelphia Athletics | 77.5 | 43 | 13 | 17 | 6 |
-| Mickey Cochrane | Philadelphia Athletics | 77.5 | 43 | 18 | 11 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
+| Joe Berry | Philadelphia Athletics | 29.8 | 0 | 17.0 | 12 | 6 |
+| Ryan Helsley | St. Louis Cardinals | 29.1 | 2 | 11.0 | 4 | 3 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
-| Joe Berry | Philadelphia Athletics | 28.5 | 0 | 16.1 | 12 | 6 |
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
-| Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |

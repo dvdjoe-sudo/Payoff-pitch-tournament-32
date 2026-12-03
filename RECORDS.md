@@ -91,3 +91,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Baltimore Orioles scored 12 against Los Angeles Angels in L2-06-G1.
 - Baltimore Orioles scored 21 against Los Angeles Angels in L2-06-G6.
 - Philadelphia Athletics scored 17 against Kansas City Royals in L2-08-G1.
+- St. Louis Cardinals scored 10 against Philadelphia Athletics in L3-01-G2.
