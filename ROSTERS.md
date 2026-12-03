@@ -416,15 +416,15 @@ Official roster provided by the tournament owner. The lines are copied from that
 
 ### Lineup slots that have batted
 
-- Slot 1: Ozzie Smith (`smithoz01`) in R1-05-G1 (same starter in 16 later games)
-- Slot 2: Stan Musial (`musiast01`) in R1-05-G1 (same starter in 16 later games)
-- Slot 3: Rogers Hornsby (`hornsro01`) in R1-05-G1 (same starter in 16 later games)
-- Slot 4: Albert Pujols (`pujolal01`) in R1-05-G1 (same starter in 16 later games)
-- Slot 5: Jim Edmonds (`edmonji01`) in R1-05-G1; Jim Edmonds (`edmonji01`) in R1-05-G2; Lou Brock (`brocklo01`) in R1-05-G3; Lou Brock (`brocklo01`) in R1-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G1; Jim Edmonds (`edmonji01`) in W2-05-G2; Jim Edmonds (`edmonji01`) in W2-05-G3; Jim Edmonds (`edmonji01`) in W2-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G5; Jim Edmonds (`edmonji01`) in L2-01-G1; Jim Edmonds (`edmonji01`) in L2-01-G2; Jim Edmonds (`edmonji01`) in L2-01-G3; Jim Edmonds (`edmonji01`) in L2-01-G4; Jim Edmonds (`edmonji01`) in L2-01-G5; Jim Edmonds (`edmonji01`) in L3-01-G1; Jim Edmonds (`edmonji01`) in L3-01-G2; Jim Edmonds (`edmonji01`) in L3-01-G3
-- Slot 6: Joe Medwick (`medwijo01`) in R1-05-G1; Joe Medwick (`medwijo01`) in R1-05-G2; Joe Medwick (`medwijo01`) in R1-05-G3; Joe Medwick (`medwijo01`) in R1-05-G4; Joe Medwick (`medwijo01`) in W2-05-G1; Joe Medwick (`medwijo01`) in W2-05-G2; Joe Medwick (`medwijo01`) in W2-05-G3; Joe Medwick (`medwijo01`) in W2-05-G4; Joe Medwick (`medwijo01`) in W2-05-G5; Joe Medwick (`medwijo01`) in L2-01-G1; Joe Medwick (`medwijo01`) in L2-01-G2; Lou Brock (`brocklo01`) in L2-01-G3; Lou Brock (`brocklo01`) in L2-01-G4; Lou Brock (`brocklo01`) in L2-01-G5; Joe Medwick (`medwijo01`) in L3-01-G1; Joe Medwick (`medwijo01`) in L3-01-G2; Joe Medwick (`medwijo01`) in L3-01-G3
-- Slot 7: Enos Slaughter (`slaugen01`) in R1-05-G1; Enos Slaughter (`slaugen01`) in R1-05-G2; Enos Slaughter (`slaugen01`) in R1-05-G3; Enos Slaughter (`slaugen01`) in R1-05-G4; Enos Slaughter (`slaugen01`) in W2-05-G1; Enos Slaughter (`slaugen01`) in W2-05-G2; Enos Slaughter (`slaugen01`) in W2-05-G3; Mark McGwire (`mcgwima01`) in W2-05-G4; Mark McGwire (`mcgwima01`) in W2-05-G5; Mark McGwire (`mcgwima01`) in L2-01-G1; Mark McGwire (`mcgwima01`) in L2-01-G2; Mark McGwire (`mcgwima01`) in L2-01-G3; Mark McGwire (`mcgwima01`) in L2-01-G4; Mark McGwire (`mcgwima01`) in L2-01-G5; Enos Slaughter (`slaugen01`) in L3-01-G1; Enos Slaughter (`slaugen01`) in L3-01-G2; Enos Slaughter (`slaugen01`) in L3-01-G3
-- Slot 8: Yadier Molina (`molinya01`) in R1-05-G1 (same starter in 16 later games)
-- Slot 9: Ken Boyer (`boyerke01`) in R1-05-G1 (same starter in 16 later games)
+- Slot 1: Ozzie Smith (`smithoz01`) in R1-05-G1 (same starter in 17 later games)
+- Slot 2: Stan Musial (`musiast01`) in R1-05-G1 (same starter in 17 later games)
+- Slot 3: Rogers Hornsby (`hornsro01`) in R1-05-G1 (same starter in 17 later games)
+- Slot 4: Albert Pujols (`pujolal01`) in R1-05-G1 (same starter in 17 later games)
+- Slot 5: Jim Edmonds (`edmonji01`) in R1-05-G1; Jim Edmonds (`edmonji01`) in R1-05-G2; Lou Brock (`brocklo01`) in R1-05-G3; Lou Brock (`brocklo01`) in R1-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G1; Jim Edmonds (`edmonji01`) in W2-05-G2; Jim Edmonds (`edmonji01`) in W2-05-G3; Jim Edmonds (`edmonji01`) in W2-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G5; Jim Edmonds (`edmonji01`) in L2-01-G1; Jim Edmonds (`edmonji01`) in L2-01-G2; Jim Edmonds (`edmonji01`) in L2-01-G3; Jim Edmonds (`edmonji01`) in L2-01-G4; Jim Edmonds (`edmonji01`) in L2-01-G5; Jim Edmonds (`edmonji01`) in L3-01-G1; Jim Edmonds (`edmonji01`) in L3-01-G2; Jim Edmonds (`edmonji01`) in L3-01-G3; Jim Edmonds (`edmonji01`) in L3-01-G4
+- Slot 6: Joe Medwick (`medwijo01`) in R1-05-G1; Joe Medwick (`medwijo01`) in R1-05-G2; Joe Medwick (`medwijo01`) in R1-05-G3; Joe Medwick (`medwijo01`) in R1-05-G4; Joe Medwick (`medwijo01`) in W2-05-G1; Joe Medwick (`medwijo01`) in W2-05-G2; Joe Medwick (`medwijo01`) in W2-05-G3; Joe Medwick (`medwijo01`) in W2-05-G4; Joe Medwick (`medwijo01`) in W2-05-G5; Joe Medwick (`medwijo01`) in L2-01-G1; Joe Medwick (`medwijo01`) in L2-01-G2; Lou Brock (`brocklo01`) in L2-01-G3; Lou Brock (`brocklo01`) in L2-01-G4; Lou Brock (`brocklo01`) in L2-01-G5; Joe Medwick (`medwijo01`) in L3-01-G1; Joe Medwick (`medwijo01`) in L3-01-G2; Joe Medwick (`medwijo01`) in L3-01-G3; Joe Medwick (`medwijo01`) in L3-01-G4
+- Slot 7: Enos Slaughter (`slaugen01`) in R1-05-G1; Enos Slaughter (`slaugen01`) in R1-05-G2; Enos Slaughter (`slaugen01`) in R1-05-G3; Enos Slaughter (`slaugen01`) in R1-05-G4; Enos Slaughter (`slaugen01`) in W2-05-G1; Enos Slaughter (`slaugen01`) in W2-05-G2; Enos Slaughter (`slaugen01`) in W2-05-G3; Mark McGwire (`mcgwima01`) in W2-05-G4; Mark McGwire (`mcgwima01`) in W2-05-G5; Mark McGwire (`mcgwima01`) in L2-01-G1; Mark McGwire (`mcgwima01`) in L2-01-G2; Mark McGwire (`mcgwima01`) in L2-01-G3; Mark McGwire (`mcgwima01`) in L2-01-G4; Mark McGwire (`mcgwima01`) in L2-01-G5; Enos Slaughter (`slaugen01`) in L3-01-G1; Enos Slaughter (`slaugen01`) in L3-01-G2; Enos Slaughter (`slaugen01`) in L3-01-G3; Enos Slaughter (`slaugen01`) in L3-01-G4
+- Slot 8: Yadier Molina (`molinya01`) in R1-05-G1 (same starter in 17 later games)
+- Slot 9: Ken Boyer (`boyerke01`) in R1-05-G1 (same starter in 17 later games)
 
 ### Substitutes who have batted
 
@@ -452,6 +452,7 @@ Official roster provided by the tournament owner. The lines are copied from that
 - Bob Gibson (`gibsobo01`) started L3-01-G1
 - Dizzy Dean (`deandi01`) started L3-01-G2
 - Adam Wainwright (`wainwad01`) started L3-01-G3
+- Harry Brecheen (`brechha01`) started L3-01-G4
 
 ### Relievers who have appeared
 
@@ -1676,19 +1677,20 @@ Barry's original converted card stays in the historical card catalog, and the or
 
 ### Lineup slots that have batted
 
-- Slot 1: Eddie Collins (`collied01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 2: Mickey Cochrane (`cochrmi01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 3: Al Simmons (`simmoal01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 4: Jimmie Foxx (`foxxji01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 5: Bob Johnson (`johnsbo01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 6: Home Run Baker (`bakerfr01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 7: Wally Moses (`moseswa01`) in R1-16-G1; Wally Moses (`moseswa01`) in R1-16-G2; Wally Moses (`moseswa01`) in R1-16-G3; Wally Moses (`moseswa01`) in R1-16-G4; Wally Moses (`moseswa01`) in R1-16-G5; Wally Moses (`moseswa01`) in L1-03-G1; Wally Moses (`moseswa01`) in L1-03-G2; Wally Moses (`moseswa01`) in L1-03-G3; Wally Moses (`moseswa01`) in L1-03-G4; Wally Moses (`moseswa01`) in L1-03-G5; Wally Moses (`moseswa01`) in L1-03-G6; Wally Moses (`moseswa01`) in L2-08-G1; Wally Moses (`moseswa01`) in L2-08-G2; Wally Moses (`moseswa01`) in L2-08-G3; Wally Moses (`moseswa01`) in L2-08-G4; Wally Moses (`moseswa01`) in L2-08-G5; Wally Moses (`moseswa01`) in L2-08-G6; Wally Moses (`moseswa01`) in L3-01-G1; Danny Murphy (`murphda02`) in L3-01-G2; Danny Murphy (`murphda02`) in L3-01-G3
-- Slot 8: Eddie Joost (`joosted01`) in R1-16-G1 (same starter in 19 later games)
-- Slot 9: Ferris Fain (`fainfe01`) in R1-16-G1; Ferris Fain (`fainfe01`) in R1-16-G2; Ferris Fain (`fainfe01`) in R1-16-G3; Amos Strunk (`strunam01`) in R1-16-G4; Amos Strunk (`strunam01`) in R1-16-G5; Ferris Fain (`fainfe01`) in L1-03-G1; Ferris Fain (`fainfe01`) in L1-03-G2; Ferris Fain (`fainfe01`) in L1-03-G3; Elmer Valo (`valoel01`) in L1-03-G4; Elmer Valo (`valoel01`) in L1-03-G5; Elmer Valo (`valoel01`) in L1-03-G6; Ferris Fain (`fainfe01`) in L2-08-G1; Ferris Fain (`fainfe01`) in L2-08-G2; Ferris Fain (`fainfe01`) in L2-08-G3; Ferris Fain (`fainfe01`) in L2-08-G4; Max Bishop (`bishoma01`) in L2-08-G5; Max Bishop (`bishoma01`) in L2-08-G6; Ferris Fain (`fainfe01`) in L3-01-G1; Ferris Fain (`fainfe01`) in L3-01-G2; Ferris Fain (`fainfe01`) in L3-01-G3
+- Slot 1: Eddie Collins (`collied01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 2: Mickey Cochrane (`cochrmi01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 3: Al Simmons (`simmoal01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 4: Jimmie Foxx (`foxxji01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 5: Bob Johnson (`johnsbo01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 6: Home Run Baker (`bakerfr01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 7: Wally Moses (`moseswa01`) in R1-16-G1; Wally Moses (`moseswa01`) in R1-16-G2; Wally Moses (`moseswa01`) in R1-16-G3; Wally Moses (`moseswa01`) in R1-16-G4; Wally Moses (`moseswa01`) in R1-16-G5; Wally Moses (`moseswa01`) in L1-03-G1; Wally Moses (`moseswa01`) in L1-03-G2; Wally Moses (`moseswa01`) in L1-03-G3; Wally Moses (`moseswa01`) in L1-03-G4; Wally Moses (`moseswa01`) in L1-03-G5; Wally Moses (`moseswa01`) in L1-03-G6; Wally Moses (`moseswa01`) in L2-08-G1; Wally Moses (`moseswa01`) in L2-08-G2; Wally Moses (`moseswa01`) in L2-08-G3; Wally Moses (`moseswa01`) in L2-08-G4; Wally Moses (`moseswa01`) in L2-08-G5; Wally Moses (`moseswa01`) in L2-08-G6; Wally Moses (`moseswa01`) in L3-01-G1; Danny Murphy (`murphda02`) in L3-01-G2; Danny Murphy (`murphda02`) in L3-01-G3; Danny Murphy (`murphda02`) in L3-01-G4
+- Slot 8: Eddie Joost (`joosted01`) in R1-16-G1 (same starter in 20 later games)
+- Slot 9: Ferris Fain (`fainfe01`) in R1-16-G1; Ferris Fain (`fainfe01`) in R1-16-G2; Ferris Fain (`fainfe01`) in R1-16-G3; Amos Strunk (`strunam01`) in R1-16-G4; Amos Strunk (`strunam01`) in R1-16-G5; Ferris Fain (`fainfe01`) in L1-03-G1; Ferris Fain (`fainfe01`) in L1-03-G2; Ferris Fain (`fainfe01`) in L1-03-G3; Elmer Valo (`valoel01`) in L1-03-G4; Elmer Valo (`valoel01`) in L1-03-G5; Elmer Valo (`valoel01`) in L1-03-G6; Ferris Fain (`fainfe01`) in L2-08-G1; Ferris Fain (`fainfe01`) in L2-08-G2; Ferris Fain (`fainfe01`) in L2-08-G3; Ferris Fain (`fainfe01`) in L2-08-G4; Max Bishop (`bishoma01`) in L2-08-G5; Max Bishop (`bishoma01`) in L2-08-G6; Ferris Fain (`fainfe01`) in L3-01-G1; Ferris Fain (`fainfe01`) in L3-01-G2; Ferris Fain (`fainfe01`) in L3-01-G3; Ferris Fain (`fainfe01`) in L3-01-G4
 
 ### Substitutes who have batted
 
 - Ferris Fain (`fainfe01`), slot 10
+- Wally Moses (`moseswa01`), slot 10
 
 ### Starts, in the order the games were played
 
@@ -1712,6 +1714,7 @@ Barry's original converted card stays in the historical card catalog, and the or
 - Lefty Grove (`grovele01`) started L3-01-G1
 - Eddie Plank (`planked01`) started L3-01-G2
 - Rube Waddell (`wadderu01`) started L3-01-G3
+- Chief Bender (`bendech01`) started L3-01-G4
 
 ### Relievers who have appeared
 

@@ -11,18 +11,18 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
-| Mickey Cochrane | Philadelphia Athletics | 87.0 | 48 | 19 | 14 | 7 |
+| Mickey Cochrane | Philadelphia Athletics | 92.0 | 51 | 20 | 15 | 7 |
+| Jimmie Foxx | Philadelphia Athletics | 84.0 | 48 | 14 | 17 | 6 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
-| Jimmie Foxx | Philadelphia Athletics | 81.0 | 46 | 13 | 17 | 6 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
+| Bob Johnson | Philadelphia Athletics | 77.0 | 38 | 13 | 20 | 4 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
+| Stan Musial | St. Louis Cardinals | 75.0 | 42 | 16 | 14 | 1 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
-| Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
-| Rogers Hornsby | St. Louis Cardinals | 73.5 | 40 | 15 | 13 | 3 |
 
 ## Cy Young
 
