@@ -20,9 +20,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
+| Jimmie Foxx | Philadelphia Athletics | 73.5 | 41 | 12 | 17 | 6 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
-| Carlos Delgado | Toronto Blue Jays | 70.5 | 38 | 10 | 18 | 5 |
 
 ## Cy Young
 
