@@ -11,18 +11,18 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
-| Mickey Cochrane | Philadelphia Athletics | 86.5 | 48 | 19 | 14 | 7 |
+| Mickey Cochrane | Philadelphia Athletics | 87.0 | 48 | 19 | 14 | 7 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
+| Jimmie Foxx | Philadelphia Athletics | 81.0 | 46 | 13 | 17 | 6 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
-| Jimmie Foxx | Philadelphia Athletics | 77.5 | 43 | 13 | 17 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
-| Bob Johnson | Philadelphia Athletics | 72.5 | 36 | 12 | 19 | 4 |
+| Rogers Hornsby | St. Louis Cardinals | 73.5 | 40 | 15 | 13 | 3 |
 
 ## Cy Young
 
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
+| Jason Isringhausen | St. Louis Cardinals | 31.2 | 3 | 8.0 | 8 | 2 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
+| Ryan Helsley | St. Louis Cardinals | 30.3 | 2 | 12.1 | 4 | 4 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
 | Joe Berry | Philadelphia Athletics | 29.8 | 0 | 17.0 | 12 | 6 |
-| Ryan Helsley | St. Louis Cardinals | 29.1 | 2 | 11.0 | 4 | 3 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
-| Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |

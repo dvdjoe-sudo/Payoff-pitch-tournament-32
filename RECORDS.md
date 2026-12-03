@@ -16,6 +16,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Nolan Ryan (Los Angeles Angels), L1-05-G2: 13 K in 8.0 IP.
 - Tommy Bridges (Detroit Tigers), R1-04-G4: 13 K in 7.2 IP.
 - Lefty Gomez (New York Yankees), W3-01-G3: 13 K in 9.0 IP.
+- Rube Waddell (Philadelphia Athletics), L3-01-G3: 12 K in 9.0 IP.
 - Jacob deGrom (New York Mets), R1-12-G3: 12 K in 6.0 IP.
 - Hal Newhouser (Detroit Tigers), W3-04-G1: 12 K in 9.0 IP.
 - Grover Cleveland Alexander (Philadelphia Phillies), L1-01-G3: 11 K in 7.2 IP.
