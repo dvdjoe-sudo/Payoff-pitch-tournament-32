@@ -90,3 +90,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Houston Astros scored 11 against Seattle Mariners in L2-07-G6.
 - Baltimore Orioles scored 12 against Los Angeles Angels in L2-06-G1.
 - Baltimore Orioles scored 21 against Los Angeles Angels in L2-06-G6.
+- Philadelphia Athletics scored 17 against Kansas City Royals in L2-08-G1.
