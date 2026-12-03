@@ -15,9 +15,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
-| Mickey Cochrane | Philadelphia Athletics | 77.0 | 43 | 18 | 11 | 6 |
+| Jimmie Foxx | Philadelphia Athletics | 77.5 | 43 | 13 | 17 | 6 |
+| Mickey Cochrane | Philadelphia Athletics | 77.5 | 43 | 18 | 11 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
-| Jimmie Foxx | Philadelphia Athletics | 75.5 | 41 | 13 | 17 | 6 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
 | Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
@@ -31,9 +31,10 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
-| Lefty Grove | Philadelphia Athletics | 55.0 | 42.1 | 5 | 39 | 16 |
+| Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Greg Maddux | Atlanta Braves | 49.9 | 36.0 | 4 | 23 | 9 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
+| Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Warren Spahn | Atlanta Braves | 42.9 | 41.0 | 4 | 26 | 17 |
@@ -44,7 +45,6 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Jim Palmer | Baltimore Orioles | 36.7 | 33.0 | 4 | 26 | 16 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
-| Hal Newhouser | Detroit Tigers | 34.7 | 38.1 | 3 | 36 | 18 |
 
 ## Reliever
 
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
-| Joe Berry | Philadelphia Athletics | 30.6 | 0 | 15.1 | 11 | 3 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
+| Joe Berry | Philadelphia Athletics | 28.5 | 0 | 16.1 | 12 | 6 |
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
