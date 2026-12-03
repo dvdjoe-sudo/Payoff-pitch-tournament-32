@@ -10,19 +10,19 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
+| Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Dale Murphy | Atlanta Braves | 82.0 | 47 | 14 | 17 | 8 |
-| Mike Trout | Los Angeles Angels | 82.0 | 37 | 16 | 16 | 2 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
+| Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
-| Shohei Ohtani | Los Angeles Angels | 75.5 | 42 | 16 | 11 | 5 |
 | Willie Mays | San Francisco Giants | 75.0 | 45 | 15 | 15 | 5 |
 | Alex Rodriguez | Seattle Mariners | 74.0 | 41 | 15 | 13 | 6 |
+| Cal Ripken Jr. | Baltimore Orioles | 74.0 | 35 | 13 | 21 | 4 |
 | Ty Cobb | Detroit Tigers | 74.0 | 38 | 18 | 9 | 3 |
 | Nomar Garciaparra | Boston Red Sox | 72.0 | 41 | 11 | 18 | 5 |
 | Frank Howard | Texas Rangers | 71.5 | 39 | 12 | 17 | 6 |
 | Carlos Delgado | Toronto Blue Jays | 70.5 | 38 | 10 | 18 | 5 |
-| Hank Greenberg | Detroit Tigers | 70.5 | 36 | 13 | 16 | 4 |
 
 ## Cy Young
 
@@ -40,7 +40,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
-| Jim Palmer | Baltimore Orioles | 36.7 | 27.0 | 3 | 19 | 7 |
+| Jim Palmer | Baltimore Orioles | 36.7 | 33.0 | 4 | 26 | 16 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
 | Hal Newhouser | Detroit Tigers | 34.7 | 38.1 | 3 | 36 | 18 |
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
-| Troy Percival | Los Angeles Angels | 29.3 | 0 | 15.1 | 19 | 6 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
 | Francisco Rodríguez | Los Angeles Angels | 28.2 | 2 | 8.1 | 15 | 3 |
 | Roy Face | Pittsburgh Pirates | 28.0 | 1 | 12.1 | 7 | 3 |
 | Hoyt Wilhelm | San Francisco Giants | 27.5 | 1 | 14.2 | 13 | 8 |
+| Clem Labine | Los Angeles Dodgers | 27.0 | 1 | 11.0 | 15 | 4 |
