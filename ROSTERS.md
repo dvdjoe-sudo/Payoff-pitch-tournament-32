@@ -1464,15 +1464,15 @@ The six remaining relievers are Gregg Olson, Zach Britton, Félix Bautista, Stu 
 
 ### Lineup slots that have batted
 
-- Slot 1: Bobby Grich (`grichbo01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 2: Brady Anderson (`anderbr01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 3: Frank Robinson (`robinfr02`) in R1-15-G1 (same starter in 13 later games)
-- Slot 4: Eddie Murray (`murraed02`) in R1-15-G1; Eddie Murray (`murraed02`) in R1-15-G2; Eddie Murray (`murraed02`) in R1-15-G3; Eddie Murray (`murraed02`) in R1-15-G4; George Sisler (`sislege01`) in R1-15-G5; Eddie Murray (`murraed02`) in L1-02-G1; Eddie Murray (`murraed02`) in L1-02-G2; Eddie Murray (`murraed02`) in L1-02-G3; Eddie Murray (`murraed02`) in L1-02-G4; Eddie Murray (`murraed02`) in L1-02-G5; Eddie Murray (`murraed02`) in L2-06-G1; Eddie Murray (`murraed02`) in L2-06-G2; Eddie Murray (`murraed02`) in L2-06-G3; Eddie Murray (`murraed02`) in L2-06-G4
-- Slot 5: Boog Powell (`powelbo01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 6: Cal Ripken Jr. (`ripkeca01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 7: Brooks Robinson (`robinbr01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 8: Rick Dempsey (`dempsri01`) in R1-15-G1 (same starter in 13 later games)
-- Slot 9: Paul Blair (`blairpa01`) in R1-15-G1 (same starter in 13 later games)
+- Slot 1: Bobby Grich (`grichbo01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 2: Brady Anderson (`anderbr01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 3: Frank Robinson (`robinfr02`) in R1-15-G1 (same starter in 14 later games)
+- Slot 4: Eddie Murray (`murraed02`) in R1-15-G1; Eddie Murray (`murraed02`) in R1-15-G2; Eddie Murray (`murraed02`) in R1-15-G3; Eddie Murray (`murraed02`) in R1-15-G4; George Sisler (`sislege01`) in R1-15-G5; Eddie Murray (`murraed02`) in L1-02-G1; Eddie Murray (`murraed02`) in L1-02-G2; Eddie Murray (`murraed02`) in L1-02-G3; Eddie Murray (`murraed02`) in L1-02-G4; Eddie Murray (`murraed02`) in L1-02-G5; Eddie Murray (`murraed02`) in L2-06-G1; Eddie Murray (`murraed02`) in L2-06-G2; Eddie Murray (`murraed02`) in L2-06-G3; Eddie Murray (`murraed02`) in L2-06-G4; Eddie Murray (`murraed02`) in L2-06-G5
+- Slot 5: Boog Powell (`powelbo01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 6: Cal Ripken Jr. (`ripkeca01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 7: Brooks Robinson (`robinbr01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 8: Rick Dempsey (`dempsri01`) in R1-15-G1 (same starter in 14 later games)
+- Slot 9: Paul Blair (`blairpa01`) in R1-15-G1 (same starter in 14 later games)
 
 ### Substitutes who have batted
 
@@ -1496,6 +1496,7 @@ The six remaining relievers are Gregg Olson, Zach Britton, Félix Bautista, Stu 
 - Mike Mussina (`mussimi01`) started L2-06-G2
 - Dave McNally (`mcnalda01`) started L2-06-G3
 - Mike Cuellar (`cuellmi01`) started L2-06-G4
+- Mike Flanagan (`flanami01`) started L2-06-G5
 
 ### Relievers who have appeared
 
@@ -1960,15 +1961,15 @@ Existing original cards and played games, results, box scores, scoresheets, FAC 
 
 ### Lineup slots that have batted
 
-- Slot 1: Shohei Ohtani (`ohtansh01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 2: Mike Trout (`troutmi01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 3: Vladimir Guerrero (`guerrvl01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 4: Troy Glaus (`glaustr01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 5: Wally Joyner (`joynewa01`) in R1-13-G1; Wally Joyner (`joynewa01`) in R1-13-G2; Wally Joyner (`joynewa01`) in R1-13-G3; Wally Joyner (`joynewa01`) in R1-13-G4; Wally Joyner (`joynewa01`) in R1-13-G5; Wally Joyner (`joynewa01`) in R1-13-G6; Wally Joyner (`joynewa01`) in R1-13-G7; Wally Joyner (`joynewa01`) in L1-05-G1; Wally Joyner (`joynewa01`) in L1-05-G2; Wally Joyner (`joynewa01`) in L1-05-G3; Wally Joyner (`joynewa01`) in L1-05-G4; Wally Joyner (`joynewa01`) in L1-05-G5; Wally Joyner (`joynewa01`) in L1-05-G6; Wally Joyner (`joynewa01`) in L1-05-G7; Wally Joyner (`joynewa01`) in L2-06-G1; Wally Joyner (`joynewa01`) in L2-06-G2; Wally Joyner (`joynewa01`) in L2-06-G3; Rod Carew (`carewro01`) in L2-06-G4
-- Slot 6: Garret Anderson (`anderga01`) in R1-13-G1; Garret Anderson (`anderga01`) in R1-13-G2; Garret Anderson (`anderga01`) in R1-13-G3; Garret Anderson (`anderga01`) in R1-13-G4; Garret Anderson (`anderga01`) in R1-13-G5; Garret Anderson (`anderga01`) in R1-13-G6; Garret Anderson (`anderga01`) in R1-13-G7; Garret Anderson (`anderga01`) in L1-05-G1; Garret Anderson (`anderga01`) in L1-05-G2; Garret Anderson (`anderga01`) in L1-05-G3; Jim Edmonds (`edmonji01`) in L1-05-G4; Jim Edmonds (`edmonji01`) in L1-05-G5; Jim Edmonds (`edmonji01`) in L1-05-G6; Jim Edmonds (`edmonji01`) in L1-05-G7; Garret Anderson (`anderga01`) in L2-06-G1; Garret Anderson (`anderga01`) in L2-06-G2; Garret Anderson (`anderga01`) in L2-06-G3; Tim Salmon (`salmoti01`) in L2-06-G4
-- Slot 7: Bobby Grich (`grichbo01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 8: Jim Fregosi (`fregoji01`) in R1-13-G1 (same starter in 17 later games)
-- Slot 9: Bob Boone (`boonebo01`) in R1-13-G1; Bob Boone (`boonebo01`) in R1-13-G2; Bob Boone (`boonebo01`) in R1-13-G3; Bob Boone (`boonebo01`) in R1-13-G4; Bob Boone (`boonebo01`) in R1-13-G5; Bob Boone (`boonebo01`) in R1-13-G6; Bob Boone (`boonebo01`) in R1-13-G7; Bob Boone (`boonebo01`) in L1-05-G1; Bob Boone (`boonebo01`) in L1-05-G2; Bob Boone (`boonebo01`) in L1-05-G3; Bob Boone (`boonebo01`) in L1-05-G4; Bob Boone (`boonebo01`) in L1-05-G5; Bob Boone (`boonebo01`) in L1-05-G6; Bob Boone (`boonebo01`) in L1-05-G7; Bob Boone (`boonebo01`) in L2-06-G1; Bob Boone (`boonebo01`) in L2-06-G2; Bob Boone (`boonebo01`) in L2-06-G3; Mike Napoli (`napolmi01`) in L2-06-G4
+- Slot 1: Shohei Ohtani (`ohtansh01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 2: Mike Trout (`troutmi01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 3: Vladimir Guerrero (`guerrvl01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 4: Troy Glaus (`glaustr01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 5: Wally Joyner (`joynewa01`) in R1-13-G1; Wally Joyner (`joynewa01`) in R1-13-G2; Wally Joyner (`joynewa01`) in R1-13-G3; Wally Joyner (`joynewa01`) in R1-13-G4; Wally Joyner (`joynewa01`) in R1-13-G5; Wally Joyner (`joynewa01`) in R1-13-G6; Wally Joyner (`joynewa01`) in R1-13-G7; Wally Joyner (`joynewa01`) in L1-05-G1; Wally Joyner (`joynewa01`) in L1-05-G2; Wally Joyner (`joynewa01`) in L1-05-G3; Wally Joyner (`joynewa01`) in L1-05-G4; Wally Joyner (`joynewa01`) in L1-05-G5; Wally Joyner (`joynewa01`) in L1-05-G6; Wally Joyner (`joynewa01`) in L1-05-G7; Wally Joyner (`joynewa01`) in L2-06-G1; Wally Joyner (`joynewa01`) in L2-06-G2; Wally Joyner (`joynewa01`) in L2-06-G3; Rod Carew (`carewro01`) in L2-06-G4; Rod Carew (`carewro01`) in L2-06-G5
+- Slot 6: Garret Anderson (`anderga01`) in R1-13-G1; Garret Anderson (`anderga01`) in R1-13-G2; Garret Anderson (`anderga01`) in R1-13-G3; Garret Anderson (`anderga01`) in R1-13-G4; Garret Anderson (`anderga01`) in R1-13-G5; Garret Anderson (`anderga01`) in R1-13-G6; Garret Anderson (`anderga01`) in R1-13-G7; Garret Anderson (`anderga01`) in L1-05-G1; Garret Anderson (`anderga01`) in L1-05-G2; Garret Anderson (`anderga01`) in L1-05-G3; Jim Edmonds (`edmonji01`) in L1-05-G4; Jim Edmonds (`edmonji01`) in L1-05-G5; Jim Edmonds (`edmonji01`) in L1-05-G6; Jim Edmonds (`edmonji01`) in L1-05-G7; Garret Anderson (`anderga01`) in L2-06-G1; Garret Anderson (`anderga01`) in L2-06-G2; Garret Anderson (`anderga01`) in L2-06-G3; Tim Salmon (`salmoti01`) in L2-06-G4; Tim Salmon (`salmoti01`) in L2-06-G5
+- Slot 7: Bobby Grich (`grichbo01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 8: Jim Fregosi (`fregoji01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 9: Bob Boone (`boonebo01`) in R1-13-G1; Bob Boone (`boonebo01`) in R1-13-G2; Bob Boone (`boonebo01`) in R1-13-G3; Bob Boone (`boonebo01`) in R1-13-G4; Bob Boone (`boonebo01`) in R1-13-G5; Bob Boone (`boonebo01`) in R1-13-G6; Bob Boone (`boonebo01`) in R1-13-G7; Bob Boone (`boonebo01`) in L1-05-G1; Bob Boone (`boonebo01`) in L1-05-G2; Bob Boone (`boonebo01`) in L1-05-G3; Bob Boone (`boonebo01`) in L1-05-G4; Bob Boone (`boonebo01`) in L1-05-G5; Bob Boone (`boonebo01`) in L1-05-G6; Bob Boone (`boonebo01`) in L1-05-G7; Bob Boone (`boonebo01`) in L2-06-G1; Bob Boone (`boonebo01`) in L2-06-G2; Bob Boone (`boonebo01`) in L2-06-G3; Mike Napoli (`napolmi01`) in L2-06-G4; Mike Napoli (`napolmi01`) in L2-06-G5
 
 ### Substitutes who have batted
 
@@ -1997,6 +1998,7 @@ Existing original cards and played games, results, box scores, scoresheets, FAC 
 - Nolan Ryan (`ryanno01`) started L2-06-G2
 - Frank Tanana (`tananfr01`) started L2-06-G3
 - Jered Weaver (`weaveje02`) started L2-06-G4
+- Mark Langston (`langsma01`) started L2-06-G5
 
 ### Relievers who have appeared
 
