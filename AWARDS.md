@@ -8,7 +8,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dale Murphy | Atlanta Braves | 98.5 | 57 | 16 | 21 | 10 |
+| Dale Murphy | Atlanta Braves | 99.5 | 58 | 16 | 21 | 10 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
@@ -18,11 +18,11 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Stan Musial | St. Louis Cardinals | 79.0 | 45 | 16 | 15 | 1 |
 | Al Simmons | Philadelphia Athletics | 78.5 | 47 | 12 | 16 | 4 |
+| Yordan Alvarez | Houston Astros | 78.0 | 46 | 10 | 18 | 5 |
 | Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
 | Bob Johnson | Philadelphia Athletics | 77.5 | 38 | 13 | 20 | 4 |
-| Freddie Freeman | Atlanta Braves | 76.5 | 43 | 12 | 17 | 6 |
-| Honus Wagner | Pittsburgh Pirates | 76.5 | 42 | 19 | 12 | 3 |
-| Albert Pujols | St. Louis Cardinals | 75.5 | 37 | 17 | 15 | 3 |
+| Chipper Jones | Atlanta Braves | 77.5 | 46 | 16 | 11 | 5 |
+| Freddie Freeman | Atlanta Braves | 77.5 | 43 | 12 | 17 | 6 |
 
 ## Cy Young
 
