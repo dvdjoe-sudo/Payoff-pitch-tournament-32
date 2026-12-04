@@ -13,7 +13,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
-| Dale Murphy | Atlanta Braves | 83.0 | 48 | 14 | 17 | 8 |
+| Dale Murphy | Atlanta Braves | 84.0 | 49 | 14 | 17 | 8 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Stan Musial | St. Louis Cardinals | 79.0 | 45 | 16 | 15 | 1 |
@@ -53,9 +53,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aroldis Chapman | Cincinnati Reds | 50.0 | 5 | 13.0 | 20 | 6 |
+| Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Bobby Jenks | Chicago White Sox | 44.4 | 5 | 10.0 | 6 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
-| Craig Kimbrel | Atlanta Braves | 39.1 | 5 | 6.0 | 9 | 1 |
 | Jason Isringhausen | St. Louis Cardinals | 38.2 | 4 | 9.0 | 8 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
