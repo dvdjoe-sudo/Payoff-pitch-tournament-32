@@ -35,6 +35,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
+| Jim Palmer | Baltimore Orioles | 48.9 | 42.0 | 5 | 29 | 18 |
 | Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
@@ -42,7 +43,6 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
-| Jim Palmer | Baltimore Orioles | 36.7 | 33.0 | 4 | 26 | 16 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 | Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
 
