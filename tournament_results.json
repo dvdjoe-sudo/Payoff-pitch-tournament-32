@@ -209498,7 +209498,11 @@
      "player_id": "smoltjo01",
      "name": "John Smoltz"
     },
-    "S": null
+    "S": {
+     "team": "HOU",
+     "player_id": "pressry01",
+     "name": "Ryan Pressly"
+    }
    },
    "resolutions": null,
    "batting": [
