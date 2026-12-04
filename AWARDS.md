@@ -10,15 +10,15 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Dale Murphy | Atlanta Braves | 100.5 | 59 | 16 | 21 | 10 |
 | Yordan Alvarez | Houston Astros | 98.0 | 55 | 14 | 24 | 7 |
+| Freddie Freeman | Atlanta Braves | 95.0 | 51 | 14 | 23 | 8 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
-| Freddie Freeman | Atlanta Braves | 87.5 | 47 | 13 | 21 | 7 |
+| Eddie Mathews | Atlanta Braves | 89.0 | 52 | 17 | 15 | 8 |
+| Jeff Bagwell | Houston Astros | 86.0 | 53 | 16 | 11 | 7 |
 | Chipper Jones | Atlanta Braves | 84.5 | 50 | 17 | 13 | 6 |
-| Eddie Mathews | Atlanta Braves | 83.0 | 48 | 16 | 14 | 7 |
-| Jeff Bagwell | Houston Astros | 83.0 | 51 | 16 | 10 | 7 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Stan Musial | St. Louis Cardinals | 79.0 | 45 | 16 | 15 | 1 |
@@ -30,7 +30,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Greg Maddux | Atlanta Braves | 61.7 | 43.0 | 5 | 30 | 11 |
+| Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
