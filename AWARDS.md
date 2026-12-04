@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dale Murphy | Atlanta Braves | 99.5 | 58 | 16 | 21 | 10 |
+| Dale Murphy | Atlanta Braves | 100.5 | 59 | 16 | 21 | 10 |
+| Yordan Alvarez | Houston Astros | 98.0 | 55 | 14 | 24 | 7 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
+| Freddie Freeman | Atlanta Braves | 87.5 | 47 | 13 | 21 | 7 |
+| Chipper Jones | Atlanta Braves | 84.5 | 50 | 17 | 13 | 6 |
+| Eddie Mathews | Atlanta Braves | 83.0 | 48 | 16 | 14 | 7 |
+| Jeff Bagwell | Houston Astros | 83.0 | 51 | 16 | 10 | 7 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
 | Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 | Stan Musial | St. Louis Cardinals | 79.0 | 45 | 16 | 15 | 1 |
 | Al Simmons | Philadelphia Athletics | 78.5 | 47 | 12 | 16 | 4 |
-| Yordan Alvarez | Houston Astros | 78.0 | 46 | 10 | 18 | 5 |
-| Al Kaline | Detroit Tigers | 77.5 | 43 | 13 | 15 | 5 |
-| Bob Johnson | Philadelphia Athletics | 77.5 | 38 | 13 | 20 | 4 |
-| Chipper Jones | Atlanta Braves | 77.5 | 46 | 16 | 11 | 5 |
-| Freddie Freeman | Atlanta Braves | 77.5 | 43 | 12 | 17 | 6 |
 
 ## Cy Young
 

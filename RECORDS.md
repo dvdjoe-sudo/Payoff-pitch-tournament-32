@@ -94,3 +94,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Philadelphia Athletics scored 17 against Kansas City Royals in L2-08-G1.
 - St. Louis Cardinals scored 10 against Philadelphia Athletics in L3-01-G2.
 - Atlanta Braves scored 11 against Houston Astros in L3-02-G3.
+- Houston Astros scored 18 against Atlanta Braves in L3-02-G5.
