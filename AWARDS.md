@@ -18,11 +18,11 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
 | Jeff Bagwell | Houston Astros | 89.0 | 56 | 16 | 11 | 7 |
-| Cal Ripken Jr. | Baltimore Orioles | 87.5 | 42 | 15 | 25 | 5 |
+| Cal Ripken Jr. | Baltimore Orioles | 88.0 | 42 | 15 | 25 | 5 |
 | Chipper Jones | Atlanta Braves | 86.0 | 51 | 17 | 13 | 6 |
-| Eric Davis | Cincinnati Reds | 82.0 | 40 | 17 | 19 | 7 |
+| Eric Davis | Cincinnati Reds | 85.5 | 41 | 18 | 20 | 7 |
+| Brooks Robinson | Baltimore Orioles | 82.5 | 45 | 16 | 20 | 5 |
 | Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
-| Shohei Ohtani | Los Angeles Angels | 79.5 | 44 | 18 | 11 | 5 |
 
 ## Cy Young
 
@@ -52,7 +52,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Aroldis Chapman | Cincinnati Reds | 50.0 | 5 | 13.0 | 20 | 6 |
+| Aroldis Chapman | Cincinnati Reds | 57.8 | 6 | 14.0 | 22 | 6 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Bobby Jenks | Chicago White Sox | 44.4 | 5 | 10.0 | 6 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Joe Berry | Philadelphia Athletics | 31.8 | 0 | 18.0 | 12 | 6 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
+| Clay Carroll | Cincinnati Reds | 30.7 | 1 | 15.1 | 10 | 6 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 30.3 | 2 | 12.1 | 4 | 4 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
-| Clay Carroll | Cincinnati Reds | 29.4 | 1 | 14.1 | 8 | 5 |
 | Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
