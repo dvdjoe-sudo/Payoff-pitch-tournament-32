@@ -16,13 +16,13 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
-| Cal Ripken Jr. | Baltimore Orioles | 91.0 | 44 | 16 | 25 | 5 |
+| Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
+| Brooks Robinson | Baltimore Orioles | 90.5 | 49 | 17 | 22 | 5 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
+| Boog Powell | Baltimore Orioles | 89.5 | 49 | 22 | 12 | 6 |
+| Frank Robinson | Cincinnati Reds | 89.5 | 54 | 12 | 20 | 6 |
 | Jeff Bagwell | Houston Astros | 89.0 | 56 | 16 | 11 | 7 |
-| Boog Powell | Baltimore Orioles | 87.5 | 48 | 21 | 12 | 6 |
-| Frank Robinson | Cincinnati Reds | 87.5 | 53 | 12 | 19 | 6 |
-| Eric Davis | Cincinnati Reds | 87.0 | 42 | 19 | 20 | 7 |
-| Chipper Jones | Atlanta Braves | 86.0 | 51 | 17 | 13 | 6 |
+| Eric Davis | Cincinnati Reds | 88.5 | 43 | 19 | 20 | 7 |
 
 ## Cy Young
 
@@ -58,8 +58,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jason Isringhausen | St. Louis Cardinals | 38.2 | 4 | 9.0 | 8 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
+| Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
-| Clay Carroll | Cincinnati Reds | 33.1 | 1 | 16.1 | 11 | 6 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Joe Berry | Philadelphia Athletics | 31.8 | 0 | 18.0 | 12 | 6 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
