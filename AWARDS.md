@@ -33,8 +33,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Jim Palmer | Baltimore Orioles | 63.4 | 51.0 | 6 | 34 | 18 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
+| Ed Walsh | Chicago White Sox | 57.3 | 43.2 | 5 | 30 | 14 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
-| Ed Walsh | Chicago White Sox | 54.4 | 37.1 | 5 | 23 | 10 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
@@ -52,8 +52,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
+| Bobby Jenks | Chicago White Sox | 59.6 | 7 | 12.0 | 9 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
-| Bobby Jenks | Chicago White Sox | 52.2 | 6 | 11.0 | 8 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jason Isringhausen | St. Louis Cardinals | 38.2 | 4 | 9.0 | 8 | 2 |
@@ -66,4 +66,4 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 30.3 | 2 | 12.1 | 4 | 4 |
 | Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
-| Willie Hernandez | Detroit Tigers | 29.0 | 2 | 10.1 | 7 | 3 |
+| Joe Nathan | Minnesota Twins | 29.1 | 2 | 8.2 | 12 | 2 |

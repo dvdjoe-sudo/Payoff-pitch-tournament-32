@@ -1110,7 +1110,7 @@ Tug McGraw, Ron Reed, Brad Lidge and Ranger Suárez move into bullpen slots 3, 4
 
 ## 12. Minnesota Twins (MIN)
 
-Bracket: losers. Series losses: 1. Full 26 Index: 808.5.
+Bracket: eliminated. Series losses: 2. Full 26 Index: 808.5.
 
 Manager: Tom Kelly (1986-2001, 16).
 
@@ -1170,15 +1170,15 @@ Firpo Marberry takes bullpen slot 4, and Jhoan Duran and Taylor Rogers move to b
 
 ### Lineup slots that have batted
 
-- Slot 1: Rod Carew (`carewro01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 2: Joe Mauer (`mauerjo01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 3: Kirby Puckett (`puckeki01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 4: Harmon Killebrew (`killeha01`) in R1-12-G1; Harmon Killebrew (`killeha01`) in R1-12-G2; Byron Buxton (`buxtoby01`) in R1-12-G3; Byron Buxton (`buxtoby01`) in R1-12-G4; Goose Goslin (`gosligo01`) in R1-12-G5; Harmon Killebrew (`killeha01`) in W2-06-G1; Harmon Killebrew (`killeha01`) in W2-06-G2; Harmon Killebrew (`killeha01`) in W2-06-G3; Harmon Killebrew (`killeha01`) in W2-06-G4; Harmon Killebrew (`killeha01`) in L2-04-G1; Harmon Killebrew (`killeha01`) in L2-04-G2; Harmon Killebrew (`killeha01`) in L2-04-G3; Harmon Killebrew (`killeha01`) in L2-04-G4; Harmon Killebrew (`killeha01`) in L2-04-G5; Harmon Killebrew (`killeha01`) in L3-04-G1; Harmon Killebrew (`killeha01`) in L3-04-G2; Harmon Killebrew (`killeha01`) in L3-04-G3; Harmon Killebrew (`killeha01`) in L3-04-G4; Harmon Killebrew (`killeha01`) in L3-04-G5
-- Slot 5: Goose Goslin (`gosligo01`) in R1-12-G1; Goose Goslin (`gosligo01`) in R1-12-G2; Harmon Killebrew (`killeha01`) in R1-12-G3; Harmon Killebrew (`killeha01`) in R1-12-G4; Harmon Killebrew (`killeha01`) in R1-12-G5; Goose Goslin (`gosligo01`) in W2-06-G1; Goose Goslin (`gosligo01`) in W2-06-G2; Goose Goslin (`gosligo01`) in W2-06-G3; Goose Goslin (`gosligo01`) in W2-06-G4; Goose Goslin (`gosligo01`) in L2-04-G1; Goose Goslin (`gosligo01`) in L2-04-G2; Goose Goslin (`gosligo01`) in L2-04-G3; Goose Goslin (`gosligo01`) in L2-04-G4; Goose Goslin (`gosligo01`) in L2-04-G5; Goose Goslin (`gosligo01`) in L3-04-G1; Sam Rice (`ricesa01`) in L3-04-G2; Byron Buxton (`buxtoby01`) in L3-04-G3; Byron Buxton (`buxtoby01`) in L3-04-G4; Byron Buxton (`buxtoby01`) in L3-04-G5
-- Slot 6: Tony Oliva (`olivato01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 7: Kent Hrbek (`hrbekke01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 8: Joe Cronin (`cronijo01`) in R1-12-G1 (same starter in 18 later games)
-- Slot 9: Gary Gaetti (`gaettga01`) in R1-12-G1 (same starter in 18 later games)
+- Slot 1: Rod Carew (`carewro01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 2: Joe Mauer (`mauerjo01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 3: Kirby Puckett (`puckeki01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 4: Harmon Killebrew (`killeha01`) in R1-12-G1; Harmon Killebrew (`killeha01`) in R1-12-G2; Byron Buxton (`buxtoby01`) in R1-12-G3; Byron Buxton (`buxtoby01`) in R1-12-G4; Goose Goslin (`gosligo01`) in R1-12-G5; Harmon Killebrew (`killeha01`) in W2-06-G1; Harmon Killebrew (`killeha01`) in W2-06-G2; Harmon Killebrew (`killeha01`) in W2-06-G3; Harmon Killebrew (`killeha01`) in W2-06-G4; Harmon Killebrew (`killeha01`) in L2-04-G1; Harmon Killebrew (`killeha01`) in L2-04-G2; Harmon Killebrew (`killeha01`) in L2-04-G3; Harmon Killebrew (`killeha01`) in L2-04-G4; Harmon Killebrew (`killeha01`) in L2-04-G5; Harmon Killebrew (`killeha01`) in L3-04-G1; Harmon Killebrew (`killeha01`) in L3-04-G2; Harmon Killebrew (`killeha01`) in L3-04-G3; Harmon Killebrew (`killeha01`) in L3-04-G4; Harmon Killebrew (`killeha01`) in L3-04-G5; Harmon Killebrew (`killeha01`) in L3-04-G6
+- Slot 5: Goose Goslin (`gosligo01`) in R1-12-G1; Goose Goslin (`gosligo01`) in R1-12-G2; Harmon Killebrew (`killeha01`) in R1-12-G3; Harmon Killebrew (`killeha01`) in R1-12-G4; Harmon Killebrew (`killeha01`) in R1-12-G5; Goose Goslin (`gosligo01`) in W2-06-G1; Goose Goslin (`gosligo01`) in W2-06-G2; Goose Goslin (`gosligo01`) in W2-06-G3; Goose Goslin (`gosligo01`) in W2-06-G4; Goose Goslin (`gosligo01`) in L2-04-G1; Goose Goslin (`gosligo01`) in L2-04-G2; Goose Goslin (`gosligo01`) in L2-04-G3; Goose Goslin (`gosligo01`) in L2-04-G4; Goose Goslin (`gosligo01`) in L2-04-G5; Goose Goslin (`gosligo01`) in L3-04-G1; Sam Rice (`ricesa01`) in L3-04-G2; Byron Buxton (`buxtoby01`) in L3-04-G3; Byron Buxton (`buxtoby01`) in L3-04-G4; Byron Buxton (`buxtoby01`) in L3-04-G5; Byron Buxton (`buxtoby01`) in L3-04-G6
+- Slot 6: Tony Oliva (`olivato01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 7: Kent Hrbek (`hrbekke01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 8: Joe Cronin (`cronijo01`) in R1-12-G1 (same starter in 19 later games)
+- Slot 9: Gary Gaetti (`gaettga01`) in R1-12-G1 (same starter in 19 later games)
 
 ### Substitutes who have batted
 
@@ -1209,6 +1209,7 @@ Firpo Marberry takes bullpen slot 4, and Jhoan Duran and Taylor Rogers move to b
 - Bert Blyleven (`blylebe01`) started L3-04-G3
 - Jim Kaat (`kaatji01`) started L3-04-G4
 - Walter Johnson (`johnswa01`) started L3-04-G5
+- Taylor Rogers (`rogerta01`) started L3-04-G6
 
 ### Relievers who have appeared
 
@@ -1393,15 +1394,15 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 
 ### Lineup slots that have batted
 
-- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1; Chet Lemon (`lemonch01`) in L2-05-G2; Chet Lemon (`lemonch01`) in L2-05-G3; Fielder Jones (`jonesfi01`) in L2-05-G4; Fielder Jones (`jonesfi01`) in L2-05-G5; Fielder Jones (`jonesfi01`) in L2-05-G6; Fielder Jones (`jonesfi01`) in L3-04-G1; Fielder Jones (`jonesfi01`) in L3-04-G2; Fielder Jones (`jonesfi01`) in L3-04-G3; Fielder Jones (`jonesfi01`) in L3-04-G4; Fielder Jones (`jonesfi01`) in L3-04-G5
-- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 19 later games)
-- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 19 later games)
-- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 19 later games)
-- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 19 later games)
-- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1; Robin Ventura (`venturo01`) in R1-14-G2; Robin Ventura (`venturo01`) in R1-14-G3; Robin Ventura (`venturo01`) in R1-14-G4; Robin Ventura (`venturo01`) in W2-04-G1; Robin Ventura (`venturo01`) in W2-04-G2; Robin Ventura (`venturo01`) in W2-04-G3; Robin Ventura (`venturo01`) in W2-04-G4; Robin Ventura (`venturo01`) in W2-04-G5; Robin Ventura (`venturo01`) in L2-05-G1; Robin Ventura (`venturo01`) in L2-05-G2; Robin Ventura (`venturo01`) in L2-05-G3; Robin Ventura (`venturo01`) in L2-05-G4; Robin Ventura (`venturo01`) in L2-05-G5; Nellie Fox (`foxne01`) in L2-05-G6; Robin Ventura (`venturo01`) in L3-04-G1; Nellie Fox (`foxne01`) in L3-04-G2; Nellie Fox (`foxne01`) in L3-04-G3; Nellie Fox (`foxne01`) in L3-04-G4; Nellie Fox (`foxne01`) in L3-04-G5
-- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 19 later games)
-- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 19 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 19 later games)
+- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1; Chet Lemon (`lemonch01`) in L2-05-G2; Chet Lemon (`lemonch01`) in L2-05-G3; Fielder Jones (`jonesfi01`) in L2-05-G4; Fielder Jones (`jonesfi01`) in L2-05-G5; Fielder Jones (`jonesfi01`) in L2-05-G6; Fielder Jones (`jonesfi01`) in L3-04-G1; Fielder Jones (`jonesfi01`) in L3-04-G2; Fielder Jones (`jonesfi01`) in L3-04-G3; Fielder Jones (`jonesfi01`) in L3-04-G4; Fielder Jones (`jonesfi01`) in L3-04-G5; Fielder Jones (`jonesfi01`) in L3-04-G6
+- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 20 later games)
+- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 20 later games)
+- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 20 later games)
+- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 20 later games)
+- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1; Robin Ventura (`venturo01`) in R1-14-G2; Robin Ventura (`venturo01`) in R1-14-G3; Robin Ventura (`venturo01`) in R1-14-G4; Robin Ventura (`venturo01`) in W2-04-G1; Robin Ventura (`venturo01`) in W2-04-G2; Robin Ventura (`venturo01`) in W2-04-G3; Robin Ventura (`venturo01`) in W2-04-G4; Robin Ventura (`venturo01`) in W2-04-G5; Robin Ventura (`venturo01`) in L2-05-G1; Robin Ventura (`venturo01`) in L2-05-G2; Robin Ventura (`venturo01`) in L2-05-G3; Robin Ventura (`venturo01`) in L2-05-G4; Robin Ventura (`venturo01`) in L2-05-G5; Nellie Fox (`foxne01`) in L2-05-G6; Robin Ventura (`venturo01`) in L3-04-G1; Nellie Fox (`foxne01`) in L3-04-G2; Nellie Fox (`foxne01`) in L3-04-G3; Nellie Fox (`foxne01`) in L3-04-G4; Nellie Fox (`foxne01`) in L3-04-G5; Nellie Fox (`foxne01`) in L3-04-G6
+- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 20 later games)
+- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 20 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 20 later games)
 
 ### Substitutes who have batted
 
@@ -1431,6 +1432,7 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 - Chris Sale (`salech01`) started L3-04-G3
 - Ted Lyons (`lyonste01`) started L3-04-G4
 - Mark Buehrle (`buehrma01`) started L3-04-G5
+- Ed Walsh (`walshed01`) started L3-04-G6
 
 ### Relievers who have appeared
 
