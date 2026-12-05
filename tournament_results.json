@@ -22879,6 +22879,140 @@
     "STL": 2,
     "COL": 0
    },
+   "defense": {
+    "STL": {
+     "players": {
+      "boyerke01": {
+       "name": "Ken Boyer",
+       "po": 0,
+       "a": 3,
+       "e": 0
+      },
+      "brechha01": {
+       "name": "Harry Brecheen",
+       "po": 0,
+       "a": 0,
+       "e": 1
+      },
+      "brocklo01": {
+       "name": "Lou Brock",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "hornsro01": {
+       "name": "Rogers Hornsby",
+       "po": 1,
+       "a": 1,
+       "e": 0
+      },
+      "medwijo01": {
+       "name": "Joe Medwick",
+       "po": 5,
+       "a": 0,
+       "e": 1
+      },
+      "molinya01": {
+       "name": "Yadier Molina",
+       "po": 12,
+       "a": 0,
+       "e": 0
+      },
+      "musiast01": {
+       "name": "Stan Musial",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "pujolal01": {
+       "name": "Albert Pujols",
+       "po": 4,
+       "a": 0,
+       "e": 0
+      },
+      "smithoz01": {
+       "name": "Ozzie Smith",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "brechha01": 0,
+      "suttebr01": 0,
+      "helslry01": 0
+     },
+     "pb": {
+      "molinya01": 0
+     }
+    },
+    "COL": {
+     "players": {
+      "arenano01": {
+       "name": "Nolan Arenado",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "burksel01": {
+       "name": "Ellis Burks",
+       "po": 4,
+       "a": 0,
+       "e": 0
+      },
+      "heltoto01": {
+       "name": "Todd Helton",
+       "po": 6,
+       "a": 0,
+       "e": 0
+      },
+      "hollima01": {
+       "name": "Matt Holliday",
+       "po": 3,
+       "a": 0,
+       "e": 0
+      },
+      "lemahdj01": {
+       "name": "DJ LeMahieu",
+       "po": 2,
+       "a": 1,
+       "e": 0
+      },
+      "marquge01": {
+       "name": "German Marquez",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "torreyo01": {
+       "name": "Yorvit Torrealba",
+       "po": 6,
+       "a": 0,
+       "e": 0
+      },
+      "tulowtr01": {
+       "name": "Troy Tulowitzki",
+       "po": 2,
+       "a": 2,
+       "e": 0
+      },
+      "walkela01": {
+       "name": "Larry Walker",
+       "po": 4,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "marquge01": 1,
+      "loganbo02": 0,
+      "betanra01": 0
+     },
+     "pb": {
+      "torreyo01": 0
+     }
+    }
+   },
    "final_grades": {
     "Tony La Russa": {
      "team": "STL",
