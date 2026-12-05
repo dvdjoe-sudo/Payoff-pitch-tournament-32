@@ -12090,6 +12090,133 @@
     "BOS": 0,
     "TB": 0
    },
+   "defense": {
+    "BOS": {
+     "players": {
+      "boggswa01": {
+       "name": "Wade Boggs",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "fiskca01": {
+       "name": "Carlton Fisk",
+       "po": 16,
+       "a": 0,
+       "e": 0
+      },
+      "foxxji01": {
+       "name": "Jimmie Foxx",
+       "po": 8,
+       "a": 0,
+       "e": 0
+      },
+      "garcino01": {
+       "name": "Nomar Garciaparra",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "pedrodu01": {
+       "name": "Dustin Pedroia",
+       "po": 1,
+       "a": 4,
+       "e": 0
+      },
+      "speaktr01": {
+       "name": "Tris Speaker",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      },
+      "willite01": {
+       "name": "Ted Williams",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "clemero02": 0,
+      "papeljo01": 0
+     },
+     "pb": {
+      "fiskca01": 0
+     }
+    },
+    "TB": {
+     "players": {
+      "bartlja01": {
+       "name": "Jason Bartlett",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      },
+      "crawfca02": {
+       "name": "Carl Crawford",
+       "po": 5,
+       "a": 0,
+       "e": 0
+      },
+      "hallto02": {
+       "name": "Toby Hall",
+       "po": 8,
+       "a": 0,
+       "e": 0
+      },
+      "kiermke01": {
+       "name": "Kevin Kiermaier",
+       "po": 3,
+       "a": 0,
+       "e": 0
+      },
+      "longoev01": {
+       "name": "Evan Longoria",
+       "po": 1,
+       "a": 2,
+       "e": 0
+      },
+      "lowebr01": {
+       "name": "Brandon Lowe",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      },
+      "mcgeeja01": {
+       "name": "Jake McGee",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      },
+      "penaca01": {
+       "name": "Carlos Pena",
+       "po": 5,
+       "a": 0,
+       "e": 0
+      },
+      "shielja02": {
+       "name": "James Shields",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      },
+      "zobribe01": {
+       "name": "Ben Zobrist",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "shielja02": 0,
+      "howeljp01": 0,
+      "mcgeeja01": 0
+     },
+     "pb": {
+      "hallto02": 0
+     }
+    }
+   },
    "final_grades": {
     "Kevin Cash": {
      "team": "TB",
@@ -13453,6 +13580,121 @@
    "team_errors": {
     "BOS": 0,
     "TB": 0
+   },
+   "defense": {
+    "BOS": {
+     "players": {
+      "boggswa01": {
+       "name": "Wade Boggs",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      },
+      "fiskca01": {
+       "name": "Carlton Fisk",
+       "po": 12,
+       "a": 1,
+       "e": 0
+      },
+      "foxxji01": {
+       "name": "Jimmie Foxx",
+       "po": 6,
+       "a": 0,
+       "e": 0
+      },
+      "garcino01": {
+       "name": "Nomar Garciaparra",
+       "po": 2,
+       "a": 2,
+       "e": 0
+      },
+      "papeljo01": {
+       "name": "Jonathan Papelbon",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "pedrodu01": {
+       "name": "Dustin Pedroia",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "willite01": {
+       "name": "Ted Williams",
+       "po": 3,
+       "a": 0,
+       "e": 0
+      },
+      "woodjo02": {
+       "name": "Smoky Joe Wood",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      }
+     },
+     "wp": {
+      "woodjo02": 0,
+      "radatdi01": 0,
+      "papeljo01": 0
+     },
+     "pb": {
+      "fiskca01": 0
+     }
+    },
+    "TB": {
+     "players": {
+      "bartlja01": {
+       "name": "Jason Bartlett",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "crawfca02": {
+       "name": "Carl Crawford",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      },
+      "hallto02": {
+       "name": "Toby Hall",
+       "po": 8,
+       "a": 1,
+       "e": 0
+      },
+      "kiermke01": {
+       "name": "Kevin Kiermaier",
+       "po": 5,
+       "a": 0,
+       "e": 0
+      },
+      "longoev01": {
+       "name": "Evan Longoria",
+       "po": 1,
+       "a": 1,
+       "e": 0
+      },
+      "lowebr01": {
+       "name": "Brandon Lowe",
+       "po": 3,
+       "a": 5,
+       "e": 0
+      },
+      "penaca01": {
+       "name": "Carlos Pena",
+       "po": 9,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "mcclash01": 0,
+      "fairbpe01": 0
+     },
+     "pb": {
+      "hallto02": 0
+     }
+    }
    },
    "final_grades": {
     "Terry Francona": {
