@@ -44257,6 +44257,147 @@
     "MIL": 1,
     "LAD": 1
    },
+   "defense": {
+    "MIL": {
+     "players": {
+      "caldwmi01": {
+       "name": "Mike Caldwell",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      },
+      "contrwi02": {
+       "name": "William Contreras",
+       "po": 10,
+       "a": 0,
+       "e": 0
+      },
+      "coopece01": {
+       "name": "Cecil Cooper",
+       "po": 9,
+       "a": 0,
+       "e": 0
+      },
+      "haderjo01": {
+       "name": "Josh Hader",
+       "po": 0,
+       "a": 1,
+       "e": 0
+      },
+      "jenkige01": {
+       "name": "Geoff Jenkins",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "molitpa01": {
+       "name": "Paul Molitor",
+       "po": 0,
+       "a": 2,
+       "e": 1
+      },
+      "surhobj01": {
+       "name": "B.J. Surhoff",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "turanbr02": {
+       "name": "Brice Turang",
+       "po": 3,
+       "a": 2,
+       "e": 0
+      },
+      "yelicch01": {
+       "name": "Christian Yelich",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "yountro01": {
+       "name": "Robin Yount",
+       "po": 1,
+       "a": 2,
+       "e": 0
+      }
+     },
+     "wp": {
+      "caldwmi01": 0,
+      "fingero01": 1,
+      "haderjo01": 0
+     },
+     "pb": {
+      "contrwi02": 0,
+      "surhobj01": 0
+     }
+    },
+    "LAD": {
+     "players": {
+      "bettsmo01": {
+       "name": "Mookie Betts",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "camparo01": {
+       "name": "Roy Campanella",
+       "po": 11,
+       "a": 1,
+       "e": 0
+      },
+      "ceyro01": {
+       "name": "Ron Cey",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "garvest01": {
+       "name": "Steve Garvey",
+       "po": 12,
+       "a": 0,
+       "e": 0
+      },
+      "hershor01": {
+       "name": "Orel Hershiser",
+       "po": 0,
+       "a": 2,
+       "e": 0
+      },
+      "reesepe01": {
+       "name": "Pee Wee Reese",
+       "po": 1,
+       "a": 1,
+       "e": 1
+      },
+      "robinja02": {
+       "name": "Jackie Robinson",
+       "po": 1,
+       "a": 3,
+       "e": 0
+      },
+      "snidedu01": {
+       "name": "Duke Snider",
+       "po": 2,
+       "a": 0,
+       "e": 0
+      },
+      "wheatza01": {
+       "name": "Zack Wheat",
+       "po": 1,
+       "a": 0,
+       "e": 0
+      }
+     },
+     "wp": {
+      "hershor01": 0,
+      "janseke01": 0,
+      "gagneer01": 0
+     },
+     "pb": {
+      "camparo01": 0
+     }
+    }
+   },
    "final_grades": {
     "Pat Murphy": {
      "team": "MIL",
