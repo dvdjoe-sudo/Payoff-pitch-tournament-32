@@ -44,7 +44,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
 | Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
-| Lefty Gomez | New York Yankees | 35.0 | 24.1 | 2 | 31 | 6 |
+| Red Faber | Chicago White Sox | 35.2 | 30.2 | 3 | 15 | 10 |
 
 ## Reliever
 
