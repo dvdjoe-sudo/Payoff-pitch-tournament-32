@@ -16,13 +16,13 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
+| Cal Ripken Jr. | Baltimore Orioles | 91.0 | 44 | 16 | 25 | 5 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
 | Jeff Bagwell | Houston Astros | 89.0 | 56 | 16 | 11 | 7 |
-| Cal Ripken Jr. | Baltimore Orioles | 88.0 | 42 | 15 | 25 | 5 |
+| Eric Davis | Cincinnati Reds | 87.5 | 42 | 19 | 20 | 7 |
+| Frank Robinson | Cincinnati Reds | 87.5 | 53 | 12 | 19 | 6 |
 | Chipper Jones | Atlanta Braves | 86.0 | 51 | 17 | 13 | 6 |
-| Eric Davis | Cincinnati Reds | 85.5 | 41 | 18 | 20 | 7 |
-| Brooks Robinson | Baltimore Orioles | 82.5 | 45 | 16 | 20 | 5 |
-| Lou Gehrig | New York Yankees | 81.0 | 42 | 15 | 19 | 6 |
+| Brooks Robinson | Baltimore Orioles | 83.0 | 45 | 16 | 20 | 5 |
 
 ## Cy Young
 
