@@ -34,12 +34,12 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Jim Palmer | Baltimore Orioles | 63.4 | 51.0 | 6 | 34 | 18 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
+| Ed Walsh | Chicago White Sox | 54.4 | 37.1 | 5 | 23 | 10 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
-| Ed Walsh | Chicago White Sox | 42.7 | 29.2 | 4 | 20 | 9 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
@@ -53,8 +53,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
+| Bobby Jenks | Chicago White Sox | 52.2 | 6 | 11.0 | 8 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Bobby Jenks | Chicago White Sox | 44.4 | 5 | 10.0 | 6 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jason Isringhausen | St. Louis Cardinals | 38.2 | 4 | 9.0 | 8 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
