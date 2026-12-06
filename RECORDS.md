@@ -100,3 +100,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Cincinnati Reds scored 10 against Baltimore Orioles in L3-03-G2.
 - Cincinnati Reds scored 10 against Baltimore Orioles in L3-03-G3.
 - Cincinnati Reds scored 14 against Baltimore Orioles in L3-03-G5.
+- Pittsburgh Pirates scored 11 against Chicago White Sox in L4-03-G1.
