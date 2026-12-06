@@ -118,13 +118,13 @@
    "name": "Pittsburgh Pirates",
    "index": 830.6,
    "game_wins": 11,
-   "game_losses": 9,
+   "game_losses": 10,
    "series_wins": 2,
-   "series_losses": 1,
-   "eliminated": false,
+   "series_losses": 2,
+   "eliminated": true,
    "champion": false,
-   "bracket": "losers",
-   "losses": 1
+   "bracket": "eliminated",
+   "losses": 2
   },
   {
    "seed": 9,
@@ -215,9 +215,9 @@
    "code": "CWS",
    "name": "Chicago White Sox",
    "index": 764.1,
-   "game_wins": 16,
+   "game_wins": 17,
    "game_losses": 9,
-   "series_wins": 3,
+   "series_wins": 4,
    "series_losses": 1,
    "eliminated": false,
    "champion": false,
@@ -3207,17 +3207,18 @@
    },
    "wins": {
     "PIT": 1,
-    "CWS": 3
+    "CWS": 4
    },
    "games": [
     "L4-03-G1",
     "L4-03-G2",
     "L4-03-G3",
-    "L4-03-G4"
+    "L4-03-G4",
+    "L4-03-G5"
    ],
-   "status": "in-progress",
-   "winner": null,
-   "loser": null,
+   "status": "complete",
+   "winner": "CWS",
+   "loser": "PIT",
    "formation": {
     "rule": "reseed-high-vs-low",
     "pool": "Winners of Losers Round 3, plus the losers of Winners Round 3 dropping in",
@@ -3227,7 +3228,19 @@
    "feeder_labels": [
     "Reseeded pool: Winners of Losers Round 3, plus the losers of Winners Round 3 dropping in. Paired highest surviving seed vs lowest.",
     "Forms when Losers Round 3 and Winners Round 3 are complete."
-   ]
+   ],
+   "mvp": {
+    "team": "CWS",
+    "player_id": "thomafr04",
+    "name": "Frank Thomas",
+    "line": "10 for 20, 4 R, 2 2B, 2 HR, 7 RBI,.500"
+   },
+   "mvp_runner_up": {
+    "team": "CWS",
+    "player_id": "collied01",
+    "name": "Eddie Collins",
+    "line": "11 for 21, 2 R, 3 2B, 1 3B, 0 HR, 5 RBI,.524"
+   }
   },
   {
    "id": "L4-04",
@@ -226844,6 +226857,781 @@
     "CWS": {}
    },
    "detail": "games/L4-03-G4.json"
+  },
+  {
+   "id": "L4-03-G5",
+   "series_id": "L4-03",
+   "game_in_series": 5,
+   "date": "2026-12-05",
+   "away": "CWS",
+   "home": "PIT",
+   "teams": {
+    "CWS": "Chicago White Sox",
+    "PIT": "Pittsburgh Pirates"
+   },
+   "score": {
+    "CWS": 12,
+    "PIT": 3
+   },
+   "line": {
+    "CWS": [
+     0,
+     4,
+     3,
+     1,
+     0,
+     0,
+     0,
+     3,
+     1
+    ],
+    "PIT": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "winner": "CWS",
+   "wls": {
+    "W": {
+     "team": "CWS",
+     "player_id": "buehrma01",
+     "name": "Mark Buehrle"
+    },
+    "L": {
+     "team": "PIT",
+     "player_id": "frienbo01",
+     "name": "Bob Friend"
+    },
+    "S": null
+   },
+   "resolutions": null,
+   "batting": [
+    {
+     "team": "CWS",
+     "player_id": "jonesfi01",
+     "name": "Fielder Jones",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "collied01",
+     "name": "Eddie Collins",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 6,
+     "r": 1,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "thomafr04",
+     "name": "Frank Thomas",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 6,
+     "r": 1,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "minosmi01",
+     "name": "Minnie Mi\u00f1oso",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "jacksjo01",
+     "name": "Joe Jackson",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 3,
+     "h": 4,
+     "doubles": 1,
+     "triples": 1,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 1,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "venturo01",
+     "name": "Robin Ventura",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 2,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "ordonma01",
+     "name": "Magglio Ord\u00f3\u00f1ez",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 2,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 2,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "applilu01",
+     "name": "Luke Appling",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CWS",
+     "player_id": "fiskca01",
+     "name": "Carlton Fisk",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 3,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "wagneho01",
+     "name": "Honus Wagner",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "parkeda01",
+     "name": "Dave Parker",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 0,
+     "h": 3,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 2,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "clemero01",
+     "name": "Roberto Clemente",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "bondsba01",
+     "name": "Barry Bonds",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "stargwi01",
+     "name": "Willie Stargell",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "kinerra01",
+     "name": "Ralph Kiner",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "sanguma01",
+     "name": "Manny Sanguillen",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "traynpi01",
+     "name": "Pie Traynor",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "mazerbi01",
+     "name": "Bill Mazeroski",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    }
+   ],
+   "pitching": [
+    {
+     "team": "CWS",
+     "player_id": "buehrma01",
+     "name": "Mark Buehrle",
+     "appearance_order": 1,
+     "outs": 27,
+     "h": 7,
+     "r": 3,
+     "er": 2,
+     "bb": 1,
+     "k": 2,
+     "hr": 0,
+     "hb": 0,
+     "bf": 38,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "PIT",
+     "player_id": "frienbo01",
+     "name": "Bob Friend",
+     "appearance_order": 1,
+     "outs": 9,
+     "h": 15,
+     "r": 8,
+     "er": 8,
+     "bb": 0,
+     "k": 0,
+     "hr": 0,
+     "hb": 0,
+     "bf": 23,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "PIT",
+     "player_id": "tekulke01",
+     "name": "Kent Tekulve",
+     "appearance_order": 2,
+     "outs": 12,
+     "h": 4,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 1,
+     "hr": 0,
+     "hb": 0,
+     "bf": 13,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "PIT",
+     "player_id": "giustda01",
+     "name": "Dave Giusti",
+     "appearance_order": 3,
+     "outs": 6,
+     "h": 5,
+     "r": 4,
+     "er": 4,
+     "bb": 2,
+     "k": 0,
+     "hr": 0,
+     "hb": 0,
+     "bf": 13,
+     "entry_diff": null,
+     "entry_inning": null
+    }
+   ],
+   "errors_by": {
+    "CWS": [
+     {
+      "errors": 2,
+      "name": "Robin Ventura",
+      "player_id": "venturo01",
+      "team": "CWS"
+     },
+     {
+      "errors": 1,
+      "name": "Eddie Collins",
+      "player_id": "collied01",
+      "team": "CWS"
+     },
+     {
+      "errors": 1,
+      "name": "Luke Appling",
+      "player_id": "applilu01",
+      "team": "CWS"
+     }
+    ],
+    "PIT": [
+     {
+      "errors": 1,
+      "name": "Pie Traynor",
+      "player_id": "traynpi01",
+      "team": "PIT"
+     }
+    ]
+   },
+   "team_errors": {
+    "CWS": 4,
+    "PIT": 1
+   },
+   "defense": {
+    "CWS": {
+     "pb": {},
+     "players": {
+      "applilu01": {
+       "a": 2,
+       "e": 1,
+       "name": "Luke Appling",
+       "po": 2
+      },
+      "collied01": {
+       "a": 1,
+       "e": 1,
+       "name": "Eddie Collins",
+       "po": 0
+      },
+      "fiskca01": {
+       "a": 0,
+       "e": 0,
+       "name": "Carlton Fisk",
+       "po": 3
+      },
+      "jonesfi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Fielder Jones",
+       "po": 5
+      },
+      "minosmi01": {
+       "a": 1,
+       "e": 0,
+       "name": "Minnie Mi\u00f1oso",
+       "po": 1
+      },
+      "ordonma01": {
+       "a": 0,
+       "e": 0,
+       "name": "Magglio Ord\u00f3\u00f1ez",
+       "po": 2
+      },
+      "thomafr04": {
+       "a": 0,
+       "e": 0,
+       "name": "Frank Thomas",
+       "po": 11
+      },
+      "venturo01": {
+       "a": 4,
+       "e": 2,
+       "name": "Robin Ventura",
+       "po": 3
+      }
+     },
+     "wp": {}
+    },
+    "PIT": {
+     "pb": {},
+     "players": {
+      "bondsba01": {
+       "a": 1,
+       "e": 0,
+       "name": "Barry Bonds",
+       "po": 3
+      },
+      "clemero01": {
+       "a": 0,
+       "e": 0,
+       "name": "Roberto Clemente",
+       "po": 2
+      },
+      "mazerbi01": {
+       "a": 5,
+       "e": 0,
+       "name": "Bill Mazeroski",
+       "po": 3
+      },
+      "parkeda01": {
+       "a": 0,
+       "e": 0,
+       "name": "Dave Parker",
+       "po": 3
+      },
+      "sanguma01": {
+       "a": 1,
+       "e": 0,
+       "name": "Manny Sanguillen",
+       "po": 1
+      },
+      "stargwi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Willie Stargell",
+       "po": 11
+      },
+      "traynpi01": {
+       "a": 5,
+       "e": 1,
+       "name": "Pie Traynor",
+       "po": 2
+      },
+      "wagneho01": {
+       "a": 3,
+       "e": 0,
+       "name": "Honus Wagner",
+       "po": 2
+      }
+     },
+     "wp": {}
+    }
+   },
+   "final_grades": {
+    "Danny Murtaugh": {
+     "backfired": 5,
+     "by_type": {
+      "Left pitcher in": {
+       "backfired": 3,
+       "count": 6,
+       "neutral": 2,
+       "paid_off": 1
+      },
+      "Pitching change": {
+       "backfired": 1,
+       "count": 2,
+       "neutral": 0,
+       "paid_off": 1
+      },
+      "Steal": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      }
+     },
+     "decisions": 9,
+     "neutral": 2,
+     "paid_off": 2,
+     "team": "PIT"
+    },
+    "Fielder Jones": {
+     "backfired": 4,
+     "by_type": {
+      "Hit and run": {
+       "backfired": 3,
+       "count": 10,
+       "neutral": 2,
+       "paid_off": 5
+      },
+      "Left pitcher in": {
+       "backfired": 0,
+       "count": 3,
+       "neutral": 0,
+       "paid_off": 3
+      },
+      "Steal": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      }
+     },
+     "decisions": 14,
+     "neutral": 2,
+     "paid_off": 8,
+     "team": "CWS"
+    }
+   },
+   "fatigue_end_states": {},
+   "game_recap": "Chicago closed the series with its biggest offensive game of the five, beating Pittsburgh 12-3 at PNC Park to win Losers Round 4, Series 3 four games to one; Pittsburgh is eliminated and Chicago advances to Losers Round 5. The White Sox scored in bunches early against Bob Friend, who was gone in the fourth having allowed 15 hits. The second inning brought four: Joe Jackson tripled and scored on Robin Ventura's single, Magglio Ord\u00f3\u00f1ez singled, Luke Appling grounded out on the hit and run, Carlton Fisk singled home two, and after Eddie Collins singled, Frank Thomas singled Fisk home. Three more came in the third: Jackson doubled and scored on Ord\u00f3\u00f1ez's single, Appling's hit-and-run single scored Ord\u00f3\u00f1ez all the way from first, and Fisk's hit-and-run single did the same for Appling before Collins grounded into an inning-ending double play. Pittsburgh got one back in the bottom of the third when Bill Mazeroski singled and Dave Parker doubled him home. In the fourth, Thomas and Minnie Mi\u00f1oso singled and Jackson reached on Pie Traynor's error as Thomas scored, the one Chicago run that carried no RBI, charged earned as printed; Kent Tekulve relieved Friend with two aboard and escaped on a Ventura popout and an Ord\u00f3\u00f1ez double play, stranding both inherited runners. Pittsburgh's second run came in the fourth, Willie Stargell doubling and Manny Sanguillen singling him home, and its third in the seventh, Honus Wagner reaching on Appling's two-base error and scoring on Parker's single, unearned. Chicago finished the scoring off Dave Giusti: three in the eighth on singles by Collins, Jackson, Ventura and Ord\u00f3\u00f1ez around a Mi\u00f1oso walk, and one in the ninth when Fielder Jones walked and Collins's hit-and-run single brought him home from first. Mark Buehrle went the distance for the win, a complete game on 38 batters faced: seven hits, three runs, two earned, one walk, two strikeouts and one wild pitch. Friend took the loss (3.0 innings, 23 batters, 15 hits, eight earned runs, no strikeouts); Tekulve worked four scoreless innings (13 batters, four hits, one strikeout) and Giusti two (13 batters, five hits, four earned runs, two walks). Player of the Game was Joe Jackson, 4 for 5 with a double, a triple, one RBI and three runs scored; he was also caught stealing in the seventh, Sanguillen's throw, the game's only steal attempt. Chicago's 24 hits were spread through the order: Collins, Thomas, Ventura, Ord\u00f3\u00f1ez and Appling had three each and Fisk drove in three runs. Pittsburgh managed seven hits, three of them by Parker, who drove in two of the three runs. Errors: Chicago 4 (Ventura 2, on Parker's reach in the first and Ralph Kiner's in the sixth; Collins 1, on Stargell's reach in the second; Appling 1, the two-base error in the seventh), Pittsburgh 1 (Traynor). Pittsburgh turned three double plays (Collins 5-4-3, Ord\u00f3\u00f1ez 4-6-3, Jones 5-4-3); Chicago turned none. The Rec extra list carries one entry, inherited runners for Tekulve (2 inherited, 0 scored). Catching as printed in the Rec: Sanguillen no passed balls, no steals against, one caught stealing (Jackson); no runner attempted against Fisk. Printed fielding extras beyond putouts, assists and errors: an outfield assist each for Mi\u00f1oso and Barry Bonds, a relay out each for Appling and Roberto Clemente, and a GDP for Clemente. Neither club made a substitution; Fielder Jones managed Chicago and batted leadoff in center field. Counting checks: plate appearances equal batters faced both ways (Chicago batting 49 against Friend 23, Tekulve 13 and Giusti 13; Pittsburgh batting 38 against Buehrle's 38), and the play rows total 15 runs, 14 RBI and 5 errors. Graded decisions: Fielder Jones 14 (8 paid off, 4 backfired, 2 neutral: hit and run 10 at 5/3/2, steal 1 at 0/1/0, left pitcher in 3 at 3/0/0); Danny Murtaugh 9 (2 paid off, 5 backfired, 2 neutral: steal 1 at 0/1/0, left pitcher in 6 at 1/3/2, pitching change 2 at 1/1/0). Availability from Game 4 held: Ted Lyons (24 outs in Game 4, unavailable) and John Candelaria (15 outs, unavailable) both sat, and Bobby Jenks (3 outs, free) did not pitch.",
+   "series_recap": "Losers Round 4, Series 3 is final: the #14 Chicago White Sox beat the #8 Pittsburgh Pirates four games to one and advance to Losers Round 5. Pittsburgh is eliminated, the twenty-first club out of the tournament. Chicago's tournament record is 17-9 in games and 4-1 in series; Pittsburgh finishes 11-10 in games and 2-2 in series. Series runs: Chicago 30, Pittsburgh 23. Series MVP: Frank Thomas (Chicago), 10 for 20, 4 R, 2 2B, 2 HR, 7 RBI,.500. Runner-up: Eddie Collins (Chicago), 11 for 21, 2 R, 3 2B, 1 3B, 0 HR, 5 RBI,.524, the series' most hits and highest average. Pittsburgh's best bat was Pie Traynor, 8 for 17,.471. Series graded decisions: Fielder Jones 42 (22 paid off, 13 backfired, 7 neutral); Danny Murtaugh 34 (11 paid off, 15 backfired, 8 neutral).",
+   "rng_seed": 0,
+   "scoring_plays": [],
+   "injuries": [],
+   "n41": null,
+   "caps_in": {
+    "CWS": {},
+    "PIT": {}
+   },
+   "caps_out": {
+    "CWS": {},
+    "PIT": {}
+   },
+   "detail": "games/L4-03-G5.json"
   }
  ]
 }

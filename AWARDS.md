@@ -8,16 +8,16 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
+| Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Yordan Alvarez | Houston Astros | 104.0 | 59 | 15 | 25 | 8 |
-| Frank Thomas | Chicago White Sox | 102.5 | 58 | 15 | 22 | 6 |
+| Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
+| Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
-| Eddie Collins | Chicago White Sox | 98.5 | 53 | 18 | 15 | 4 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
-| Honus Wagner | Pittsburgh Pirates | 93.5 | 52 | 21 | 16 | 3 |
+| Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
-| Joe Jackson | Chicago White Sox | 93.5 | 52 | 19 | 16 | 3 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
