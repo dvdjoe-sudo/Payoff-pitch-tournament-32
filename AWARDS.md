@@ -9,20 +9,20 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 104.0 | 59 | 15 | 25 | 8 |
+| Frank Thomas | Chicago White Sox | 102.5 | 58 | 15 | 22 | 6 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
-| Eddie Collins | Chicago White Sox | 97.0 | 51 | 18 | 15 | 4 |
-| Frank Thomas | Chicago White Sox | 96.5 | 53 | 14 | 22 | 6 |
+| Eddie Collins | Chicago White Sox | 98.5 | 53 | 18 | 15 | 4 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
+| Honus Wagner | Pittsburgh Pirates | 93.5 | 52 | 21 | 16 | 3 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
+| Joe Jackson | Chicago White Sox | 93.5 | 52 | 19 | 16 | 3 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
-| Honus Wagner | Pittsburgh Pirates | 91.5 | 50 | 21 | 16 | 3 |
 | Brooks Robinson | Baltimore Orioles | 90.5 | 49 | 17 | 22 | 5 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
-| Boog Powell | Baltimore Orioles | 89.5 | 49 | 22 | 12 | 6 |
 
 ## Cy Young
 
@@ -52,7 +52,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bobby Jenks | Chicago White Sox | 59.6 | 7 | 12.0 | 9 | 2 |
+| Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |

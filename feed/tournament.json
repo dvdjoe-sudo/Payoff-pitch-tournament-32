@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 267,
+ "games_played": 268,
  "next_up": {
   "series_id": "L4-03",
-  "game_in_series": 4,
-  "home": "CWS",
-  "away": "PIT",
-  "home_name": "Chicago White Sox",
-  "away_name": "Pittsburgh Pirates",
+  "game_in_series": 5,
+  "home": "PIT",
+  "away": "CWS",
+  "home_name": "Pittsburgh Pirates",
+  "away_name": "Chicago White Sox",
   "starters": {}
  },
  "games": [
@@ -4283,6 +4283,22 @@
    "recap": "Chicago took a 2-1 series lead with a 7-6 win in Game 3 of Losers Round 4, Series 3 at Guaranteed Rate Field, behind Chris Sale's seven strong innings and a four-run 4th, then held off Pittsburgh's three-run 9th. Pittsburgh scored first in the 3rd: Pie Traynor doubled and Bill Mazeroski singled him home. Chicago tied it in the bottom half, Luke Appling singling and scoring on Frank Thomas's single. The 4th brought four: Joe Jackson homered, Magglio Ordóñez was hit by a pitch and scored on Carlton Fisk's single, and Eddie Collins doubled home Fisk and Fielder Jones. Thomas added sacrifice flies in the 6th and the 8th, each scoring Jones and each set up the same way: Jones reached (a hit by pitch in the 6th, a single in the 8th), Collins singled on the hit and run, and Thomas lifted the sacrifice fly. Pittsburgh chipped back: Traynor doubled home Manny Sanguillen off Sale in the 7th, and Ralph Kiner's sacrifice fly off Mark Buehrle scored Barry Bonds in the 8th. In the 9th, Traynor singled, Mazeroski walked, and Dave Parker hit a three-run homer off Buehrle to cut it to 7-6; Dámaso Marte then relieved and struck out Roberto Clemente and Bonds to end the game. Sale took the win (7.0 IP, 9 H, 2 ER, 1 BB, 5 K); Marte earned the save (0.2 IP, 0 H, 0 ER, 2 K), entering with the tying run at the plate in the 9th. The decisions line is written with the save marker in the form the standing caution requires, and the booked wls was verified to carry the save. Buehrle pitched the 8th and most of the 9th (1.1 IP, 4 H, 4 ER, 2 BB, 1 HR). Babe Adams took the loss for Pittsburgh (5.2 IP, 10 H, 6 ER, 2 BB, 4 K, 1 HR, 2 HBP); Roy Face relieved him in the 6th and stranded the one runner he inherited (1.1 IP, 0 H, 0 ER, 1 HBP; IR Face 1/0, exactly as printed; the extra list is, as in every prior booking, not a game key, and the inherited runner lives in this recap), and Grant Jackson pitched the 8th (1.0 IP, 2 H, 1 ER). Eddie Collins is the export's Player of the Game (4 for 5, a double, a triple, 2 RBI). Fielder Jones batted leadoff for Chicago and went 3 for 4 with 3 runs scored and a hit by pitch; Thomas drove in three runs with a single and the two sacrifice flies. For Pittsburgh, Traynor went 3 for 4 with two doubles, a run batted in and two runs scored, and Parker drove in three with his 9th-inning homer. Neither club committed an error, confirmed by the play rows' rebuilt error count (PIT 0 / CWS 0). Two double plays matched the printed GIDP totals exactly, Minnie Miñoso grounding into one in the 1st and Kiner in the 2nd, so there is no GIDP-practice divergence to document in this game. Roberto Clemente was caught stealing by Carlton Fisk in the 6th, the game's only stolen-base attempt. Hit by pitch: Ordóñez and Jones, both by Adams, and Jackson, by Face. Neither club used a substitute. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-03-G3"
+  },
+  {
+   "id": "L4-03-G4",
+   "series_id": "L4-03",
+   "game_in_series": 4,
+   "date": "2026-12-05",
+   "away": "PIT",
+   "home": "CWS",
+   "away_name": "Pittsburgh Pirates",
+   "home_name": "Chicago White Sox",
+   "away_runs": 1,
+   "home_runs": 3,
+   "winner": "CWS",
+   "recap": "Chicago took a 3-1 series lead with a 3-1 win in Game 4 of Losers Round 4, Series 3 at Guaranteed Rate Field, behind Ted Lyons's eight strong innings. Pittsburgh scored its only run in the 2nd, Ralph Kiner homering off Lyons; Pie Traynor singled and stole second in the same inning but was stranded. Chicago tied it in the 3rd: Eddie Collins walked and was caught stealing, Frank Thomas doubled, Minnie Miñoso singled, and Joe Jackson singled home Thomas. The 6th decided it: Jackson singled, Robin Ventura walked, and after Dave Giusti relieved John Candelaria, Magglio Ordóñez grounded out on the hit and run to advance both runners and Luke Appling singled home both. Lyons took the win (8.0 IP, 5 H, 1 ER, 1 BB, 5 K, 1 HR); Bobby Jenks earned the save (1.0 IP, 2 H, 0 ER, 2 K), entering for the 9th and, after Barry Bonds singled and Willie Stargell doubled to put the tying runs in scoring position with nobody out, striking out Kiner and Manny Sanguillen and retiring Traynor on a fly ball to end it. The decisions line is written with the save marker in the form the standing caution requires, and the booked wls was verified to carry the save. Candelaria took the loss for Pittsburgh (5.0 IP, 7 H, 3 ER, 3 BB, 3 K); Giusti relieved him in the 6th and both inherited runners scored (1.0 IP, 1 H, 0 ER, 1 K; IR Giusti 2/2, exactly as printed; the extra list is, as in every prior booking, not a game key, and the inherited runners live in this recap), Grant Jackson pitched into the 7th (0.1 IP, 1 H, 0 ER), and Mark Melancon finished from the 7th (1.2 IP, 1 H, 0 ER, 3 K), stranding the one runner he inherited (IR Melancon 1/0, exactly as printed). Ted Lyons is the export's Player of the Game. Thomas went 3 for 4 with two doubles and a run scored for Chicago; Appling went 2 for 4 with the two decisive runs batted in; Jackson went 2 for 4 with a run batted in and a run scored. For Pittsburgh, Stargell went 2 for 4 with a double. Chicago's only error was Appling's in the 4th, Kiner reaching on it, confirmed by the play rows' rebuilt error count (PIT 0 / CWS 1); Pittsburgh committed none. One double play matched Pittsburgh's printed GIDP total exactly, Sanguillen grounding into a 6-4-3 in the 4th, so there is no GIDP-practice divergence to document in this game. Traynor's steal off Lyons in the 2nd and Collins being caught stealing by Sanguillen in the 3rd were the game's only stolen-base attempts. Paul Waner pinch-hit for Roberto Clemente in the 8th for Pittsburgh, the game's only substitute. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-03-G4"
   }
  ]
 }
