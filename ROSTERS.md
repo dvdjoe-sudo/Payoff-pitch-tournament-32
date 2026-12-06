@@ -744,15 +744,15 @@ Grant Jackson shifts to bullpen slot 5 and Sam Leever to bullpen slot 6, preserv
 
 ### Lineup slots that have batted
 
-- Slot 1: Honus Wagner (`wagneho01`) in R1-08-G1 (same starter in 16 later games)
-- Slot 2: Andrew McCutchen (`mccutan01`) in R1-08-G1; Andrew McCutchen (`mccutan01`) in R1-08-G2; Andrew McCutchen (`mccutan01`) in R1-08-G3; Andrew McCutchen (`mccutan01`) in R1-08-G4; Andrew McCutchen (`mccutan01`) in R1-08-G5; Andrew McCutchen (`mccutan01`) in W2-08-G1; Andrew McCutchen (`mccutan01`) in W2-08-G2; Andrew McCutchen (`mccutan01`) in W2-08-G3; Andrew McCutchen (`mccutan01`) in W2-08-G4; Andrew McCutchen (`mccutan01`) in W2-08-G5; Andrew McCutchen (`mccutan01`) in W3-03-G1; Andrew McCutchen (`mccutan01`) in W3-03-G2; Andrew McCutchen (`mccutan01`) in W3-03-G3; Andrew McCutchen (`mccutan01`) in W3-03-G4; Andrew McCutchen (`mccutan01`) in W3-03-G5; Andrew McCutchen (`mccutan01`) in W3-03-G6; Max Carey (`careyma01`) in L4-03-G1
-- Slot 3: Roberto Clemente (`clemero01`) in R1-08-G1 (same starter in 16 later games)
-- Slot 4: Barry Bonds (`bondsba01`) in R1-08-G1 (same starter in 16 later games)
-- Slot 5: Willie Stargell (`stargwi01`) in R1-08-G1 (same starter in 16 later games)
-- Slot 6: Ralph Kiner (`kinerra01`) in R1-08-G1 (same starter in 16 later games)
-- Slot 7: Manny Sanguillen (`sanguma01`) in R1-08-G1; Manny Sanguillen (`sanguma01`) in R1-08-G2; Manny Sanguillen (`sanguma01`) in R1-08-G3; Manny Sanguillen (`sanguma01`) in R1-08-G4; Manny Sanguillen (`sanguma01`) in R1-08-G5; Manny Sanguillen (`sanguma01`) in W2-08-G1; Manny Sanguillen (`sanguma01`) in W2-08-G2; Manny Sanguillen (`sanguma01`) in W2-08-G3; Manny Sanguillen (`sanguma01`) in W2-08-G4; Manny Sanguillen (`sanguma01`) in W2-08-G5; Manny Sanguillen (`sanguma01`) in W3-03-G1; Manny Sanguillen (`sanguma01`) in W3-03-G2; Manny Sanguillen (`sanguma01`) in W3-03-G3; Manny Sanguillen (`sanguma01`) in W3-03-G4; Manny Sanguillen (`sanguma01`) in W3-03-G5; Manny Sanguillen (`sanguma01`) in W3-03-G6; Jason Kendall (`kendaja01`) in L4-03-G1
-- Slot 8: Pie Traynor (`traynpi01`) in R1-08-G1; Pie Traynor (`traynpi01`) in R1-08-G2; Tommy Leach (`leachto01`) in R1-08-G3; Tommy Leach (`leachto01`) in R1-08-G4; Tommy Leach (`leachto01`) in R1-08-G5; Pie Traynor (`traynpi01`) in W2-08-G1; Pie Traynor (`traynpi01`) in W2-08-G2; Pie Traynor (`traynpi01`) in W2-08-G3; Pie Traynor (`traynpi01`) in W2-08-G4; Pie Traynor (`traynpi01`) in W2-08-G5; Pie Traynor (`traynpi01`) in W3-03-G1; Pie Traynor (`traynpi01`) in W3-03-G2; Pie Traynor (`traynpi01`) in W3-03-G3; Pie Traynor (`traynpi01`) in W3-03-G4; Pie Traynor (`traynpi01`) in W3-03-G5; Pie Traynor (`traynpi01`) in W3-03-G6; Pie Traynor (`traynpi01`) in L4-03-G1
-- Slot 9: Bill Mazeroski (`mazerbi01`) in R1-08-G1 (same starter in 16 later games)
+- Slot 1: Honus Wagner (`wagneho01`) in R1-08-G1 (same starter in 17 later games)
+- Slot 2: Andrew McCutchen (`mccutan01`) in R1-08-G1; Andrew McCutchen (`mccutan01`) in R1-08-G2; Andrew McCutchen (`mccutan01`) in R1-08-G3; Andrew McCutchen (`mccutan01`) in R1-08-G4; Andrew McCutchen (`mccutan01`) in R1-08-G5; Andrew McCutchen (`mccutan01`) in W2-08-G1; Andrew McCutchen (`mccutan01`) in W2-08-G2; Andrew McCutchen (`mccutan01`) in W2-08-G3; Andrew McCutchen (`mccutan01`) in W2-08-G4; Andrew McCutchen (`mccutan01`) in W2-08-G5; Andrew McCutchen (`mccutan01`) in W3-03-G1; Andrew McCutchen (`mccutan01`) in W3-03-G2; Andrew McCutchen (`mccutan01`) in W3-03-G3; Andrew McCutchen (`mccutan01`) in W3-03-G4; Andrew McCutchen (`mccutan01`) in W3-03-G5; Andrew McCutchen (`mccutan01`) in W3-03-G6; Max Carey (`careyma01`) in L4-03-G1; Max Carey (`careyma01`) in L4-03-G2
+- Slot 3: Roberto Clemente (`clemero01`) in R1-08-G1 (same starter in 17 later games)
+- Slot 4: Barry Bonds (`bondsba01`) in R1-08-G1 (same starter in 17 later games)
+- Slot 5: Willie Stargell (`stargwi01`) in R1-08-G1 (same starter in 17 later games)
+- Slot 6: Ralph Kiner (`kinerra01`) in R1-08-G1 (same starter in 17 later games)
+- Slot 7: Manny Sanguillen (`sanguma01`) in R1-08-G1; Manny Sanguillen (`sanguma01`) in R1-08-G2; Manny Sanguillen (`sanguma01`) in R1-08-G3; Manny Sanguillen (`sanguma01`) in R1-08-G4; Manny Sanguillen (`sanguma01`) in R1-08-G5; Manny Sanguillen (`sanguma01`) in W2-08-G1; Manny Sanguillen (`sanguma01`) in W2-08-G2; Manny Sanguillen (`sanguma01`) in W2-08-G3; Manny Sanguillen (`sanguma01`) in W2-08-G4; Manny Sanguillen (`sanguma01`) in W2-08-G5; Manny Sanguillen (`sanguma01`) in W3-03-G1; Manny Sanguillen (`sanguma01`) in W3-03-G2; Manny Sanguillen (`sanguma01`) in W3-03-G3; Manny Sanguillen (`sanguma01`) in W3-03-G4; Manny Sanguillen (`sanguma01`) in W3-03-G5; Manny Sanguillen (`sanguma01`) in W3-03-G6; Jason Kendall (`kendaja01`) in L4-03-G1; Jason Kendall (`kendaja01`) in L4-03-G2
+- Slot 8: Pie Traynor (`traynpi01`) in R1-08-G1; Pie Traynor (`traynpi01`) in R1-08-G2; Tommy Leach (`leachto01`) in R1-08-G3; Tommy Leach (`leachto01`) in R1-08-G4; Tommy Leach (`leachto01`) in R1-08-G5; Pie Traynor (`traynpi01`) in W2-08-G1; Pie Traynor (`traynpi01`) in W2-08-G2; Pie Traynor (`traynpi01`) in W2-08-G3; Pie Traynor (`traynpi01`) in W2-08-G4; Pie Traynor (`traynpi01`) in W2-08-G5; Pie Traynor (`traynpi01`) in W3-03-G1; Pie Traynor (`traynpi01`) in W3-03-G2; Pie Traynor (`traynpi01`) in W3-03-G3; Pie Traynor (`traynpi01`) in W3-03-G4; Pie Traynor (`traynpi01`) in W3-03-G5; Pie Traynor (`traynpi01`) in W3-03-G6; Pie Traynor (`traynpi01`) in L4-03-G1; Pie Traynor (`traynpi01`) in L4-03-G2
+- Slot 9: Bill Mazeroski (`mazerbi01`) in R1-08-G1 (same starter in 17 later games)
 
 ### Substitutes who have batted
 
@@ -783,6 +783,7 @@ Grant Jackson shifts to bullpen slot 5 and Sam Leever to bullpen slot 6, preserv
 - Bob Friend (`frienbo01`) started W3-03-G5
 - Paul Skenes (`skenepa01`) started W3-03-G6
 - Paul Skenes (`skenepa01`) started L4-03-G1
+- Wilbur Cooper (`coopewi01`) started L4-03-G2
 
 ### Relievers who have appeared
 
@@ -792,6 +793,7 @@ Grant Jackson shifts to bullpen slot 5 and Sam Leever to bullpen slot 6, preserv
 - Dave Giusti (`giustda01`), first seen in R1-08-G2
 - Kent Tekulve (`tekulke01`), first seen in R1-08-G5
 - Grant Jackson (`jacksgr01`), first seen in W2-08-G2
+- Bob Friend (`frienbo01`), first seen in L4-03-G2
 
 ## 9. Cincinnati Reds (CIN)
 
@@ -1395,15 +1397,15 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 
 ### Lineup slots that have batted
 
-- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1; Chet Lemon (`lemonch01`) in L2-05-G2; Chet Lemon (`lemonch01`) in L2-05-G3; Fielder Jones (`jonesfi01`) in L2-05-G4; Fielder Jones (`jonesfi01`) in L2-05-G5; Fielder Jones (`jonesfi01`) in L2-05-G6; Fielder Jones (`jonesfi01`) in L3-04-G1; Fielder Jones (`jonesfi01`) in L3-04-G2; Fielder Jones (`jonesfi01`) in L3-04-G3; Fielder Jones (`jonesfi01`) in L3-04-G4; Fielder Jones (`jonesfi01`) in L3-04-G5; Fielder Jones (`jonesfi01`) in L3-04-G6; Chet Lemon (`lemonch01`) in L4-03-G1
-- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 21 later games)
-- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 21 later games)
-- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 21 later games)
-- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 21 later games)
-- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1; Robin Ventura (`venturo01`) in R1-14-G2; Robin Ventura (`venturo01`) in R1-14-G3; Robin Ventura (`venturo01`) in R1-14-G4; Robin Ventura (`venturo01`) in W2-04-G1; Robin Ventura (`venturo01`) in W2-04-G2; Robin Ventura (`venturo01`) in W2-04-G3; Robin Ventura (`venturo01`) in W2-04-G4; Robin Ventura (`venturo01`) in W2-04-G5; Robin Ventura (`venturo01`) in L2-05-G1; Robin Ventura (`venturo01`) in L2-05-G2; Robin Ventura (`venturo01`) in L2-05-G3; Robin Ventura (`venturo01`) in L2-05-G4; Robin Ventura (`venturo01`) in L2-05-G5; Nellie Fox (`foxne01`) in L2-05-G6; Robin Ventura (`venturo01`) in L3-04-G1; Nellie Fox (`foxne01`) in L3-04-G2; Nellie Fox (`foxne01`) in L3-04-G3; Nellie Fox (`foxne01`) in L3-04-G4; Nellie Fox (`foxne01`) in L3-04-G5; Nellie Fox (`foxne01`) in L3-04-G6; Nellie Fox (`foxne01`) in L4-03-G1
-- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 21 later games)
-- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 21 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 21 later games)
+- Slot 1: Fielder Jones (`jonesfi01`) in R1-14-G1; Fielder Jones (`jonesfi01`) in R1-14-G2; Fielder Jones (`jonesfi01`) in R1-14-G3; Fielder Jones (`jonesfi01`) in R1-14-G4; Fielder Jones (`jonesfi01`) in W2-04-G1; Fielder Jones (`jonesfi01`) in W2-04-G2; Fielder Jones (`jonesfi01`) in W2-04-G3; Fielder Jones (`jonesfi01`) in W2-04-G4; Chet Lemon (`lemonch01`) in W2-04-G5; Fielder Jones (`jonesfi01`) in L2-05-G1; Chet Lemon (`lemonch01`) in L2-05-G2; Chet Lemon (`lemonch01`) in L2-05-G3; Fielder Jones (`jonesfi01`) in L2-05-G4; Fielder Jones (`jonesfi01`) in L2-05-G5; Fielder Jones (`jonesfi01`) in L2-05-G6; Fielder Jones (`jonesfi01`) in L3-04-G1; Fielder Jones (`jonesfi01`) in L3-04-G2; Fielder Jones (`jonesfi01`) in L3-04-G3; Fielder Jones (`jonesfi01`) in L3-04-G4; Fielder Jones (`jonesfi01`) in L3-04-G5; Fielder Jones (`jonesfi01`) in L3-04-G6; Chet Lemon (`lemonch01`) in L4-03-G1; Chet Lemon (`lemonch01`) in L4-03-G2
+- Slot 2: Eddie Collins (`collied01`) in R1-14-G1 (same starter in 22 later games)
+- Slot 3: Frank Thomas (`thomafr04`) in R1-14-G1 (same starter in 22 later games)
+- Slot 4: Minnie Miñoso (`minosmi01`) in R1-14-G1 (same starter in 22 later games)
+- Slot 5: Joe Jackson (`jacksjo01`) in R1-14-G1 (same starter in 22 later games)
+- Slot 6: Robin Ventura (`venturo01`) in R1-14-G1; Robin Ventura (`venturo01`) in R1-14-G2; Robin Ventura (`venturo01`) in R1-14-G3; Robin Ventura (`venturo01`) in R1-14-G4; Robin Ventura (`venturo01`) in W2-04-G1; Robin Ventura (`venturo01`) in W2-04-G2; Robin Ventura (`venturo01`) in W2-04-G3; Robin Ventura (`venturo01`) in W2-04-G4; Robin Ventura (`venturo01`) in W2-04-G5; Robin Ventura (`venturo01`) in L2-05-G1; Robin Ventura (`venturo01`) in L2-05-G2; Robin Ventura (`venturo01`) in L2-05-G3; Robin Ventura (`venturo01`) in L2-05-G4; Robin Ventura (`venturo01`) in L2-05-G5; Nellie Fox (`foxne01`) in L2-05-G6; Robin Ventura (`venturo01`) in L3-04-G1; Nellie Fox (`foxne01`) in L3-04-G2; Nellie Fox (`foxne01`) in L3-04-G3; Nellie Fox (`foxne01`) in L3-04-G4; Nellie Fox (`foxne01`) in L3-04-G5; Nellie Fox (`foxne01`) in L3-04-G6; Nellie Fox (`foxne01`) in L4-03-G1; Nellie Fox (`foxne01`) in L4-03-G2
+- Slot 7: Magglio Ordóñez (`ordonma01`) in R1-14-G1 (same starter in 22 later games)
+- Slot 8: Luke Appling (`applilu01`) in R1-14-G1 (same starter in 22 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-14-G1 (same starter in 22 later games)
 
 ### Substitutes who have batted
 
@@ -1435,6 +1437,7 @@ Dámaso Marte moves to relief slot 5 and Eddie Cicotte to relief slot 6, retaini
 - Mark Buehrle (`buehrma01`) started L3-04-G5
 - Ed Walsh (`walshed01`) started L3-04-G6
 - Ed Walsh (`walshed01`) started L4-03-G1
+- Red Faber (`faberre01`) started L4-03-G2
 
 ### Relievers who have appeared
 

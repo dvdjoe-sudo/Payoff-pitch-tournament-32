@@ -17,12 +17,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
+| Frank Thomas | Chicago White Sox | 92.0 | 52 | 14 | 19 | 6 |
 | Brooks Robinson | Baltimore Orioles | 90.5 | 49 | 17 | 22 | 5 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
 | Boog Powell | Baltimore Orioles | 89.5 | 49 | 22 | 12 | 6 |
 | Frank Robinson | Cincinnati Reds | 89.5 | 54 | 12 | 20 | 6 |
 | Honus Wagner | Pittsburgh Pirates | 89.5 | 48 | 21 | 16 | 3 |
-| Jeff Bagwell | Houston Astros | 89.0 | 56 | 16 | 11 | 7 |
 
 ## Cy Young
 
@@ -38,13 +38,13 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
+| Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
-| Don Drysdale | Los Angeles Dodgers | 35.6 | 26.0 | 2 | 20 | 4 |
 
 ## Reliever
 
@@ -63,7 +63,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Joe Berry | Philadelphia Athletics | 31.8 | 0 | 18.0 | 12 | 6 |
+| Roy Face | Pittsburgh Pirates | 31.4 | 1 | 13.2 | 9 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 30.3 | 2 | 12.1 | 4 | 4 |
-| Dennis Eckersley | Oakland Athletics | 30.2 | 3 | 7.2 | 11 | 3 |
