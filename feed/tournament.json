@@ -1,8 +1,16 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 269,
- "next_up": null,
+ "games_played": 270,
+ "next_up": {
+  "series_id": "L4-01",
+  "game_in_series": 2,
+  "home": "STL",
+  "away": "HOU",
+  "home_name": "St. Louis Cardinals",
+  "away_name": "Houston Astros",
+  "starters": {}
+ },
  "games": [
   {
    "id": "R1-01-G1",
@@ -4307,6 +4315,22 @@
    "recap": "Chicago closed the series with its biggest offensive game of the five, beating Pittsburgh 12-3 at PNC Park to win Losers Round 4, Series 3 four games to one; Pittsburgh is eliminated and Chicago advances to Losers Round 5. The White Sox scored in bunches early against Bob Friend, who was gone in the fourth having allowed 15 hits. The second inning brought four: Joe Jackson tripled and scored on Robin Ventura's single, Magglio Ordóñez singled, Luke Appling grounded out on the hit and run, Carlton Fisk singled home two, and after Eddie Collins singled, Frank Thomas singled Fisk home. Three more came in the third: Jackson doubled and scored on Ordóñez's single, Appling's hit-and-run single scored Ordóñez all the way from first, and Fisk's hit-and-run single did the same for Appling before Collins grounded into an inning-ending double play. Pittsburgh got one back in the bottom of the third when Bill Mazeroski singled and Dave Parker doubled him home. In the fourth, Thomas and Minnie Miñoso singled and Jackson reached on Pie Traynor's error as Thomas scored, the one Chicago run that carried no RBI, charged earned as printed; Kent Tekulve relieved Friend with two aboard and escaped on a Ventura popout and an Ordóñez double play, stranding both inherited runners. Pittsburgh's second run came in the fourth, Willie Stargell doubling and Manny Sanguillen singling him home, and its third in the seventh, Honus Wagner reaching on Appling's two-base error and scoring on Parker's single, unearned. Chicago finished the scoring off Dave Giusti: three in the eighth on singles by Collins, Jackson, Ventura and Ordóñez around a Miñoso walk, and one in the ninth when Fielder Jones walked and Collins's hit-and-run single brought him home from first. Mark Buehrle went the distance for the win, a complete game on 38 batters faced: seven hits, three runs, two earned, one walk, two strikeouts and one wild pitch. Friend took the loss (3.0 innings, 23 batters, 15 hits, eight earned runs, no strikeouts); Tekulve worked four scoreless innings (13 batters, four hits, one strikeout) and Giusti two (13 batters, five hits, four earned runs, two walks). Player of the Game was Joe Jackson, 4 for 5 with a double, a triple, one RBI and three runs scored; he was also caught stealing in the seventh, Sanguillen's throw, the game's only steal attempt. Chicago's 24 hits were spread through the order: Collins, Thomas, Ventura, Ordóñez and Appling had three each and Fisk drove in three runs. Pittsburgh managed seven hits, three of them by Parker, who drove in two of the three runs. Errors: Chicago 4 (Ventura 2, on Parker's reach in the first and Ralph Kiner's in the sixth; Collins 1, on Stargell's reach in the second; Appling 1, the two-base error in the seventh), Pittsburgh 1 (Traynor). Pittsburgh turned three double plays (Collins 5-4-3, Ordóñez 4-6-3, Jones 5-4-3); Chicago turned none. The Rec extra list carries one entry, inherited runners for Tekulve (2 inherited, 0 scored). Catching as printed in the Rec: Sanguillen no passed balls, no steals against, one caught stealing (Jackson); no runner attempted against Fisk. Printed fielding extras beyond putouts, assists and errors: an outfield assist each for Miñoso and Barry Bonds, a relay out each for Appling and Roberto Clemente, and a GDP for Clemente. Neither club made a substitution; Fielder Jones managed Chicago and batted leadoff in center field. Counting checks: plate appearances equal batters faced both ways (Chicago batting 49 against Friend 23, Tekulve 13 and Giusti 13; Pittsburgh batting 38 against Buehrle's 38), and the play rows total 15 runs, 14 RBI and 5 errors. Graded decisions: Fielder Jones 14 (8 paid off, 4 backfired, 2 neutral: hit and run 10 at 5/3/2, steal 1 at 0/1/0, left pitcher in 3 at 3/0/0); Danny Murtaugh 9 (2 paid off, 5 backfired, 2 neutral: steal 1 at 0/1/0, left pitcher in 6 at 1/3/2, pitching change 2 at 1/1/0). Availability from Game 4 held: Ted Lyons (24 outs in Game 4, unavailable) and John Candelaria (15 outs, unavailable) both sat, and Bobby Jenks (3 outs, free) did not pitch.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-03-G5"
+  },
+  {
+   "id": "L4-01-G1",
+   "series_id": "L4-01",
+   "game_in_series": 1,
+   "date": "2026-12-05",
+   "away": "HOU",
+   "home": "STL",
+   "away_name": "Houston Astros",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 5,
+   "home_runs": 8,
+   "winner": "STL",
+   "recap": "St. Louis beat Houston 8-5 in the opener of Losers Round 4, Series 1 at Busch Stadium. Ken Boyer was the export's Player of the Game (2 for 4, 1 HR, 2 RBI, 2 R), and Bob Gibson won it (8.0 IP, 5 H, 3 ER, 3 BB, 4 SO, 2 HR, 1 WP). St. Louis scored four in the 2nd off Justin Verlander: Albert Pujols doubled and Lou Brock singled him home, and Ken Boyer, Ozzie Smith and Stan Musial followed with run-scoring singles. Three more came in the 3rd: Pujols struck out but reached on catcher Craig Biggio's throwing error, Jim Edmonds walked, Brock singled to load the bases, Enos Slaughter's sacrifice fly scored two (Pujols, and Edmonds from second; one RBI, the second run carrying no RBI, the one St. Louis run with no RBI as printed), and Yadier Molina's sacrifice fly scored Brock. Boyer's solo home run in the 6th made it 8-1 and finished Verlander (5.0 IP, 10 H, 8 ER, 1 BB, 6 SO, 1 HR, 1 WP); Mike Scott threw three scoreless innings of relief (3.0 IP, 1 H, 0 ER, 1 BB, 3 SO). Houston scored on Carlos Correa's solo home run in the 5th, on José Cruz's triple and César Cedeño's groundout in the 8th, and three in the 9th: Jeff Bagwell homered off Gibson, Lindy McDaniel relieved, and José Altuve singled, Alex Bregman doubled and Correa's single scored both. St. Louis turned two double plays (Bregman in the 4th, Bagwell in the 6th), matching Houston's printed GIDP total of 2 exactly. Houston committed two errors (Biggio, Bagwell); St. Louis committed none. Yordan Alvarez left injured in the 6th after a collision at first base on an infield single; Brad Ausmus took over at DH and batted in his spot with no substitute marker in the rows, booked exactly as the export carries it. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G1"
   }
  ]
 }

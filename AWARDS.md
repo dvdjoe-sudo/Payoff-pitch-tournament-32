@@ -9,11 +9,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
-| Yordan Alvarez | Houston Astros | 104.0 | 59 | 15 | 25 | 8 |
+| Yordan Alvarez | Houston Astros | 105.0 | 60 | 15 | 25 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
+| Jeff Bagwell | Houston Astros | 96.0 | 61 | 17 | 12 | 8 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
@@ -22,7 +23,6 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
 | Brooks Robinson | Baltimore Orioles | 90.5 | 49 | 17 | 22 | 5 |
-| Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
 
 ## Cy Young
 
@@ -34,10 +34,10 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Jim Palmer | Baltimore Orioles | 63.4 | 51.0 | 6 | 34 | 18 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
+| Bob Gibson | St. Louis Cardinals | 55.2 | 38.2 | 4 | 28 | 7 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
-| Bob Gibson | St. Louis Cardinals | 46.0 | 30.2 | 3 | 24 | 4 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
