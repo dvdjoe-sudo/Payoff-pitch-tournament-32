@@ -10,6 +10,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 104.0 | 59 | 15 | 25 | 8 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
+| Eddie Collins | Chicago White Sox | 97.0 | 51 | 18 | 15 | 4 |
+| Frank Thomas | Chicago White Sox | 96.5 | 53 | 14 | 22 | 6 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
 | Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
@@ -17,12 +19,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
 | Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
-| Frank Thomas | Chicago White Sox | 92.0 | 52 | 14 | 19 | 6 |
+| Honus Wagner | Pittsburgh Pirates | 91.5 | 50 | 21 | 16 | 3 |
 | Brooks Robinson | Baltimore Orioles | 90.5 | 49 | 17 | 22 | 5 |
 | Eddie Mathews | Atlanta Braves | 90.5 | 53 | 17 | 15 | 8 |
 | Boog Powell | Baltimore Orioles | 89.5 | 49 | 22 | 12 | 6 |
-| Frank Robinson | Cincinnati Reds | 89.5 | 54 | 12 | 20 | 6 |
-| Honus Wagner | Pittsburgh Pirates | 89.5 | 48 | 21 | 16 | 3 |
 
 ## Cy Young
 
@@ -59,11 +59,11 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jason Isringhausen | St. Louis Cardinals | 38.2 | 4 | 9.0 | 8 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
+| Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
 | Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Joe Berry | Philadelphia Athletics | 31.8 | 0 | 18.0 | 12 | 6 |
-| Roy Face | Pittsburgh Pirates | 31.4 | 1 | 13.2 | 9 | 3 |
 | Cody Allen | Cleveland Guardians | 31.4 | 3 | 9.0 | 11 | 4 |
 | Lee Smith | Chicago Cubs | 30.3 | 3 | 7.1 | 9 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 30.3 | 2 | 12.1 | 4 | 4 |
