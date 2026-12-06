@@ -783,6 +783,18 @@
    "home_runs": 8,
    "winner": "STL",
    "recap": "St. Louis beat Houston 8-5 in the opener of Losers Round 4, Series 1 at Busch Stadium. Ken Boyer was the export's Player of the Game (2 for 4, 1 HR, 2 RBI, 2 R), and Bob Gibson won it (8.0 IP, 5 H, 3 ER, 3 BB, 4 SO, 2 HR, 1 WP). St. Louis scored four in the 2nd off Justin Verlander: Albert Pujols doubled and Lou Brock singled him home, and Ken Boyer, Ozzie Smith and Stan Musial followed with run-scoring singles. Three more came in the 3rd: Pujols struck out but reached on catcher Craig Biggio's throwing error, Jim Edmonds walked, Brock singled to load the bases, Enos Slaughter's sacrifice fly scored two (Pujols, and Edmonds from second; one RBI, the second run carrying no RBI, the one St. Louis run with no RBI as printed), and Yadier Molina's sacrifice fly scored Brock. Boyer's solo home run in the 6th made it 8-1 and finished Verlander (5.0 IP, 10 H, 8 ER, 1 BB, 6 SO, 1 HR, 1 WP); Mike Scott threw three scoreless innings of relief (3.0 IP, 1 H, 0 ER, 1 BB, 3 SO). Houston scored on Carlos Correa's solo home run in the 5th, on Jos\u00e9 Cruz's triple and C\u00e9sar Cede\u00f1o's groundout in the 8th, and three in the 9th: Jeff Bagwell homered off Gibson, Lindy McDaniel relieved, and Jos\u00e9 Altuve singled, Alex Bregman doubled and Correa's single scored both. St. Louis turned two double plays (Bregman in the 4th, Bagwell in the 6th), matching Houston's printed GIDP total of 2 exactly. Houston committed two errors (Biggio, Bagwell); St. Louis committed none. Yordan Alvarez left injured in the 6th after a collision at first base on an infield single; Brad Ausmus took over at DH and batted in his spot with no substitute marker in the rows, booked exactly as the export carries it. The loser of this series is eliminated."
+  },
+  {
+   "id": "W4-01-G1",
+   "date": "2026-12-05",
+   "away": "DET",
+   "home": "NYY",
+   "away_name": "Detroit Tigers",
+   "home_name": "New York Yankees",
+   "away_runs": 10,
+   "home_runs": 12,
+   "winner": "NYY",
+   "recap": "New York beat Detroit 12-10 in a slugfest at Yankee Stadium to open Winners Round 4. The clubs traded single runs early: Al Kaline's first-inning single scored Ty Cobb, Lou Gehrig's groundout answered in the bottom half, Bill Freehan's groundout and Willie Randolph's sacrifice fly traded runs in the 2nd, and Cobb's solo home run in the 3rd was matched by Joe DiMaggio's run-scoring double. Derek Jeter's solo home run in the 4th put New York ahead, and Babe Ruth's home run and Alex Rodriguez's run-scoring single in the 5th made it 6-3. Detroit struck for four in the 6th: Bobby Veach's sacrifice fly and, off David Robertson, Bill Freehan's single and George Kell's two-run home run put the Tigers up 7-6, Robertson charged with the blown save. New York answered at once: Jeter doubled off John Hiller, Mike Henneman relieved and inherited him, and Aaron Judge hit a two-run home run off Henneman, who took the loss and was charged with the blown save, for an 8-7 lead. Rodriguez homered off Aurelio Lopez in the 7th; Miguel Cabrera homered off Dave Righetti in the 8th; and Bernie Williams, in as a defensive replacement for DiMaggio in center field, cleared the bases with a three-run double off Willie Hernandez in the bottom of the 8th to make it 12-8, both runners Hernandez inherited from Lopez scoring on the play. Detroit rallied in the 9th off Righetti, who is credited with a hold: Alan Trammell walked, Cobb doubled him home on the hit and run, and Kaline's groundout scored Cobb to make it 12-10, before Mariano Rivera came on and retired Hank Greenberg on a groundout to first for the final out and the save. Goose Gossage, who threw a scoreless 7th inning, took the win. Rodriguez was the player of the game (3 for 5, a double, a home run, 2 RBI). Neither club made an error. The Rec extra list reads exactly as printed: H Righetti; BS Henneman; IR Hiller 2/0; IR Hernandez 2/2; IR Henneman 1/1; BS Robertson; IR Robertson 1/1."
   }
  ],
  "undated": [],
@@ -1362,6 +1374,18 @@
     "team": "CWS",
     "runs": 12,
     "opponent": "PIT"
+   },
+   {
+    "game": "W4-01-G1",
+    "team": "DET",
+    "runs": 10,
+    "opponent": "NYY"
+   },
+   {
+    "game": "W4-01-G1",
+    "team": "NYY",
+    "runs": 12,
+    "opponent": "DET"
    }
   ]
  }

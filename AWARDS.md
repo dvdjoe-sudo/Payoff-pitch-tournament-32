@@ -10,13 +10,13 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Yordan Alvarez | Houston Astros | 105.0 | 60 | 15 | 25 | 8 |
+| Babe Ruth | New York Yankees | 104.0 | 58 | 21 | 20 | 9 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
+| Bill Freehan | Detroit Tigers | 98.5 | 54 | 17 | 25 | 9 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Jeff Bagwell | Houston Astros | 96.0 | 61 | 17 | 12 | 8 |
-| Babe Ruth | New York Yankees | 94.5 | 52 | 19 | 19 | 8 |
-| Bill Freehan | Detroit Tigers | 94.5 | 53 | 16 | 23 | 9 |
 | Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
@@ -43,8 +43,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
-| Whitey Ford | New York Yankees | 37.1 | 28.0 | 3 | 22 | 8 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
+| Whitey Ford | New York Yankees | 35.8 | 33.2 | 3 | 24 | 13 |
 
 ## Reliever
 
