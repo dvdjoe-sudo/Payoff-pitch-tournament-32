@@ -420,15 +420,15 @@ Official roster provided by the tournament owner. The lines are copied from that
 
 ### Lineup slots that have batted
 
-- Slot 1: Ozzie Smith (`smithoz01`) in R1-05-G1 (same starter in 22 later games)
-- Slot 2: Stan Musial (`musiast01`) in R1-05-G1 (same starter in 22 later games)
-- Slot 3: Rogers Hornsby (`hornsro01`) in R1-05-G1 (same starter in 22 later games)
-- Slot 4: Albert Pujols (`pujolal01`) in R1-05-G1 (same starter in 22 later games)
-- Slot 5: Jim Edmonds (`edmonji01`) in R1-05-G1; Jim Edmonds (`edmonji01`) in R1-05-G2; Lou Brock (`brocklo01`) in R1-05-G3; Lou Brock (`brocklo01`) in R1-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G1; Jim Edmonds (`edmonji01`) in W2-05-G2; Jim Edmonds (`edmonji01`) in W2-05-G3; Jim Edmonds (`edmonji01`) in W2-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G5; Jim Edmonds (`edmonji01`) in L2-01-G1; Jim Edmonds (`edmonji01`) in L2-01-G2; Jim Edmonds (`edmonji01`) in L2-01-G3; Jim Edmonds (`edmonji01`) in L2-01-G4; Jim Edmonds (`edmonji01`) in L2-01-G5; Jim Edmonds (`edmonji01`) in L3-01-G1; Jim Edmonds (`edmonji01`) in L3-01-G2; Jim Edmonds (`edmonji01`) in L3-01-G3; Jim Edmonds (`edmonji01`) in L3-01-G4; Jim Edmonds (`edmonji01`) in L3-01-G5; Jim Edmonds (`edmonji01`) in L4-01-G1; Jim Edmonds (`edmonji01`) in L4-01-G2; Jim Edmonds (`edmonji01`) in L4-01-G3; Jim Edmonds (`edmonji01`) in L4-01-G4
-- Slot 6: Joe Medwick (`medwijo01`) in R1-05-G1; Joe Medwick (`medwijo01`) in R1-05-G2; Joe Medwick (`medwijo01`) in R1-05-G3; Joe Medwick (`medwijo01`) in R1-05-G4; Joe Medwick (`medwijo01`) in W2-05-G1; Joe Medwick (`medwijo01`) in W2-05-G2; Joe Medwick (`medwijo01`) in W2-05-G3; Joe Medwick (`medwijo01`) in W2-05-G4; Joe Medwick (`medwijo01`) in W2-05-G5; Joe Medwick (`medwijo01`) in L2-01-G1; Joe Medwick (`medwijo01`) in L2-01-G2; Lou Brock (`brocklo01`) in L2-01-G3; Lou Brock (`brocklo01`) in L2-01-G4; Lou Brock (`brocklo01`) in L2-01-G5; Joe Medwick (`medwijo01`) in L3-01-G1; Joe Medwick (`medwijo01`) in L3-01-G2; Joe Medwick (`medwijo01`) in L3-01-G3; Joe Medwick (`medwijo01`) in L3-01-G4; Joe Medwick (`medwijo01`) in L3-01-G5; Lou Brock (`brocklo01`) in L4-01-G1; Lou Brock (`brocklo01`) in L4-01-G2; Lou Brock (`brocklo01`) in L4-01-G3; Lou Brock (`brocklo01`) in L4-01-G4
-- Slot 7: Enos Slaughter (`slaugen01`) in R1-05-G1; Enos Slaughter (`slaugen01`) in R1-05-G2; Enos Slaughter (`slaugen01`) in R1-05-G3; Enos Slaughter (`slaugen01`) in R1-05-G4; Enos Slaughter (`slaugen01`) in W2-05-G1; Enos Slaughter (`slaugen01`) in W2-05-G2; Enos Slaughter (`slaugen01`) in W2-05-G3; Mark McGwire (`mcgwima01`) in W2-05-G4; Mark McGwire (`mcgwima01`) in W2-05-G5; Mark McGwire (`mcgwima01`) in L2-01-G1; Mark McGwire (`mcgwima01`) in L2-01-G2; Mark McGwire (`mcgwima01`) in L2-01-G3; Mark McGwire (`mcgwima01`) in L2-01-G4; Mark McGwire (`mcgwima01`) in L2-01-G5; Enos Slaughter (`slaugen01`) in L3-01-G1; Enos Slaughter (`slaugen01`) in L3-01-G2; Enos Slaughter (`slaugen01`) in L3-01-G3; Enos Slaughter (`slaugen01`) in L3-01-G4; Enos Slaughter (`slaugen01`) in L3-01-G5; Enos Slaughter (`slaugen01`) in L4-01-G1; Enos Slaughter (`slaugen01`) in L4-01-G2; Enos Slaughter (`slaugen01`) in L4-01-G3; Enos Slaughter (`slaugen01`) in L4-01-G4
-- Slot 8: Yadier Molina (`molinya01`) in R1-05-G1 (same starter in 22 later games)
-- Slot 9: Ken Boyer (`boyerke01`) in R1-05-G1 (same starter in 22 later games)
+- Slot 1: Ozzie Smith (`smithoz01`) in R1-05-G1 (same starter in 23 later games)
+- Slot 2: Stan Musial (`musiast01`) in R1-05-G1 (same starter in 23 later games)
+- Slot 3: Rogers Hornsby (`hornsro01`) in R1-05-G1 (same starter in 23 later games)
+- Slot 4: Albert Pujols (`pujolal01`) in R1-05-G1 (same starter in 23 later games)
+- Slot 5: Jim Edmonds (`edmonji01`) in R1-05-G1; Jim Edmonds (`edmonji01`) in R1-05-G2; Lou Brock (`brocklo01`) in R1-05-G3; Lou Brock (`brocklo01`) in R1-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G1; Jim Edmonds (`edmonji01`) in W2-05-G2; Jim Edmonds (`edmonji01`) in W2-05-G3; Jim Edmonds (`edmonji01`) in W2-05-G4; Jim Edmonds (`edmonji01`) in W2-05-G5; Jim Edmonds (`edmonji01`) in L2-01-G1; Jim Edmonds (`edmonji01`) in L2-01-G2; Jim Edmonds (`edmonji01`) in L2-01-G3; Jim Edmonds (`edmonji01`) in L2-01-G4; Jim Edmonds (`edmonji01`) in L2-01-G5; Jim Edmonds (`edmonji01`) in L3-01-G1; Jim Edmonds (`edmonji01`) in L3-01-G2; Jim Edmonds (`edmonji01`) in L3-01-G3; Jim Edmonds (`edmonji01`) in L3-01-G4; Jim Edmonds (`edmonji01`) in L3-01-G5; Jim Edmonds (`edmonji01`) in L4-01-G1; Jim Edmonds (`edmonji01`) in L4-01-G2; Jim Edmonds (`edmonji01`) in L4-01-G3; Jim Edmonds (`edmonji01`) in L4-01-G4; Jim Edmonds (`edmonji01`) in L4-01-G5
+- Slot 6: Joe Medwick (`medwijo01`) in R1-05-G1; Joe Medwick (`medwijo01`) in R1-05-G2; Joe Medwick (`medwijo01`) in R1-05-G3; Joe Medwick (`medwijo01`) in R1-05-G4; Joe Medwick (`medwijo01`) in W2-05-G1; Joe Medwick (`medwijo01`) in W2-05-G2; Joe Medwick (`medwijo01`) in W2-05-G3; Joe Medwick (`medwijo01`) in W2-05-G4; Joe Medwick (`medwijo01`) in W2-05-G5; Joe Medwick (`medwijo01`) in L2-01-G1; Joe Medwick (`medwijo01`) in L2-01-G2; Lou Brock (`brocklo01`) in L2-01-G3; Lou Brock (`brocklo01`) in L2-01-G4; Lou Brock (`brocklo01`) in L2-01-G5; Joe Medwick (`medwijo01`) in L3-01-G1; Joe Medwick (`medwijo01`) in L3-01-G2; Joe Medwick (`medwijo01`) in L3-01-G3; Joe Medwick (`medwijo01`) in L3-01-G4; Joe Medwick (`medwijo01`) in L3-01-G5; Lou Brock (`brocklo01`) in L4-01-G1; Lou Brock (`brocklo01`) in L4-01-G2; Lou Brock (`brocklo01`) in L4-01-G3; Lou Brock (`brocklo01`) in L4-01-G4; Lou Brock (`brocklo01`) in L4-01-G5
+- Slot 7: Enos Slaughter (`slaugen01`) in R1-05-G1; Enos Slaughter (`slaugen01`) in R1-05-G2; Enos Slaughter (`slaugen01`) in R1-05-G3; Enos Slaughter (`slaugen01`) in R1-05-G4; Enos Slaughter (`slaugen01`) in W2-05-G1; Enos Slaughter (`slaugen01`) in W2-05-G2; Enos Slaughter (`slaugen01`) in W2-05-G3; Mark McGwire (`mcgwima01`) in W2-05-G4; Mark McGwire (`mcgwima01`) in W2-05-G5; Mark McGwire (`mcgwima01`) in L2-01-G1; Mark McGwire (`mcgwima01`) in L2-01-G2; Mark McGwire (`mcgwima01`) in L2-01-G3; Mark McGwire (`mcgwima01`) in L2-01-G4; Mark McGwire (`mcgwima01`) in L2-01-G5; Enos Slaughter (`slaugen01`) in L3-01-G1; Enos Slaughter (`slaugen01`) in L3-01-G2; Enos Slaughter (`slaugen01`) in L3-01-G3; Enos Slaughter (`slaugen01`) in L3-01-G4; Enos Slaughter (`slaugen01`) in L3-01-G5; Enos Slaughter (`slaugen01`) in L4-01-G1; Enos Slaughter (`slaugen01`) in L4-01-G2; Enos Slaughter (`slaugen01`) in L4-01-G3; Enos Slaughter (`slaugen01`) in L4-01-G4; Mark McGwire (`mcgwima01`) in L4-01-G5
+- Slot 8: Yadier Molina (`molinya01`) in R1-05-G1 (same starter in 23 later games)
+- Slot 9: Ken Boyer (`boyerke01`) in R1-05-G1 (same starter in 23 later games)
 
 ### Substitutes who have batted
 
@@ -467,6 +467,7 @@ Official roster provided by the tournament owner. The lines are copied from that
 - Dizzy Dean (`deandi01`) started L4-01-G2
 - Adam Wainwright (`wainwad01`) started L4-01-G3
 - Harry Brecheen (`brechha01`) started L4-01-G4
+- Chris Carpenter (`carpech01`) started L4-01-G5
 
 ### Relievers who have appeared
 
@@ -1632,15 +1633,15 @@ Joe Sambito moves to bullpen spot 5 and Dave Smith to spot 6, retaining their le
 
 ### Lineup slots that have batted
 
-- Slot 1: Craig Biggio (`biggicr01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 2: Yordan Alvarez (`alvaryo01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 3: Jeff Bagwell (`bagweje01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 4: José Altuve (`altuvjo01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 5: Lance Berkman (`berkmla01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 6: Alex Bregman (`bregmal01`) in R1-16-G1 (same starter in 25 later games)
-- Slot 7: Carlos Correa (`correca01`) in R1-16-G1; Carlos Correa (`correca01`) in R1-16-G2; Carlos Correa (`correca01`) in R1-16-G3; Carlos Correa (`correca01`) in R1-16-G4; Carlos Correa (`correca01`) in R1-16-G5; Carlos Correa (`correca01`) in W2-03-G1; Carlos Correa (`correca01`) in W2-03-G2; Carlos Correa (`correca01`) in W2-03-G3; Carlos Correa (`correca01`) in W2-03-G4; Carlos Correa (`correca01`) in L2-07-G1; Carlos Correa (`correca01`) in L2-07-G2; Carlos Correa (`correca01`) in L2-07-G3; Carlos Correa (`correca01`) in L2-07-G4; Carlos Correa (`correca01`) in L2-07-G5; Carlos Correa (`correca01`) in L2-07-G6; Carlos Correa (`correca01`) in L3-02-G1; Carlos Correa (`correca01`) in L3-02-G2; Jeremy Peña (`penaje02`) in L3-02-G3; Jeremy Peña (`penaje02`) in L3-02-G4; Jeremy Peña (`penaje02`) in L3-02-G5; Jeremy Peña (`penaje02`) in L3-02-G6; Jeremy Peña (`penaje02`) in L3-02-G7; Carlos Correa (`correca01`) in L4-01-G1; Carlos Correa (`correca01`) in L4-01-G2; Carlos Correa (`correca01`) in L4-01-G3; Carlos Correa (`correca01`) in L4-01-G4
-- Slot 8: José Cruz (`cruzjo01`) in R1-16-G1; José Cruz (`cruzjo01`) in R1-16-G2; José Cruz (`cruzjo01`) in R1-16-G3; Moisés Alou (`aloumo01`) in R1-16-G4; Moisés Alou (`aloumo01`) in R1-16-G5; José Cruz (`cruzjo01`) in W2-03-G1; José Cruz (`cruzjo01`) in W2-03-G2; José Cruz (`cruzjo01`) in W2-03-G3; Moisés Alou (`aloumo01`) in W2-03-G4; José Cruz (`cruzjo01`) in L2-07-G1; Jim Wynn (`wynnji01`) in L2-07-G2; Jim Wynn (`wynnji01`) in L2-07-G3; Jim Wynn (`wynnji01`) in L2-07-G4; Jim Wynn (`wynnji01`) in L2-07-G5; Jim Wynn (`wynnji01`) in L2-07-G6; Jim Wynn (`wynnji01`) in L3-02-G1; Jim Wynn (`wynnji01`) in L3-02-G2; Moisés Alou (`aloumo01`) in L3-02-G3; Moisés Alou (`aloumo01`) in L3-02-G4; Moisés Alou (`aloumo01`) in L3-02-G5; Moisés Alou (`aloumo01`) in L3-02-G6; Moisés Alou (`aloumo01`) in L3-02-G7; José Cruz (`cruzjo01`) in L4-01-G1; José Cruz (`cruzjo01`) in L4-01-G2; José Cruz (`cruzjo01`) in L4-01-G3; José Cruz (`cruzjo01`) in L4-01-G4
-- Slot 9: César Cedeño (`cedence01`) in R1-16-G1 (same starter in 25 later games)
+- Slot 1: Craig Biggio (`biggicr01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 2: Yordan Alvarez (`alvaryo01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 3: Jeff Bagwell (`bagweje01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 4: José Altuve (`altuvjo01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 5: Lance Berkman (`berkmla01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 6: Alex Bregman (`bregmal01`) in R1-16-G1 (same starter in 26 later games)
+- Slot 7: Carlos Correa (`correca01`) in R1-16-G1; Carlos Correa (`correca01`) in R1-16-G2; Carlos Correa (`correca01`) in R1-16-G3; Carlos Correa (`correca01`) in R1-16-G4; Carlos Correa (`correca01`) in R1-16-G5; Carlos Correa (`correca01`) in W2-03-G1; Carlos Correa (`correca01`) in W2-03-G2; Carlos Correa (`correca01`) in W2-03-G3; Carlos Correa (`correca01`) in W2-03-G4; Carlos Correa (`correca01`) in L2-07-G1; Carlos Correa (`correca01`) in L2-07-G2; Carlos Correa (`correca01`) in L2-07-G3; Carlos Correa (`correca01`) in L2-07-G4; Carlos Correa (`correca01`) in L2-07-G5; Carlos Correa (`correca01`) in L2-07-G6; Carlos Correa (`correca01`) in L3-02-G1; Carlos Correa (`correca01`) in L3-02-G2; Jeremy Peña (`penaje02`) in L3-02-G3; Jeremy Peña (`penaje02`) in L3-02-G4; Jeremy Peña (`penaje02`) in L3-02-G5; Jeremy Peña (`penaje02`) in L3-02-G6; Jeremy Peña (`penaje02`) in L3-02-G7; Carlos Correa (`correca01`) in L4-01-G1; Carlos Correa (`correca01`) in L4-01-G2; Carlos Correa (`correca01`) in L4-01-G3; Carlos Correa (`correca01`) in L4-01-G4; Carlos Correa (`correca01`) in L4-01-G5
+- Slot 8: José Cruz (`cruzjo01`) in R1-16-G1; José Cruz (`cruzjo01`) in R1-16-G2; José Cruz (`cruzjo01`) in R1-16-G3; Moisés Alou (`aloumo01`) in R1-16-G4; Moisés Alou (`aloumo01`) in R1-16-G5; José Cruz (`cruzjo01`) in W2-03-G1; José Cruz (`cruzjo01`) in W2-03-G2; José Cruz (`cruzjo01`) in W2-03-G3; Moisés Alou (`aloumo01`) in W2-03-G4; José Cruz (`cruzjo01`) in L2-07-G1; Jim Wynn (`wynnji01`) in L2-07-G2; Jim Wynn (`wynnji01`) in L2-07-G3; Jim Wynn (`wynnji01`) in L2-07-G4; Jim Wynn (`wynnji01`) in L2-07-G5; Jim Wynn (`wynnji01`) in L2-07-G6; Jim Wynn (`wynnji01`) in L3-02-G1; Jim Wynn (`wynnji01`) in L3-02-G2; Moisés Alou (`aloumo01`) in L3-02-G3; Moisés Alou (`aloumo01`) in L3-02-G4; Moisés Alou (`aloumo01`) in L3-02-G5; Moisés Alou (`aloumo01`) in L3-02-G6; Moisés Alou (`aloumo01`) in L3-02-G7; José Cruz (`cruzjo01`) in L4-01-G1; José Cruz (`cruzjo01`) in L4-01-G2; José Cruz (`cruzjo01`) in L4-01-G3; José Cruz (`cruzjo01`) in L4-01-G4; José Cruz (`cruzjo01`) in L4-01-G5
+- Slot 9: César Cedeño (`cedence01`) in R1-16-G1 (same starter in 26 later games)
 - Slot 10: Marwin González (`gonzama01`) in L3-02-G2; Brad Ausmus (`ausmubr01`) in L4-01-G1
 
 ### Substitutes who have batted
@@ -1677,6 +1678,7 @@ Joe Sambito moves to bullpen spot 5 and Dave Smith to spot 6, retaining their le
 - Roy Oswalt (`oswalro01`) started L4-01-G2
 - Mike Scott (`scottmi03`) started L4-01-G3
 - Nolan Ryan (`ryanno01`) started L4-01-G4
+- J.R. Richard (`richajr01`) started L4-01-G5
 
 ### Relievers who have appeared
 
@@ -1689,6 +1691,7 @@ Joe Sambito moves to bullpen spot 5 and Dave Smith to spot 6, retaining their le
 - Dave Smith (`smithda02`), first seen in R1-16-G2
 - J.R. Richard (`richajr01`), first seen in R1-16-G3
 - Mike Scott (`scottmi03`), first seen in W2-03-G1
+- Roy Oswalt (`oswalro01`), first seen in L4-01-G5
 
 ## 17. Philadelphia Athletics (PHA)
 
