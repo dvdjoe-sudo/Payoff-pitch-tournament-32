@@ -18,6 +18,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Lefty Gomez (New York Yankees), W3-01-G3: 13 K in 9.0 IP.
 - Rube Waddell (Philadelphia Athletics), L3-01-G3: 12 K in 9.0 IP.
 - Jim Maloney (Cincinnati Reds), L3-03-G5: 12 K in 9.0 IP.
+- Nolan Ryan (Houston Astros), L4-01-G4: 12 K in 7.2 IP.
 - Jacob deGrom (New York Mets), R1-12-G3: 12 K in 6.0 IP.
 - Hal Newhouser (Detroit Tigers), W3-04-G1: 12 K in 9.0 IP.
 - Grover Cleveland Alexander (Philadelphia Phillies), L1-01-G3: 11 K in 7.2 IP.
@@ -106,3 +107,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - New York Yankees scored 12 against Detroit Tigers in W4-01-G1.
 - Detroit Tigers scored 10 against New York Yankees in W4-01-G2.
 - St. Louis Cardinals scored 10 against Houston Astros in L4-01-G2.
+- Houston Astros scored 17 against St. Louis Cardinals in L4-01-G4.

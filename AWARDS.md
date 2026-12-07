@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Yordan Alvarez | Houston Astros | 109.0 | 63 | 15 | 25 | 8 |
+| Yordan Alvarez | Houston Astros | 124.0 | 72 | 17 | 29 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Bill Freehan | Detroit Tigers | 107.0 | 59 | 19 | 26 | 9 |
 | Babe Ruth | New York Yankees | 105.5 | 58 | 21 | 21 | 9 |
+| Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
+| Craig Biggio | Houston Astros | 101.5 | 55 | 24 | 16 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
-| Jeff Bagwell | Houston Astros | 99.0 | 63 | 17 | 13 | 8 |
+| Ken Boyer | St. Louis Cardinals | 98.0 | 53 | 22 | 18 | 7 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
 | Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 | Mike Trout | Los Angeles Angels | 93.0 | 43 | 17 | 20 | 3 |
 | Mickey Cochrane | Philadelphia Athletics | 92.5 | 51 | 20 | 15 | 7 |
-| Cal Ripken Jr. | Baltimore Orioles | 92.0 | 45 | 16 | 25 | 5 |
-| Ty Cobb | Detroit Tigers | 92.0 | 49 | 21 | 12 | 4 |
 
 ## Cy Young
 
@@ -59,11 +59,11 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
+| Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 35.5 | 2 | 15.1 | 17 | 8 |
 | Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
 | Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
-| Dave Smith | Houston Astros | 33.2 | 1 | 15.2 | 11 | 5 |
 | Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
 | Joe Berry | Philadelphia Athletics | 31.8 | 0 | 18.0 | 12 | 6 |

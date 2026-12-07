@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 274,
+ "games_played": 275,
  "next_up": {
   "series_id": "L4-01",
-  "game_in_series": 4,
-  "home": "HOU",
-  "away": "STL",
-  "home_name": "Houston Astros",
-  "away_name": "St. Louis Cardinals",
+  "game_in_series": 5,
+  "home": "STL",
+  "away": "HOU",
+  "home_name": "St. Louis Cardinals",
+  "away_name": "Houston Astros",
   "starters": {}
  },
  "games": [
@@ -4395,6 +4395,22 @@
    "recap": "Houston beat St. Louis 9-8 in Game 3 of Losers Round 4, Series 1 at Minute Maid Park. Craig Biggio was the export's Player of the Game (3 for 5, 1 HR, 5 RBI, 2 R), Billy Wagner won it in relief (1.2 IP, 3 H, 0 ER, 2 SO), and Dave Smith saved it with a scoreless 9th (1.0 IP, 0 H, 0 ER). St. Louis scored five in the 1st off Mike Scott: walks to Ozzie Smith and Stan Musial, Rogers Hornsby's run-scoring single, Jim Edmonds's single, and Lou Brock's grand slam. Houston answered with three in the 2nd off Adam Wainwright (César Cedeño's run-scoring double, Biggio's run-scoring single, and Jeff Bagwell's run-scoring single) and four in the 3rd (Alex Bregman's run-scoring double and Biggio's three-run home run) to lead 7-5. Ken Boyer's solo home run off Scott in the 4th made it 7-6. St. Louis went back ahead in the 7th: Hornsby's solo home run off Ryan Pressly tied it, Albert Pujols doubled off Pressly, and pinch-hitter Joe Medwick's groundout off Wagner scored Pujols; Wagner inherited that one runner and he scored (IR 1/1). Chris Carpenter took the loss and was charged with a blown save, as printed: he walked Bregman and Carlos Correa in the bottom of the 7th, and after a forceout, Cedeño walked and Carpenter's wild pitch on the play brought Bregman home with the tying run (the one Houston run with no RBI, as printed), and Biggio's single scored José Cruz with the winner. Pressly was also charged with a blown save, as printed. Holds, as printed: Josh Hader, Joe Sambito, and Brad Lidge. St. Louis recorded only 24 outs (eight innings, home club won).",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G3"
+  },
+  {
+   "id": "L4-01-G4",
+   "series_id": "L4-01",
+   "game_in_series": 4,
+   "date": "2026-12-06",
+   "away": "STL",
+   "home": "HOU",
+   "away_name": "St. Louis Cardinals",
+   "home_name": "Houston Astros",
+   "away_runs": 9,
+   "home_runs": 17,
+   "winner": "HOU",
+   "recap": "Houston beat St. Louis 17-9 in Game 4 of Losers Round 4, Series 1 at Minute Maid Park, tying the series 2-2. Craig Biggio was the export's Player of the Game (4 for 6, 1 2B, 1 HR, 5 RBI, 4 R) and Yordan Alvarez added five hits (5 for 6, 1 2B, 1 HR, 4 RBI, 2 R). Nolan Ryan got the win (7.2 IP, 15 H, 9 ER, 12 SO) and Harry Brecheen took the loss (2.2 IP, 10 H, 7 ER, 0 SO). Houston scored four in the 1st off Brecheen: Biggio doubled, Alvarez singled him home, José Altuve hit a two-run home run, and César Cedeño walked with the bases loaded. St. Louis got two back in the 3rd off Ryan on Yadier Molina's solo home run and Stan Musial's run-scoring forceout. Houston answered with three in the 3rd on Biggio's three-run home run off Brecheen, five in the 4th off Todd Worrell (Cedeño's two-run single, Biggio's run-scoring single, and Jeff Bagwell's two-run double), and four in the 5th (José Cruz's run-scoring forceout, Biggio's run-scoring single, and Alvarez's two-run double) to lead 16-2. St. Louis scored three in the 7th off Ryan (Ken Boyer's two-run home run and Rogers Hornsby's run-scoring single) and four in the 8th (Lou Brock's run-scoring single, Boyer's run-scoring single, and Hornsby's two-run single). Alvarez's solo home run off Bruce Sutter in the 8th closed the scoring. Inherited runners, as printed: Sutter relieved Worrell in the 5th with Alvarez at second, the one runner he inherited, and Alvarez did not score (IR 1/0); Dave Smith relieved Ryan in the 8th with two runners aboard, and neither scored (IR 2/0). St. Louis recorded only 24 outs (eight innings, home club won).",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G4"
   }
  ]
 }
