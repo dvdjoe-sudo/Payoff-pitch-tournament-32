@@ -104,3 +104,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Chicago White Sox scored 12 against Pittsburgh Pirates in L4-03-G5.
 - Detroit Tigers scored 10 against New York Yankees in W4-01-G1.
 - New York Yankees scored 12 against Detroit Tigers in W4-01-G1.
+- Detroit Tigers scored 10 against New York Yankees in W4-01-G2.

@@ -795,6 +795,18 @@
    "home_runs": 12,
    "winner": "NYY",
    "recap": "New York beat Detroit 12-10 in a slugfest at Yankee Stadium to open Winners Round 4. The clubs traded single runs early: Al Kaline's first-inning single scored Ty Cobb, Lou Gehrig's groundout answered in the bottom half, Bill Freehan's groundout and Willie Randolph's sacrifice fly traded runs in the 2nd, and Cobb's solo home run in the 3rd was matched by Joe DiMaggio's run-scoring double. Derek Jeter's solo home run in the 4th put New York ahead, and Babe Ruth's home run and Alex Rodriguez's run-scoring single in the 5th made it 6-3. Detroit struck for four in the 6th: Bobby Veach's sacrifice fly and, off David Robertson, Bill Freehan's single and George Kell's two-run home run put the Tigers up 7-6, Robertson charged with the blown save. New York answered at once: Jeter doubled off John Hiller, Mike Henneman relieved and inherited him, and Aaron Judge hit a two-run home run off Henneman, who took the loss and was charged with the blown save, for an 8-7 lead. Rodriguez homered off Aurelio Lopez in the 7th; Miguel Cabrera homered off Dave Righetti in the 8th; and Bernie Williams, in as a defensive replacement for DiMaggio in center field, cleared the bases with a three-run double off Willie Hernandez in the bottom of the 8th to make it 12-8, both runners Hernandez inherited from Lopez scoring on the play. Detroit rallied in the 9th off Righetti, who is credited with a hold: Alan Trammell walked, Cobb doubled him home on the hit and run, and Kaline's groundout scored Cobb to make it 12-10, before Mariano Rivera came on and retired Hank Greenberg on a groundout to first for the final out and the save. Goose Gossage, who threw a scoreless 7th inning, took the win. Rodriguez was the player of the game (3 for 5, a double, a home run, 2 RBI). Neither club made an error. The Rec extra list reads exactly as printed: H Righetti; BS Henneman; IR Hiller 2/0; IR Hernandez 2/2; IR Henneman 1/1; BS Robertson; IR Robertson 1/1."
+  },
+  {
+   "id": "W4-01-G2",
+   "date": "2026-12-06",
+   "away": "DET",
+   "home": "NYY",
+   "away_name": "Detroit Tigers",
+   "home_name": "New York Yankees",
+   "away_runs": 10,
+   "home_runs": 2,
+   "winner": "DET",
+   "recap": "Detroit routed New York 10-2 at Yankee Stadium to even Winners Round 4 at a game apiece. Joe DiMaggio's second-inning solo home run off Justin Verlander gave New York its only lead. Detroit tied it in the 5th off Red Ruffing: Bill Freehan walked, Alan Trammell's single scored him, and Ty Cobb's double scored Trammell. In the 6th, Miguel Cabrera walked and Bobby Veach singled off Ruffing; David Robertson relieved and inherited both, and Freehan's single scored Cabrera for a 3-1 lead, one of Robertson's two inherited runners scoring. New York got one back in the bottom half: Yogi Berra and Willie Randolph singled off Verlander, Mike Henneman relieved and inherited both, and Babe Ruth's fielder's-choice grounder scored Berra, one of Henneman's two inherited runners scoring, to make it 3-2; Henneman is credited with a hold. Detroit broke it open in the 7th: Cobb singled and stole second and Charlie Gehringer walked off Robertson, Goose Gossage relieved and inherited both and struck out Al Kaline, Cobb was thrown out at the plate on Hank Greenberg's single to right with Gehringer moving to third on the throw, and Cabrera hit a three-run home run off Gossage, Gehringer, one of the two runners Gossage inherited, scoring on the play. Freehan tripled off Dave Righetti in the 8th and scored on George Kell's sacrifice fly, and in the 9th Greenberg hit a three-run home run off Righetti after Gehringer's walk and Kaline's single. Verlander took the win (5.0 innings, 2 earned runs) and Ruffing took the loss. Aurelio Lopez threw three scoreless innings for the save. Greenberg was the player of the game (3 for 5, a home run, 3 RBI). Neither club made an error. Hal Newhouser and Whitey Ford, the Rec's unavailable pitchers from Game 1, sat as required. The Rec extra list reads exactly as printed: H Henneman; IR Henneman 2/1; IR Gossage 2/1; IR Robertson 2/1."
   }
  ],
  "undated": [],
@@ -1386,6 +1398,12 @@
     "team": "NYY",
     "runs": 12,
     "opponent": "DET"
+   },
+   {
+    "game": "W4-01-G2",
+    "team": "DET",
+    "runs": 10,
+    "opponent": "NYY"
    }
   ]
  }
