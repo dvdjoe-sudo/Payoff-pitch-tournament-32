@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 272,
+ "games_played": 273,
  "next_up": {
   "series_id": "L4-01",
-  "game_in_series": 2,
-  "home": "STL",
-  "away": "HOU",
-  "home_name": "St. Louis Cardinals",
-  "away_name": "Houston Astros",
+  "game_in_series": 3,
+  "home": "HOU",
+  "away": "STL",
+  "home_name": "Houston Astros",
+  "away_name": "St. Louis Cardinals",
   "starters": {}
  },
  "games": [
@@ -4363,6 +4363,22 @@
    "recap": "Detroit routed New York 10-2 at Yankee Stadium to even Winners Round 4 at a game apiece. Joe DiMaggio's second-inning solo home run off Justin Verlander gave New York its only lead. Detroit tied it in the 5th off Red Ruffing: Bill Freehan walked, Alan Trammell's single scored him, and Ty Cobb's double scored Trammell. In the 6th, Miguel Cabrera walked and Bobby Veach singled off Ruffing; David Robertson relieved and inherited both, and Freehan's single scored Cabrera for a 3-1 lead, one of Robertson's two inherited runners scoring. New York got one back in the bottom half: Yogi Berra and Willie Randolph singled off Verlander, Mike Henneman relieved and inherited both, and Babe Ruth's fielder's-choice grounder scored Berra, one of Henneman's two inherited runners scoring, to make it 3-2; Henneman is credited with a hold. Detroit broke it open in the 7th: Cobb singled and stole second and Charlie Gehringer walked off Robertson, Goose Gossage relieved and inherited both and struck out Al Kaline, Cobb was thrown out at the plate on Hank Greenberg's single to right with Gehringer moving to third on the throw, and Cabrera hit a three-run home run off Gossage, Gehringer, one of the two runners Gossage inherited, scoring on the play. Freehan tripled off Dave Righetti in the 8th and scored on George Kell's sacrifice fly, and in the 9th Greenberg hit a three-run home run off Righetti after Gehringer's walk and Kaline's single. Verlander took the win (5.0 innings, 2 earned runs) and Ruffing took the loss. Aurelio Lopez threw three scoreless innings for the save. Greenberg was the player of the game (3 for 5, a home run, 3 RBI). Neither club made an error. Hal Newhouser and Whitey Ford, the Rec's unavailable pitchers from Game 1, sat as required. The Rec extra list reads exactly as printed: H Henneman; IR Henneman 2/1; IR Gossage 2/1; IR Robertson 2/1.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W4-01-G2"
+  },
+  {
+   "id": "L4-01-G2",
+   "series_id": "L4-01",
+   "game_in_series": 2,
+   "date": "2026-12-06",
+   "away": "HOU",
+   "home": "STL",
+   "away_name": "Houston Astros",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 8,
+   "home_runs": 10,
+   "winner": "STL",
+   "recap": "St. Louis beat Houston 10-8 in Game 2 of Losers Round 4, Series 1 at Busch Stadium. Lou Brock was the export's Player of the Game (2 for 4, 1 HR, 3 RBI, 2 R), Ryan Helsley won it in relief (1.1 IP, 1 H, 0 ER, 3 SO), and Jason Isringhausen saved it with a scoreless 9th (1.0 IP, 0 H, 0 ER, 1 SO). Houston scored four in the 2nd off Dizzy Dean: José Cruz's single plus left fielder Lou Brock's error scored one, and César Cedeño followed with a three-run home run. St. Louis answered with four in the bottom of the 2nd off Roy Oswalt: Albert Pujols and Jim Edmonds walked, Brock's forceout and Enos Slaughter's run-scoring forceout brought Pujols home, and after Yadier Molina's single, Ken Boyer hit a three-run home run. Brock's three-run home run off Oswalt in the 3rd made it 7-4 and finished Oswalt (2.2 IP, 4 H, 7 R, 7 ER, 3 BB, 1 SO, 2 HR); Josh Hader (1.1 IP, 0 ER), Joe Sambito (1.0 IP, 0 ER), Brad Lidge (1.0 IP, 0 ER, credited with a hold as printed) and Ryan Pressly (1.0 IP, 0 ER, credited with a hold as printed) held St. Louis scoreless through the 7th. Lance Berkman's solo home run in the 4th and Carlos Correa's three-run home run in the 6th, both off Dean (5.1 IP, 10 H, 8 R, 8 ER, 0 BB, 2 SO, 3 HR), put Houston ahead 8-7; Lindy McDaniel (1.0 IP), Al Brazle (0.1 IP) and Helsley shut Houston out the rest of the way. St. Louis won it in the 8th: Dave Smith entered for Houston and Pujols doubled off him (Smith 0.0 IP, 1 BF, 1 H, 1 R, 1 ER); Nolan Ryan relieved, and the runner he inherited, Pujols, scored (IR 1/1, as printed). Ryan intentionally walked Edmonds, Brock singled to load the bases, Slaughter struck out, pinch-hitter Ted Simmons singled home Pujols and Edmonds, Ken Boyer grounded out with the infield in, and walks to Ozzie Smith and Stan Musial forced in Brock. Ryan took the loss (1.0 IP, 8 BF, 2 H, 2 R, 2 ER, 3 BB, 2 SO) and was charged with a blown save, as printed. Each club grounded into one double play (Correa 6-4-3 in the 4th, Hornsby 3-4-3 in the 7th), matching each club's printed GIDP total of 1 exactly. St. Louis committed two errors (Brock, Boyer); Houston committed none. Rogers Hornsby stole second off Joe Sambito and Craig Biggio in the 5th, the game's only steal. Substitutes: Ted Simmons pinch-hit for Yadier Molina in the 6th and stayed in at catcher; George Springer replaced Lance Berkman in right field in the 8th; Red Schoendienst replaced Rogers Hornsby at second base in the 9th. The extra list is not a game key; the holds, the blown save and the inherited runner live in this recap text. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G2"
   }
  ]
 }
