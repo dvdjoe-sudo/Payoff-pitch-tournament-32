@@ -9,12 +9,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
-| Frank Robinson | Baltimore Orioles | 117.5 | 72 | 18 | 19 | 10 |
-| Cal Ripken Jr. | Baltimore Orioles | 115.5 | 61 | 20 | 28 | 6 |
+| Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
+| Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Bill Freehan | Detroit Tigers | 107.0 | 59 | 19 | 26 | 9 |
+| Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Babe Ruth | New York Yankees | 105.5 | 58 | 21 | 21 | 9 |
-| Brooks Robinson | Baltimore Orioles | 105.0 | 58 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
@@ -30,7 +30,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jim Palmer | Baltimore Orioles | 72.9 | 60.0 | 6 | 42 | 19 |
+| Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
@@ -56,9 +56,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
+| Lee Smith | Chicago Cubs | 44.6 | 4 | 11.0 | 14 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
-| Lee Smith | Chicago Cubs | 37.2 | 3 | 10.0 | 13 | 2 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |

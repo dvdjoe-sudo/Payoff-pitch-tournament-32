@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 282,
+ "games_played": 283,
  "next_up": {
-  "series_id": "L4-02",
-  "game_in_series": 6,
-  "home": "BAL",
-  "away": "CHC",
-  "home_name": "Baltimore Orioles",
-  "away_name": "Chicago Cubs",
+  "series_id": "W4-01",
+  "game_in_series": 3,
+  "home": "DET",
+  "away": "NYY",
+  "home_name": "Detroit Tigers",
+  "away_name": "New York Yankees",
   "starters": {}
  },
  "games": [
@@ -4523,6 +4523,22 @@
    "recap": "Chicago beat Baltimore 11-9 in Game 5 of Losers Round 4, Series 2 at Wrigley Field, taking a 3-2 series lead. Chicago scored two in the 1st on Ron Santo's walk and Sammy Sosa's two-run home run off Mike Flanagan. Baltimore answered in the 2nd when George Sisler and Cal Ripken Jr. singled and Brooks Robinson's fly to left scored Sisler, and went ahead 3-2 in the 3rd on Paul Blair's walk, Brady Anderson's double and Eddie Murray's two-run double. Chicago retook the lead for good in the bottom of the 3rd, all off Flanagan: Ryne Sandberg singled, Anthony Rizzo's hit-and-run single scored him from first, Santo hit a two-run home run, and Sosa followed with a solo home run; Dick Hall relieved and finished the inning. Sandberg's solo home run off Hall in the 4th made it 7-3. In the 6th, off Tippy Martinez, Hack Wilson and Gabby Hartnett walked and Sandberg singled Wilson home; Wilson also stole third that inning, the game's only steal. Chicago added three in the 7th off Zach Britton: Santo doubled, Sosa and Ernie Banks walked, and Hartnett doubled all three home. Baltimore closed in the 8th on Frank Robinson's single and Ripken's two-run home run off Carlos Zambrano, then scored four in the 9th: Rick Dempsey walked and Blair hit a two-run home run off Zambrano; Sean Marshall relieved and allowed Bobby Grich's double, Frank Robinson's RBI triple and, after Murray walked, Sisler's run-scoring forceout; Bruce Sutter relieved with the one runner he inherited (IR 1/0) and got Ripken to ground out to end it, earning the save. Sammy Sosa is the export's player of the game (2 for 4, 2 HR, 3 RBI, 3 R, 1 BB).",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-02-G5"
+  },
+  {
+   "id": "L4-02-G6",
+   "series_id": "L4-02",
+   "game_in_series": 6,
+   "date": "2026-12-09",
+   "away": "CHC",
+   "home": "BAL",
+   "away_name": "Chicago Cubs",
+   "home_name": "Baltimore Orioles",
+   "away_runs": 5,
+   "home_runs": 2,
+   "winner": "CHC",
+   "recap": "Chicago beat Baltimore 5-2 in Game 6 of Losers Round 4, Series 2 at Oriole Park at Camden Yards, winning the series 4-2 and eliminating Baltimore. Fergie Jenkins was the export's Player of the Game and got the win (8.0 IP, 7 H, 2 ER, 0 BB, 10 SO, 2 HR). Lee Smith earned the save with a scoreless 9th (1.0 IP, 0 H, 0 ER, 1 SO); Jim Palmer took the loss (8.0 IP, 7 H, 5 ER, 4 BB, 6 SO, 3 HR). Chicago scored in the 1st off Palmer on back-to-back home runs by Anthony Rizzo and Ron Santo. Pete Crow-Armstrong's solo home run off Palmer in the 5th made it 3-0; Ryne Sandberg reached on Cal Ripken Jr.'s error that inning and was caught stealing. In the 6th Sammy Sosa walked, Andre Dawson doubled, and Hack Wilson's groundout to second scored Sosa. In the 7th Sandberg doubled and Santo's sacrifice fly scored him to make it 5-0. Hack Wilson stole a base, the game's only steal. Baltimore's runs were solo home runs off Jenkins: Eddie Murray in the 7th and Frank Robinson in the 9th. Smith relieved after Robinson's home run, Johnny Kling replaced Gabby Hartnett at catcher, and Smith closed it (Murray groundout, George Sisler groundout, Ripken strikeout). Stu Miller pitched a scoreless 9th for Baltimore (1.0 IP, 1 H, 0 ER, 1 BB, 3 SO). Eddie Murray went 3 for 4 for Baltimore. The Rec extra list is null: no holds, blown saves or inherited runners were recorded.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-02-G6"
   }
  ]
 }
