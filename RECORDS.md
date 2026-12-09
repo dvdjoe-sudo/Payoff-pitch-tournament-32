@@ -108,3 +108,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Detroit Tigers scored 10 against New York Yankees in W4-01-G2.
 - St. Louis Cardinals scored 10 against Houston Astros in L4-01-G2.
 - Houston Astros scored 17 against St. Louis Cardinals in L4-01-G4.
+- Baltimore Orioles scored 11 against Chicago Cubs in L4-02-G4.

@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 280,
+ "games_played": 281,
  "next_up": {
   "series_id": "L4-02",
-  "game_in_series": 4,
-  "home": "BAL",
-  "away": "CHC",
-  "home_name": "Baltimore Orioles",
-  "away_name": "Chicago Cubs",
+  "game_in_series": 5,
+  "home": "CHC",
+  "away": "BAL",
+  "home_name": "Chicago Cubs",
+  "away_name": "Baltimore Orioles",
   "starters": {}
  },
  "games": [
@@ -4491,6 +4491,22 @@
    "recap": "Chicago beat Baltimore 6-5 in 11 innings in Game 3 of Losers Round 4, Series 2 at Oriole Park at Camden Yards, taking a 2-1 series lead. Hack Wilson was the export's Player of the Game (2 for 5, double, home run, 3 RBI): his two-run double in the 4th opened the scoring and his solo home run in the 11th won it. Chicago scored in the 4th when Sammy Sosa reached on Brooks Robinson's two-base error and Ernie Banks walked, and Wilson doubled both home; the two runs were unearned, the game's only unearned runs. Gabby Hartnett's solo home run off Dave McNally in the 7th made it 3-0. In the 8th Ryne Sandberg singled, Ron Santo doubled, and Andre Dawson's two-run double made it 5-0; Dick Hall relieved McNally and stranded Dawson at second, the one runner he inherited (IR 1/0). Rick Reuschel held Baltimore to one hit over seven scoreless innings. Kerry Wood took the 9th and Baltimore tied it with five: Brady Anderson was hit by a pitch, Eddie Murray hit a two-run home run and George Sisler a solo home run back to back, Cal Ripken Jr. and Brooks Robinson singled, and Lee Smith relieved Wood and was charged with a blown save as printed; Rick Dempsey singled and Bobby Grich's two-run single scored the two runners Smith inherited (IR 2/2) to tie it before Anderson walked and Frank Robinson struck out to end the inning. In the 10th Sandberg singled and was picked off first (PO Sandberg 1). In the 11th Billy Williams pinch-hit for Dawson and walked and was caught stealing, Ernie Banks struck out, and Wilson homered off Félix Bautista. Pedro Strop threw a scoreless 11th to earn the save, with Johnny Kling replacing Hartnett at catcher. Baltimore committed the game's only error (Brooks Robinson); neither club grounded into a double play. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-02-G3"
+  },
+  {
+   "id": "L4-02-G4",
+   "series_id": "L4-02",
+   "game_in_series": 4,
+   "date": "2026-12-09",
+   "away": "CHC",
+   "home": "BAL",
+   "away_name": "Chicago Cubs",
+   "home_name": "Baltimore Orioles",
+   "away_runs": 6,
+   "home_runs": 11,
+   "winner": "BAL",
+   "recap": "Baltimore beat Chicago 11-6 in Game 4 of Losers Round 4, Series 2 at Oriole Park at Camden Yards, tying the series 2-2. Baltimore scored six runs in the 1st off Pete Alexander, who recorded two outs and allowed seven hits: Brady Anderson singled, Eddie Murray doubled him home, George Sisler and Cal Ripken Jr. followed with an RBI single and an RBI double, Brooks Robinson singled in another run, Rick Dempsey singled, and Paul Blair tripled in two. Hippo Vaughn relieved Alexander with Blair at third, the one runner he inherited (IR 1/0), and stranded him on Bobby Grich's groundout. Chicago answered against Mike Cuellar: Ernie Banks doubled and Hack Wilson hit a two-run home run in the 2nd, and in the 4th Andre Dawson walked, Banks's hit-and-run single scored him from first, and Wilson hit another two-run home run to make it 6-5. Anthony Rizzo's solo home run off Cuellar in the 5th tied the game 6-6, and Tippy Martinez relieved Cuellar and earned the win with a scoreless inning. Baltimore went back ahead for good in the 5th on Frank Robinson's solo home run off Vaughn, added two in the 6th on Paul Blair's two-run home run after Brooks Robinson's single, and two more in the 7th on Frank Robinson's second solo home run, Eddie Murray's single and George Sisler's RBI double. Stu Miller, Zach Britton and Gregg Olson each held Chicago scoreless the rest of the way, Miller and Britton earning holds as printed. Paul Blair was the export's Player of the Game (2 for 4, triple, home run, 4 RBI). Vaughn took the loss in long relief (7.1 IP, 5 ER, 3 HR allowed). Neither club committed an error; the game's only double play was George Sisler's 5-4-3 ground ball in the 5th, matching Baltimore's printed GIDP 1. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-02-G4"
   }
  ]
 }
