@@ -27,6 +27,18 @@
    "home_runs": 3,
    "winner": "CHC",
    "recap": "Chicago beat Baltimore 3-2 in 12 innings in the opener of Losers Round 4, Series 2 at Wrigley Field. Fergie Jenkins was the export's Player of the Game (8.1 IP, 6 H, 2 ER, 3 BB, 8 SO, 2 HR), and Pedro Strop won it (1.0 IP, 0 H, 0 ER, 1 SO) after Anthony Rizzo's single through the drawn-in infield scored Pete Crow-Armstrong in the bottom of the 12th. Chicago scored first in the 2nd off Jim Palmer: Billy Williams walked, took third on catcher Rick Dempsey's throwing error on his steal attempt, and scored on Ernie Banks's groundout. Baltimore answered with solo home runs, Bobby Grich in the 3rd and Eddie Murray in the 4th, both off Jenkins. Chicago tied it in the 5th: Crow-Armstrong reached on Palmer's error and Ryne Sandberg doubled him home. Palmer threw nine innings (9.0 IP, 3 H, 1 ER, 4 BB, 8 SO). Jenkins left in the 9th after Brooks Robinson's one-out double, and Bruce Sutter stranded the inherited runner (IR 1/0) and threw 1.2 scoreless innings in all; Lee Smith threw a scoreless 11th and Strop a scoreless 12th. For Baltimore, F\u00e9lix Bautista (1.0 IP, 0 ER) and Gregg Olson (1.0 IP, 0 ER) held the 10th and 11th, and Tippy Martinez took the loss in the 12th without recording an out (0.0 IP, 3 H, 1 ER): Crow-Armstrong singled, Sandberg's hit-and-run single sent him to third, and Rizzo singled him home. Baltimore committed two errors (Dempsey, Palmer); Chicago committed none. Neither club grounded into a double play; Baltimore's printed fielding line carries a GDP 1 figure for Paul Blair with no double-play row behind it, a display quirk, and Baltimore's batting line books at GIDP 0 as printed. The loser of this series is eliminated."
+  },
+  {
+   "id": "L4-02-G2",
+   "date": "2026-12-08",
+   "away": "BAL",
+   "home": "CHC",
+   "away_name": "Baltimore Orioles",
+   "home_name": "Chicago Cubs",
+   "away_runs": 4,
+   "home_runs": 2,
+   "winner": "BAL",
+   "recap": "Baltimore beat Chicago 4-2 in Game 2 of Losers Round 4, Series 2 at Wrigley Field, evening the series at a game apiece. Bobby Grich was the export's Player of the Game (2 for 5, double, home run, 1 RBI, 2 runs scored). Baltimore scored in the 1st: Grich doubled, took third on Brady Anderson's groundout, and Frank Robinson hit a two-run home run off Mordecai Brown. The Orioles added a run in the 2nd on singles by Cal Ripken Jr., Brooks Robinson, and Rick Dempsey. Chicago got on the board in the 5th: Gabby Hartnett doubled and Pete Crow-Armstrong singled him home, and Sammy Sosa's solo home run off Mike Mussina in the 6th cut it to 3-2. Mussina won it (7.0 IP, 5 H, 2 ER, 7 SO). Brown took the loss (7.0 IP, 10 H, 3 ER, 5 SO); Bruce Sutter relieved him in the 8th after George Sisler's leadoff double, stranded the inherited runner (IR 1/0), and threw two innings in all, allowing Grich's solo home run in the 9th. F\u00e9lix Bautista held the 8th for Baltimore (Crow-Armstrong singled and was caught stealing), and Gregg Olson threw a scoreless 9th to earn the save, stranding two. George Sisler replaced Eddie Murray at first base in the 7th for Baltimore and doubled in the 8th. Chicago committed the game's only error (Anthony Rizzo, on Frank Robinson's grounder in the 3rd); Baltimore committed none. Frank Robinson grounded into the game's only double play, in the 5th. The loser of this series is eliminated."
   }
  ],
  "undated": [],

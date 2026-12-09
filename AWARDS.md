@@ -19,10 +19,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 | Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
+| Cal Ripken Jr. | Baltimore Orioles | 99.0 | 51 | 17 | 25 | 5 |
+| Frank Robinson | Baltimore Orioles | 98.5 | 60 | 14 | 16 | 8 |
 | Ken Boyer | St. Louis Cardinals | 98.5 | 53 | 22 | 18 | 7 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
-| Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
-| Albert Pujols | St. Louis Cardinals | 93.5 | 46 | 25 | 15 | 3 |
 
 ## Cy Young
 
