@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Yordan Alvarez | Houston Astros | 125.5 | 73 | 17 | 29 | 9 |
+| Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Bill Freehan | Detroit Tigers | 107.0 | 59 | 19 | 26 | 9 |
 | Babe Ruth | New York Yankees | 105.5 | 58 | 21 | 21 | 9 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
-| Craig Biggio | Houston Astros | 101.5 | 55 | 24 | 16 | 5 |
+| Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
+| Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
+| Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
 | Ken Boyer | St. Louis Cardinals | 98.5 | 53 | 22 | 18 | 7 |
-| Stan Musial | St. Louis Cardinals | 98.0 | 55 | 18 | 19 | 2 |
 | Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
 | Honus Wagner | Pittsburgh Pirates | 94.5 | 52 | 22 | 16 | 3 |
 | Albert Pujols | St. Louis Cardinals | 93.5 | 46 | 25 | 15 | 3 |
-| Jimmie Foxx | Philadelphia Athletics | 93.5 | 54 | 15 | 19 | 7 |
 
 ## Cy Young
 
@@ -30,11 +30,11 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
+| Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Jim Palmer | Baltimore Orioles | 63.4 | 51.0 | 6 | 34 | 18 |
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
-| Bob Gibson | St. Louis Cardinals | 55.2 | 38.2 | 4 | 28 | 7 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
@@ -54,8 +54,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | --- | --- | --- | --- | --- | --- | --- |
 | Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
+| Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Jason Isringhausen | St. Louis Cardinals | 45.6 | 5 | 10.0 | 9 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
@@ -66,4 +66,4 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
 | Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
-| Robb Nen | San Francisco Giants | 31.9 | 4 | 7.0 | 6 | 3 |
+| Josh Hader | Houston Astros | 33.0 | 0 | 24.0 | 30 | 18 |

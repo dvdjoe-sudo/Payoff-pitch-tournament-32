@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 276,
+ "games_played": 277,
  "next_up": {
-  "series_id": "L4-01",
-  "game_in_series": 6,
-  "home": "HOU",
-  "away": "STL",
-  "home_name": "Houston Astros",
-  "away_name": "St. Louis Cardinals",
+  "series_id": "W4-01",
+  "game_in_series": 3,
+  "home": "DET",
+  "away": "NYY",
+  "home_name": "Detroit Tigers",
+  "away_name": "New York Yankees",
   "starters": {}
  },
  "games": [
@@ -4427,6 +4427,22 @@
    "recap": "St. Louis beat Houston 8-0 in Game 5 of Losers Round 4, Series 1 at Busch Stadium, taking a 3-2 series lead. Mark McGwire was the export's Player of the Game (2 for 4, 4 RBI). Chris Carpenter got the win (6.0 IP, 2 H, 0 ER, 4 SO) and Lindy McDaniel earned the save with three scoreless innings (3.0 IP, 1 H, 0 ER, 3 SO); J.R. Richard took the loss (7.2 IP, 11 H, 8 ER, 8 SO). St. Louis scored four in the 1st off Richard: Ozzie Smith was hit by a pitch, Albert Pujols singled, Jim Edmonds singled Smith home, Lou Brock walked, McGwire singled home two, and Yadier Molina singled home another. McGwire's two-run single and Ozzie Smith's sacrifice fly added three in the 3rd, and Stan Musial's solo home run off Richard in the 8th closed the scoring; Roy Oswalt recorded the final out of the 8th for Houston. Houston recorded only 24 outs (eight innings, home club won). The Rec extra list is null: no holds, blown saves or inherited runners were recorded.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G5"
+  },
+  {
+   "id": "L4-01-G6",
+   "series_id": "L4-01",
+   "game_in_series": 6,
+   "date": "2026-12-08",
+   "away": "STL",
+   "home": "HOU",
+   "away_name": "St. Louis Cardinals",
+   "home_name": "Houston Astros",
+   "away_runs": 4,
+   "home_runs": 1,
+   "winner": "STL",
+   "recap": "St. Louis beat Houston 4-1 in Game 6 of Losers Round 4, Series 1 at Minute Maid Park, winning the series 4-2 and eliminating Houston. Bob Gibson was the export's Player of the Game and got the win (8.0 IP, 1 H, 1 ER, 4 BB, 5 SO), allowing only José Altuve's solo home run in the 4th. Jason Isringhausen earned the save with a scoreless 9th (1.0 IP, 0 H, 0 ER, 1 SO); Justin Verlander took the loss (5.0 IP, 2 H, 2 ER, 1 BB, 6 SO). St. Louis scored in the 1st off Verlander: Stan Musial walked and Rogers Hornsby hit a two-run home run. The other two runs came in the 8th off Joe Sambito: Musial walked and Red Schoendienst, who had replaced Hornsby at second base in the 7th, hit a two-run home run; Ryan Pressly finished the 8th. Houston's only hit was Altuve's home run; Brad Lidge (1.0 IP, 0 ER), Josh Hader (1.0 IP, 0 ER) and Pressly (1.1 IP, 0 ER) also pitched for Houston. The Rec extra list is null: no holds, blown saves or inherited runners were recorded.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L4-01-G6"
   }
  ]
 }
