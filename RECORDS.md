@@ -109,3 +109,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - St. Louis Cardinals scored 10 against Houston Astros in L4-01-G2.
 - Houston Astros scored 17 against St. Louis Cardinals in L4-01-G4.
 - Baltimore Orioles scored 11 against Chicago Cubs in L4-02-G4.
+- Chicago Cubs scored 11 against Baltimore Orioles in L4-02-G5.

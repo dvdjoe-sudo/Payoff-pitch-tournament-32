@@ -9,20 +9,20 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
-| Frank Robinson | Baltimore Orioles | 110.5 | 68 | 16 | 18 | 10 |
+| Frank Robinson | Baltimore Orioles | 117.5 | 72 | 18 | 19 | 10 |
+| Cal Ripken Jr. | Baltimore Orioles | 115.5 | 61 | 20 | 28 | 6 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Bill Freehan | Detroit Tigers | 107.0 | 59 | 19 | 26 | 9 |
 | Babe Ruth | New York Yankees | 105.5 | 58 | 21 | 21 | 9 |
-| Cal Ripken Jr. | Baltimore Orioles | 105.5 | 54 | 19 | 26 | 5 |
+| Brooks Robinson | Baltimore Orioles | 105.0 | 58 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
-| Brooks Robinson | Baltimore Orioles | 103.0 | 57 | 20 | 23 | 5 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 | Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
-| Ken Boyer | St. Louis Cardinals | 98.5 | 53 | 22 | 18 | 7 |
+| Paul Blair | Baltimore Orioles | 99.0 | 57 | 17 | 19 | 5 |
 
 ## Cy Young
 
