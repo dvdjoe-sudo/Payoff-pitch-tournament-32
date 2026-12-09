@@ -17,12 +17,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
+| Cal Ripken Jr. | Baltimore Orioles | 101.5 | 52 | 18 | 25 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 | Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
-| Cal Ripken Jr. | Baltimore Orioles | 99.0 | 51 | 17 | 25 | 5 |
 | Frank Robinson | Baltimore Orioles | 98.5 | 60 | 14 | 16 | 8 |
 | Ken Boyer | St. Louis Cardinals | 98.5 | 53 | 22 | 18 | 7 |
-| Freddie Freeman | Atlanta Braves | 96.5 | 52 | 14 | 23 | 8 |
+| Brooks Robinson | Baltimore Orioles | 98.0 | 55 | 18 | 22 | 5 |
 
 ## Cy Young
 
@@ -58,6 +58,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
+| Lee Smith | Chicago Cubs | 37.2 | 3 | 10.0 | 13 | 2 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
@@ -66,4 +67,3 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
 | Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
 | Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
-| Josh Hader | Houston Astros | 33.0 | 0 | 24.0 | 30 | 18 |
