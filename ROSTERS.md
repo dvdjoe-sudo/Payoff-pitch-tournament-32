@@ -553,15 +553,15 @@ These names are not on the active roster.
 
 ### Lineup slots that have batted
 
-- Slot 1: Ryne Sandberg (`sandbry01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 2: Anthony Rizzo (`rizzoan01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 3: Ron Santo (`santoro01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 4: Sammy Sosa (`sosasa01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 5: Billy Williams (`willibi01`) in R1-06-G1; Billy Williams (`willibi01`) in R1-06-G2; Billy Williams (`willibi01`) in R1-06-G3; Billy Williams (`willibi01`) in R1-06-G4; Billy Williams (`willibi01`) in R1-06-G5; Billy Williams (`willibi01`) in W2-06-G1; Billy Williams (`willibi01`) in W2-06-G2; Billy Williams (`willibi01`) in W2-06-G3; Billy Williams (`willibi01`) in W2-06-G4; Billy Williams (`willibi01`) in W3-04-G1; Billy Williams (`willibi01`) in W3-04-G2; Billy Williams (`willibi01`) in W3-04-G3; Billy Williams (`willibi01`) in W3-04-G4; Billy Williams (`willibi01`) in W3-04-G5; Andre Dawson (`dawsoan01`) in W3-04-G6
-- Slot 6: Ernie Banks (`bankser01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 7: Hack Wilson (`wilsoha01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 8: Gabby Hartnett (`hartnga01`) in R1-06-G1 (same starter in 14 later games)
-- Slot 9: Pete Crow-Armstrong (`crowape01`) in R1-06-G1 (same starter in 14 later games)
+- Slot 1: Ryne Sandberg (`sandbry01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 2: Anthony Rizzo (`rizzoan01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 3: Ron Santo (`santoro01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 4: Sammy Sosa (`sosasa01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 5: Billy Williams (`willibi01`) in R1-06-G1; Billy Williams (`willibi01`) in R1-06-G2; Billy Williams (`willibi01`) in R1-06-G3; Billy Williams (`willibi01`) in R1-06-G4; Billy Williams (`willibi01`) in R1-06-G5; Billy Williams (`willibi01`) in W2-06-G1; Billy Williams (`willibi01`) in W2-06-G2; Billy Williams (`willibi01`) in W2-06-G3; Billy Williams (`willibi01`) in W2-06-G4; Billy Williams (`willibi01`) in W3-04-G1; Billy Williams (`willibi01`) in W3-04-G2; Billy Williams (`willibi01`) in W3-04-G3; Billy Williams (`willibi01`) in W3-04-G4; Billy Williams (`willibi01`) in W3-04-G5; Andre Dawson (`dawsoan01`) in W3-04-G6; Billy Williams (`willibi01`) in L4-02-G1
+- Slot 6: Ernie Banks (`bankser01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 7: Hack Wilson (`wilsoha01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 8: Gabby Hartnett (`hartnga01`) in R1-06-G1 (same starter in 15 later games)
+- Slot 9: Pete Crow-Armstrong (`crowape01`) in R1-06-G1 (same starter in 15 later games)
 
 ### Substitutes who have batted
 
@@ -584,6 +584,7 @@ These names are not on the active roster.
 - Pete Alexander (`alexape01`) started W3-04-G4
 - Carlos Zambrano (`zambrca01`) started W3-04-G5
 - Fergie Jenkins (`jenkife01`) started W3-04-G6
+- Fergie Jenkins (`jenkife01`) started L4-02-G1
 
 ### Relievers who have appeared
 
@@ -1526,15 +1527,15 @@ The six remaining relievers are Gregg Olson, Zach Britton, Félix Bautista, Stu 
 
 ### Lineup slots that have batted
 
-- Slot 1: Bobby Grich (`grichbo01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 2: Brady Anderson (`anderbr01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 3: Frank Robinson (`robinfr02`) in R1-15-G1 (same starter in 22 later games)
-- Slot 4: Eddie Murray (`murraed02`) in R1-15-G1; Eddie Murray (`murraed02`) in R1-15-G2; Eddie Murray (`murraed02`) in R1-15-G3; Eddie Murray (`murraed02`) in R1-15-G4; George Sisler (`sislege01`) in R1-15-G5; Eddie Murray (`murraed02`) in L1-02-G1; Eddie Murray (`murraed02`) in L1-02-G2; Eddie Murray (`murraed02`) in L1-02-G3; Eddie Murray (`murraed02`) in L1-02-G4; Eddie Murray (`murraed02`) in L1-02-G5; Eddie Murray (`murraed02`) in L2-06-G1; Eddie Murray (`murraed02`) in L2-06-G2; Eddie Murray (`murraed02`) in L2-06-G3; Eddie Murray (`murraed02`) in L2-06-G4; Eddie Murray (`murraed02`) in L2-06-G5; George Sisler (`sislege01`) in L2-06-G6; Eddie Murray (`murraed02`) in L3-03-G1; Eddie Murray (`murraed02`) in L3-03-G2; Eddie Murray (`murraed02`) in L3-03-G3; Eddie Murray (`murraed02`) in L3-03-G4; Eddie Murray (`murraed02`) in L3-03-G5; Eddie Murray (`murraed02`) in L3-03-G6; Eddie Murray (`murraed02`) in L3-03-G7
-- Slot 5: Boog Powell (`powelbo01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 6: Cal Ripken Jr. (`ripkeca01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 7: Brooks Robinson (`robinbr01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 8: Rick Dempsey (`dempsri01`) in R1-15-G1 (same starter in 22 later games)
-- Slot 9: Paul Blair (`blairpa01`) in R1-15-G1 (same starter in 22 later games)
+- Slot 1: Bobby Grich (`grichbo01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 2: Brady Anderson (`anderbr01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 3: Frank Robinson (`robinfr02`) in R1-15-G1 (same starter in 23 later games)
+- Slot 4: Eddie Murray (`murraed02`) in R1-15-G1; Eddie Murray (`murraed02`) in R1-15-G2; Eddie Murray (`murraed02`) in R1-15-G3; Eddie Murray (`murraed02`) in R1-15-G4; George Sisler (`sislege01`) in R1-15-G5; Eddie Murray (`murraed02`) in L1-02-G1; Eddie Murray (`murraed02`) in L1-02-G2; Eddie Murray (`murraed02`) in L1-02-G3; Eddie Murray (`murraed02`) in L1-02-G4; Eddie Murray (`murraed02`) in L1-02-G5; Eddie Murray (`murraed02`) in L2-06-G1; Eddie Murray (`murraed02`) in L2-06-G2; Eddie Murray (`murraed02`) in L2-06-G3; Eddie Murray (`murraed02`) in L2-06-G4; Eddie Murray (`murraed02`) in L2-06-G5; George Sisler (`sislege01`) in L2-06-G6; Eddie Murray (`murraed02`) in L3-03-G1; Eddie Murray (`murraed02`) in L3-03-G2; Eddie Murray (`murraed02`) in L3-03-G3; Eddie Murray (`murraed02`) in L3-03-G4; Eddie Murray (`murraed02`) in L3-03-G5; Eddie Murray (`murraed02`) in L3-03-G6; Eddie Murray (`murraed02`) in L3-03-G7; Eddie Murray (`murraed02`) in L4-02-G1
+- Slot 5: Boog Powell (`powelbo01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 6: Cal Ripken Jr. (`ripkeca01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 7: Brooks Robinson (`robinbr01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 8: Rick Dempsey (`dempsri01`) in R1-15-G1 (same starter in 23 later games)
+- Slot 9: Paul Blair (`blairpa01`) in R1-15-G1 (same starter in 23 later games)
 
 ### Substitutes who have batted
 
@@ -1568,6 +1569,7 @@ The six remaining relievers are Gregg Olson, Zach Britton, Félix Bautista, Stu 
 - Mike Flanagan (`flanami01`) started L3-03-G5
 - Jim Palmer (`palmeji01`) started L3-03-G6
 - Mike Mussina (`mussimi01`) started L3-03-G7
+- Jim Palmer (`palmeji01`) started L4-02-G1
 
 ### Relievers who have appeared
 
