@@ -110,15 +110,15 @@ Owner-approved final Yankees bench completion (2026-10-27): Rickey Henderson (`h
 
 ### Lineup slots that have batted
 
-- Slot 1: Derek Jeter (`jeterde01`) in R1-01-G1; Derek Jeter (`jeterde01`) in R1-01-G2; Derek Jeter (`jeterde01`) in R1-01-G3; Derek Jeter (`jeterde01`) in R1-01-G4; Derek Jeter (`jeterde01`) in W2-01-G1; Derek Jeter (`jeterde01`) in W2-01-G2; Derek Jeter (`jeterde01`) in W2-01-G3; Derek Jeter (`jeterde01`) in W2-01-G4; Derek Jeter (`jeterde01`) in W2-01-G5; Rickey Henderson (`henderi01`) in W2-01-G6; Derek Jeter (`jeterde01`) in W3-01-G1; Derek Jeter (`jeterde01`) in W3-01-G2; Derek Jeter (`jeterde01`) in W3-01-G3; Derek Jeter (`jeterde01`) in W3-01-G4; Derek Jeter (`jeterde01`) in W4-01-G1; Derek Jeter (`jeterde01`) in W4-01-G2; Derek Jeter (`jeterde01`) in W4-01-G3; Derek Jeter (`jeterde01`) in W4-01-G4; Derek Jeter (`jeterde01`) in W4-01-G5
-- Slot 2: Aaron Judge (`judgeaa01`) in R1-01-G1; Aaron Judge (`judgeaa01`) in R1-01-G2; Aaron Judge (`judgeaa01`) in R1-01-G3; Aaron Judge (`judgeaa01`) in R1-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G1; Aaron Judge (`judgeaa01`) in W2-01-G2; Aaron Judge (`judgeaa01`) in W2-01-G3; Aaron Judge (`judgeaa01`) in W2-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G5; Derek Jeter (`jeterde01`) in W2-01-G6; Aaron Judge (`judgeaa01`) in W3-01-G1; Aaron Judge (`judgeaa01`) in W3-01-G2; Aaron Judge (`judgeaa01`) in W3-01-G3; Aaron Judge (`judgeaa01`) in W3-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G1; Aaron Judge (`judgeaa01`) in W4-01-G2; Aaron Judge (`judgeaa01`) in W4-01-G3; Aaron Judge (`judgeaa01`) in W4-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G5
-- Slot 3: Babe Ruth (`ruthba01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 4: Lou Gehrig (`gehrilo01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 5: Mickey Mantle (`mantlmi01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 6: Joe DiMaggio (`dimagjo01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 7: Alex Rodriguez (`rodrial01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 8: Yogi Berra (`berrayo01`) in R1-01-G1 (same starter in 18 later games)
-- Slot 9: Willie Randolph (`randowi01`) in R1-01-G1; Willie Randolph (`randowi01`) in R1-01-G2; Willie Randolph (`randowi01`) in R1-01-G3; Willie Randolph (`randowi01`) in R1-01-G4; Tony Lazzeri (`lazzeto01`) in W2-01-G1; Tony Lazzeri (`lazzeto01`) in W2-01-G2; Willie Randolph (`randowi01`) in W2-01-G3; Willie Randolph (`randowi01`) in W2-01-G4; Willie Randolph (`randowi01`) in W2-01-G5; Willie Randolph (`randowi01`) in W2-01-G6; Willie Randolph (`randowi01`) in W3-01-G1; Tony Lazzeri (`lazzeto01`) in W3-01-G2; Willie Randolph (`randowi01`) in W3-01-G3; Willie Randolph (`randowi01`) in W3-01-G4; Willie Randolph (`randowi01`) in W4-01-G1; Willie Randolph (`randowi01`) in W4-01-G2; Willie Randolph (`randowi01`) in W4-01-G3; Willie Randolph (`randowi01`) in W4-01-G4; Willie Randolph (`randowi01`) in W4-01-G5
+- Slot 1: Derek Jeter (`jeterde01`) in R1-01-G1; Derek Jeter (`jeterde01`) in R1-01-G2; Derek Jeter (`jeterde01`) in R1-01-G3; Derek Jeter (`jeterde01`) in R1-01-G4; Derek Jeter (`jeterde01`) in W2-01-G1; Derek Jeter (`jeterde01`) in W2-01-G2; Derek Jeter (`jeterde01`) in W2-01-G3; Derek Jeter (`jeterde01`) in W2-01-G4; Derek Jeter (`jeterde01`) in W2-01-G5; Rickey Henderson (`henderi01`) in W2-01-G6; Derek Jeter (`jeterde01`) in W3-01-G1; Derek Jeter (`jeterde01`) in W3-01-G2; Derek Jeter (`jeterde01`) in W3-01-G3; Derek Jeter (`jeterde01`) in W3-01-G4; Derek Jeter (`jeterde01`) in W4-01-G1; Derek Jeter (`jeterde01`) in W4-01-G2; Derek Jeter (`jeterde01`) in W4-01-G3; Derek Jeter (`jeterde01`) in W4-01-G4; Derek Jeter (`jeterde01`) in W4-01-G5; Derek Jeter (`jeterde01`) in W4-01-G6
+- Slot 2: Aaron Judge (`judgeaa01`) in R1-01-G1; Aaron Judge (`judgeaa01`) in R1-01-G2; Aaron Judge (`judgeaa01`) in R1-01-G3; Aaron Judge (`judgeaa01`) in R1-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G1; Aaron Judge (`judgeaa01`) in W2-01-G2; Aaron Judge (`judgeaa01`) in W2-01-G3; Aaron Judge (`judgeaa01`) in W2-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G5; Derek Jeter (`jeterde01`) in W2-01-G6; Aaron Judge (`judgeaa01`) in W3-01-G1; Aaron Judge (`judgeaa01`) in W3-01-G2; Aaron Judge (`judgeaa01`) in W3-01-G3; Aaron Judge (`judgeaa01`) in W3-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G1; Aaron Judge (`judgeaa01`) in W4-01-G2; Aaron Judge (`judgeaa01`) in W4-01-G3; Aaron Judge (`judgeaa01`) in W4-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G5; Aaron Judge (`judgeaa01`) in W4-01-G6
+- Slot 3: Babe Ruth (`ruthba01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 4: Lou Gehrig (`gehrilo01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 5: Mickey Mantle (`mantlmi01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 6: Joe DiMaggio (`dimagjo01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 7: Alex Rodriguez (`rodrial01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 8: Yogi Berra (`berrayo01`) in R1-01-G1 (same starter in 19 later games)
+- Slot 9: Willie Randolph (`randowi01`) in R1-01-G1; Willie Randolph (`randowi01`) in R1-01-G2; Willie Randolph (`randowi01`) in R1-01-G3; Willie Randolph (`randowi01`) in R1-01-G4; Tony Lazzeri (`lazzeto01`) in W2-01-G1; Tony Lazzeri (`lazzeto01`) in W2-01-G2; Willie Randolph (`randowi01`) in W2-01-G3; Willie Randolph (`randowi01`) in W2-01-G4; Willie Randolph (`randowi01`) in W2-01-G5; Willie Randolph (`randowi01`) in W2-01-G6; Willie Randolph (`randowi01`) in W3-01-G1; Tony Lazzeri (`lazzeto01`) in W3-01-G2; Willie Randolph (`randowi01`) in W3-01-G3; Willie Randolph (`randowi01`) in W3-01-G4; Willie Randolph (`randowi01`) in W4-01-G1; Willie Randolph (`randowi01`) in W4-01-G2; Willie Randolph (`randowi01`) in W4-01-G3; Willie Randolph (`randowi01`) in W4-01-G4; Willie Randolph (`randowi01`) in W4-01-G5; Willie Randolph (`randowi01`) in W4-01-G6
 
 ### Substitutes who have batted
 
@@ -148,6 +148,7 @@ Owner-approved final Yankees bench completion (2026-10-27): Rickey Henderson (`h
 - Lefty Gomez (`gomezle01`) started W4-01-G3
 - Ron Guidry (`guidrro01`) started W4-01-G4
 - Andy Pettitte (`pettian01`) started W4-01-G5
+- Whitey Ford (`fordwh01`) started W4-01-G6
 
 ### Relievers who have appeared
 
@@ -272,7 +273,7 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 
 ## 4. Detroit Tigers (DET)
 
-Bracket: winners. Series losses: 0. Full 26 Index: 922.1.
+Bracket: losers. Series losses: 1. Full 26 Index: 922.1.
 
 Manager: Sparky Anderson.
 
@@ -326,15 +327,15 @@ The amendment takes effect only after the completed R1-04 Detroit–Arizona seri
 
 ### Lineup slots that have batted
 
-- Slot 1: Ty Cobb (`cobbty01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 2: Charlie Gehringer (`gehrich01`) in R1-04-G1; Charlie Gehringer (`gehrich01`) in R1-04-G2; Charlie Gehringer (`gehrich01`) in R1-04-G3; Charlie Gehringer (`gehrich01`) in R1-04-G4; Charlie Gehringer (`gehrich01`) in R1-04-G5; Charlie Gehringer (`gehrich01`) in R1-04-G6; Charlie Gehringer (`gehrich01`) in W2-04-G1; Charlie Gehringer (`gehrich01`) in W2-04-G2; Charlie Gehringer (`gehrich01`) in W2-04-G3; Charlie Gehringer (`gehrich01`) in W2-04-G4; Charlie Gehringer (`gehrich01`) in W2-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G1; Lou Whitaker (`whitalo01`) in W3-04-G2; Lou Whitaker (`whitalo01`) in W3-04-G3; Lou Whitaker (`whitalo01`) in W3-04-G4; Lou Whitaker (`whitalo01`) in W3-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G6; Charlie Gehringer (`gehrich01`) in W4-01-G1; Charlie Gehringer (`gehrich01`) in W4-01-G2; Charlie Gehringer (`gehrich01`) in W4-01-G3; Charlie Gehringer (`gehrich01`) in W4-01-G4; Charlie Gehringer (`gehrich01`) in W4-01-G5
-- Slot 3: Al Kaline (`kalinal01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 4: Hank Greenberg (`greenha01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 5: Miguel Cabrera (`cabremi01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 6: Bobby Veach (`veachbo01`) in R1-04-G1; Bobby Veach (`veachbo01`) in R1-04-G2; Harry Heilmann (`heilmha01`) in R1-04-G3; Harry Heilmann (`heilmha01`) in R1-04-G4; Harry Heilmann (`heilmha01`) in R1-04-G5; Bobby Veach (`veachbo01`) in R1-04-G6; Sam Crawford (`crawfsa01`) in W2-04-G1; Sam Crawford (`crawfsa01`) in W2-04-G2; Sam Crawford (`crawfsa01`) in W2-04-G3; Sam Crawford (`crawfsa01`) in W2-04-G4; Sam Crawford (`crawfsa01`) in W2-04-G5; Sam Crawford (`crawfsa01`) in W3-04-G1; Sam Crawford (`crawfsa01`) in W3-04-G2; Sam Crawford (`crawfsa01`) in W3-04-G3; Sam Crawford (`crawfsa01`) in W3-04-G4; Sam Crawford (`crawfsa01`) in W3-04-G5; Harry Heilmann (`heilmha01`) in W3-04-G6; Bobby Veach (`veachbo01`) in W4-01-G1; Bobby Veach (`veachbo01`) in W4-01-G2; Bobby Veach (`veachbo01`) in W4-01-G3; Bobby Veach (`veachbo01`) in W4-01-G4; Bobby Veach (`veachbo01`) in W4-01-G5
-- Slot 7: Bill Freehan (`freehbi01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 8: George Kell (`kellge01`) in R1-04-G1 (same starter in 21 later games)
-- Slot 9: Alan Trammell (`trammal01`) in R1-04-G1 (same starter in 21 later games)
+- Slot 1: Ty Cobb (`cobbty01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 2: Charlie Gehringer (`gehrich01`) in R1-04-G1; Charlie Gehringer (`gehrich01`) in R1-04-G2; Charlie Gehringer (`gehrich01`) in R1-04-G3; Charlie Gehringer (`gehrich01`) in R1-04-G4; Charlie Gehringer (`gehrich01`) in R1-04-G5; Charlie Gehringer (`gehrich01`) in R1-04-G6; Charlie Gehringer (`gehrich01`) in W2-04-G1; Charlie Gehringer (`gehrich01`) in W2-04-G2; Charlie Gehringer (`gehrich01`) in W2-04-G3; Charlie Gehringer (`gehrich01`) in W2-04-G4; Charlie Gehringer (`gehrich01`) in W2-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G1; Lou Whitaker (`whitalo01`) in W3-04-G2; Lou Whitaker (`whitalo01`) in W3-04-G3; Lou Whitaker (`whitalo01`) in W3-04-G4; Lou Whitaker (`whitalo01`) in W3-04-G5; Lou Whitaker (`whitalo01`) in W3-04-G6; Charlie Gehringer (`gehrich01`) in W4-01-G1; Charlie Gehringer (`gehrich01`) in W4-01-G2; Charlie Gehringer (`gehrich01`) in W4-01-G3; Charlie Gehringer (`gehrich01`) in W4-01-G4; Charlie Gehringer (`gehrich01`) in W4-01-G5; Charlie Gehringer (`gehrich01`) in W4-01-G6
+- Slot 3: Al Kaline (`kalinal01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 4: Hank Greenberg (`greenha01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 5: Miguel Cabrera (`cabremi01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 6: Bobby Veach (`veachbo01`) in R1-04-G1; Bobby Veach (`veachbo01`) in R1-04-G2; Harry Heilmann (`heilmha01`) in R1-04-G3; Harry Heilmann (`heilmha01`) in R1-04-G4; Harry Heilmann (`heilmha01`) in R1-04-G5; Bobby Veach (`veachbo01`) in R1-04-G6; Sam Crawford (`crawfsa01`) in W2-04-G1; Sam Crawford (`crawfsa01`) in W2-04-G2; Sam Crawford (`crawfsa01`) in W2-04-G3; Sam Crawford (`crawfsa01`) in W2-04-G4; Sam Crawford (`crawfsa01`) in W2-04-G5; Sam Crawford (`crawfsa01`) in W3-04-G1; Sam Crawford (`crawfsa01`) in W3-04-G2; Sam Crawford (`crawfsa01`) in W3-04-G3; Sam Crawford (`crawfsa01`) in W3-04-G4; Sam Crawford (`crawfsa01`) in W3-04-G5; Harry Heilmann (`heilmha01`) in W3-04-G6; Bobby Veach (`veachbo01`) in W4-01-G1; Bobby Veach (`veachbo01`) in W4-01-G2; Bobby Veach (`veachbo01`) in W4-01-G3; Bobby Veach (`veachbo01`) in W4-01-G4; Bobby Veach (`veachbo01`) in W4-01-G5; Bobby Veach (`veachbo01`) in W4-01-G6
+- Slot 7: Bill Freehan (`freehbi01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 8: George Kell (`kellge01`) in R1-04-G1 (same starter in 22 later games)
+- Slot 9: Alan Trammell (`trammal01`) in R1-04-G1 (same starter in 22 later games)
 
 ### Substitutes who have batted
 
@@ -366,6 +367,7 @@ The amendment takes effect only after the completed R1-04 Detroit–Arizona seri
 - Mickey Lolich (`lolicmi01`) started W4-01-G3
 - Tommy Bridges (`bridgto01`) started W4-01-G4
 - Jack Morris (`morrija02`) started W4-01-G5
+- Hal Newhouser (`newhoha01`) started W4-01-G6
 
 ### Relievers who have appeared
 

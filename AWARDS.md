@@ -9,10 +9,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
+| Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Babe Ruth | New York Yankees | 116.5 | 64 | 22 | 23 | 10 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Bill Freehan | Detroit Tigers | 112.5 | 62 | 21 | 26 | 9 |
+| Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
@@ -22,7 +22,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 | Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
-| Paul Blair | Baltimore Orioles | 99.0 | 57 | 17 | 19 | 5 |
+| Ty Cobb | Detroit Tigers | 100.0 | 57 | 22 | 12 | 4 |
 
 ## Cy Young
 
@@ -44,7 +44,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 | Tommy Bridges | Detroit Tigers | 40.8 | 31.2 | 3 | 31 | 9 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
-| Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
+| Whitey Ford | New York Yankees | 39.5 | 39.0 | 3 | 26 | 14 |
 
 ## Reliever
 
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
-| Willie Hernandez | Detroit Tigers | 37.3 | 3 | 12.1 | 9 | 4 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
+| Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
-| Aurelio Lopez | Detroit Tigers | 35.5 | 2 | 15.1 | 17 | 8 |
+| Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |
 | Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
