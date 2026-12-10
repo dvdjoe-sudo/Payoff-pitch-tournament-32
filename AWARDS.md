@@ -10,9 +10,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
+| Babe Ruth | New York Yankees | 116.5 | 64 | 22 | 23 | 10 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Bill Freehan | Detroit Tigers | 111.5 | 61 | 21 | 26 | 9 |
-| Babe Ruth | New York Yankees | 110.0 | 60 | 21 | 22 | 9 |
+| Bill Freehan | Detroit Tigers | 112.5 | 62 | 21 | 26 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
+| Willie Hernandez | Detroit Tigers | 37.3 | 3 | 12.1 | 9 | 4 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 35.5 | 2 | 15.1 | 17 | 8 |
 | Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
-| Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
