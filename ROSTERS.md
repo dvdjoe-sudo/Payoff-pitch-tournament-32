@@ -1000,15 +1000,15 @@ Official roster provided by the tournament owner. The lines are copied from that
 
 ### Lineup slots that have batted
 
-- Slot 1: Jackie Robinson (`robinja02`) in R1-10-G1 (same starter in 21 later games)
-- Slot 2: Zack Wheat (`wheatza01`) in R1-10-G1; Zack Wheat (`wheatza01`) in R1-10-G2; Zack Wheat (`wheatza01`) in R1-10-G3; Pedro Guerrero (`guerrpe01`) in R1-10-G4; Pedro Guerrero (`guerrpe01`) in R1-10-G5; Zack Wheat (`wheatza01`) in W2-07-G1; Zack Wheat (`wheatza01`) in W2-07-G2; Zack Wheat (`wheatza01`) in W2-07-G3; Zack Wheat (`wheatza01`) in W2-07-G4; Zack Wheat (`wheatza01`) in W2-07-G5; Zack Wheat (`wheatza01`) in W2-07-G6; Zack Wheat (`wheatza01`) in W2-07-G7; Zack Wheat (`wheatza01`) in W3-02-G1; Zack Wheat (`wheatza01`) in W3-02-G2; Zack Wheat (`wheatza01`) in W3-02-G3; Zack Wheat (`wheatza01`) in W3-02-G4; Zack Wheat (`wheatza01`) in W3-02-G5; Zack Wheat (`wheatza01`) in W3-02-G6; Zack Wheat (`wheatza01`) in W3-02-G7; Zack Wheat (`wheatza01`) in L4-04-G1; Zack Wheat (`wheatza01`) in L4-04-G2; Zack Wheat (`wheatza01`) in L4-04-G3
-- Slot 3: Mookie Betts (`bettsmo01`) in R1-10-G1 (same starter in 21 later games)
-- Slot 4: Shohei Ohtani (`ohtansh01`) in R1-10-G1 (same starter in 21 later games)
-- Slot 5: Duke Snider (`snidedu01`) in R1-10-G1 (same starter in 21 later games)
-- Slot 6: Gil Hodges (`hodgegi01`) in R1-10-G1; Gil Hodges (`hodgegi01`) in R1-10-G2; Gil Hodges (`hodgegi01`) in R1-10-G3; Steve Garvey (`garvest01`) in R1-10-G4; Steve Garvey (`garvest01`) in R1-10-G5; Gil Hodges (`hodgegi01`) in W2-07-G1; Gil Hodges (`hodgegi01`) in W2-07-G2; Gil Hodges (`hodgegi01`) in W2-07-G3; Steve Garvey (`garvest01`) in W2-07-G4; Steve Garvey (`garvest01`) in W2-07-G5; Steve Garvey (`garvest01`) in W2-07-G6; Steve Garvey (`garvest01`) in W2-07-G7; Gil Hodges (`hodgegi01`) in W3-02-G1; Gil Hodges (`hodgegi01`) in W3-02-G2; Gil Hodges (`hodgegi01`) in W3-02-G3; Gil Hodges (`hodgegi01`) in W3-02-G4; Gil Hodges (`hodgegi01`) in W3-02-G5; Gil Hodges (`hodgegi01`) in W3-02-G6; Gil Hodges (`hodgegi01`) in W3-02-G7; Gil Hodges (`hodgegi01`) in L4-04-G1; Gil Hodges (`hodgegi01`) in L4-04-G2; Gil Hodges (`hodgegi01`) in L4-04-G3
-- Slot 7: Roy Campanella (`camparo01`) in R1-10-G1; Roy Campanella (`camparo01`) in R1-10-G2; Roy Campanella (`camparo01`) in R1-10-G3; Roy Campanella (`camparo01`) in R1-10-G4; Roy Campanella (`camparo01`) in R1-10-G5; Roy Campanella (`camparo01`) in W2-07-G1; Roy Campanella (`camparo01`) in W2-07-G2; Roy Campanella (`camparo01`) in W2-07-G3; Mike Piazza (`piazzmi01`) in W2-07-G4; Mike Piazza (`piazzmi01`) in W2-07-G5; Mike Piazza (`piazzmi01`) in W2-07-G6; Mike Piazza (`piazzmi01`) in W2-07-G7; Roy Campanella (`camparo01`) in W3-02-G1; Mike Piazza (`piazzmi01`) in W3-02-G2; Mike Piazza (`piazzmi01`) in W3-02-G3; Mike Piazza (`piazzmi01`) in W3-02-G4; Mike Piazza (`piazzmi01`) in W3-02-G5; Mike Piazza (`piazzmi01`) in W3-02-G6; Mike Piazza (`piazzmi01`) in W3-02-G7; Roy Campanella (`camparo01`) in L4-04-G1; Roy Campanella (`camparo01`) in L4-04-G2; Roy Campanella (`camparo01`) in L4-04-G3
-- Slot 8: Ron Cey (`ceyro01`) in R1-10-G1; Ron Cey (`ceyro01`) in R1-10-G2; Ron Cey (`ceyro01`) in R1-10-G3; Ron Cey (`ceyro01`) in R1-10-G4; Ron Cey (`ceyro01`) in R1-10-G5; Ron Cey (`ceyro01`) in W2-07-G1; Ron Cey (`ceyro01`) in W2-07-G2; Ron Cey (`ceyro01`) in W2-07-G3; Max Muncy (`muncyma01`) in W2-07-G4; Max Muncy (`muncyma01`) in W2-07-G5; Max Muncy (`muncyma01`) in W2-07-G6; Max Muncy (`muncyma01`) in W2-07-G7; Ron Cey (`ceyro01`) in W3-02-G1; Pedro Guerrero (`guerrpe01`) in W3-02-G2; Pedro Guerrero (`guerrpe01`) in W3-02-G3; Ron Cey (`ceyro01`) in W3-02-G4; Ron Cey (`ceyro01`) in W3-02-G5; Ron Cey (`ceyro01`) in W3-02-G6; Ron Cey (`ceyro01`) in W3-02-G7; Ron Cey (`ceyro01`) in L4-04-G1; Max Muncy (`muncyma01`) in L4-04-G2; Steve Garvey (`garvest01`) in L4-04-G3
-- Slot 9: Pee Wee Reese (`reesepe01`) in R1-10-G1 (same starter in 21 later games)
+- Slot 1: Jackie Robinson (`robinja02`) in R1-10-G1 (same starter in 22 later games)
+- Slot 2: Zack Wheat (`wheatza01`) in R1-10-G1; Zack Wheat (`wheatza01`) in R1-10-G2; Zack Wheat (`wheatza01`) in R1-10-G3; Pedro Guerrero (`guerrpe01`) in R1-10-G4; Pedro Guerrero (`guerrpe01`) in R1-10-G5; Zack Wheat (`wheatza01`) in W2-07-G1; Zack Wheat (`wheatza01`) in W2-07-G2; Zack Wheat (`wheatza01`) in W2-07-G3; Zack Wheat (`wheatza01`) in W2-07-G4; Zack Wheat (`wheatza01`) in W2-07-G5; Zack Wheat (`wheatza01`) in W2-07-G6; Zack Wheat (`wheatza01`) in W2-07-G7; Zack Wheat (`wheatza01`) in W3-02-G1; Zack Wheat (`wheatza01`) in W3-02-G2; Zack Wheat (`wheatza01`) in W3-02-G3; Zack Wheat (`wheatza01`) in W3-02-G4; Zack Wheat (`wheatza01`) in W3-02-G5; Zack Wheat (`wheatza01`) in W3-02-G6; Zack Wheat (`wheatza01`) in W3-02-G7; Zack Wheat (`wheatza01`) in L4-04-G1; Zack Wheat (`wheatza01`) in L4-04-G2; Zack Wheat (`wheatza01`) in L4-04-G3; Zack Wheat (`wheatza01`) in L4-04-G4
+- Slot 3: Mookie Betts (`bettsmo01`) in R1-10-G1 (same starter in 22 later games)
+- Slot 4: Shohei Ohtani (`ohtansh01`) in R1-10-G1 (same starter in 22 later games)
+- Slot 5: Duke Snider (`snidedu01`) in R1-10-G1 (same starter in 22 later games)
+- Slot 6: Gil Hodges (`hodgegi01`) in R1-10-G1; Gil Hodges (`hodgegi01`) in R1-10-G2; Gil Hodges (`hodgegi01`) in R1-10-G3; Steve Garvey (`garvest01`) in R1-10-G4; Steve Garvey (`garvest01`) in R1-10-G5; Gil Hodges (`hodgegi01`) in W2-07-G1; Gil Hodges (`hodgegi01`) in W2-07-G2; Gil Hodges (`hodgegi01`) in W2-07-G3; Steve Garvey (`garvest01`) in W2-07-G4; Steve Garvey (`garvest01`) in W2-07-G5; Steve Garvey (`garvest01`) in W2-07-G6; Steve Garvey (`garvest01`) in W2-07-G7; Gil Hodges (`hodgegi01`) in W3-02-G1; Gil Hodges (`hodgegi01`) in W3-02-G2; Gil Hodges (`hodgegi01`) in W3-02-G3; Gil Hodges (`hodgegi01`) in W3-02-G4; Gil Hodges (`hodgegi01`) in W3-02-G5; Gil Hodges (`hodgegi01`) in W3-02-G6; Gil Hodges (`hodgegi01`) in W3-02-G7; Gil Hodges (`hodgegi01`) in L4-04-G1; Gil Hodges (`hodgegi01`) in L4-04-G2; Gil Hodges (`hodgegi01`) in L4-04-G3; Gil Hodges (`hodgegi01`) in L4-04-G4
+- Slot 7: Roy Campanella (`camparo01`) in R1-10-G1; Roy Campanella (`camparo01`) in R1-10-G2; Roy Campanella (`camparo01`) in R1-10-G3; Roy Campanella (`camparo01`) in R1-10-G4; Roy Campanella (`camparo01`) in R1-10-G5; Roy Campanella (`camparo01`) in W2-07-G1; Roy Campanella (`camparo01`) in W2-07-G2; Roy Campanella (`camparo01`) in W2-07-G3; Mike Piazza (`piazzmi01`) in W2-07-G4; Mike Piazza (`piazzmi01`) in W2-07-G5; Mike Piazza (`piazzmi01`) in W2-07-G6; Mike Piazza (`piazzmi01`) in W2-07-G7; Roy Campanella (`camparo01`) in W3-02-G1; Mike Piazza (`piazzmi01`) in W3-02-G2; Mike Piazza (`piazzmi01`) in W3-02-G3; Mike Piazza (`piazzmi01`) in W3-02-G4; Mike Piazza (`piazzmi01`) in W3-02-G5; Mike Piazza (`piazzmi01`) in W3-02-G6; Mike Piazza (`piazzmi01`) in W3-02-G7; Roy Campanella (`camparo01`) in L4-04-G1; Roy Campanella (`camparo01`) in L4-04-G2; Roy Campanella (`camparo01`) in L4-04-G3; Roy Campanella (`camparo01`) in L4-04-G4
+- Slot 8: Ron Cey (`ceyro01`) in R1-10-G1; Ron Cey (`ceyro01`) in R1-10-G2; Ron Cey (`ceyro01`) in R1-10-G3; Ron Cey (`ceyro01`) in R1-10-G4; Ron Cey (`ceyro01`) in R1-10-G5; Ron Cey (`ceyro01`) in W2-07-G1; Ron Cey (`ceyro01`) in W2-07-G2; Ron Cey (`ceyro01`) in W2-07-G3; Max Muncy (`muncyma01`) in W2-07-G4; Max Muncy (`muncyma01`) in W2-07-G5; Max Muncy (`muncyma01`) in W2-07-G6; Max Muncy (`muncyma01`) in W2-07-G7; Ron Cey (`ceyro01`) in W3-02-G1; Pedro Guerrero (`guerrpe01`) in W3-02-G2; Pedro Guerrero (`guerrpe01`) in W3-02-G3; Ron Cey (`ceyro01`) in W3-02-G4; Ron Cey (`ceyro01`) in W3-02-G5; Ron Cey (`ceyro01`) in W3-02-G6; Ron Cey (`ceyro01`) in W3-02-G7; Ron Cey (`ceyro01`) in L4-04-G1; Max Muncy (`muncyma01`) in L4-04-G2; Steve Garvey (`garvest01`) in L4-04-G3; Steve Garvey (`garvest01`) in L4-04-G4
+- Slot 9: Pee Wee Reese (`reesepe01`) in R1-10-G1 (same starter in 22 later games)
 
 ### Substitutes who have batted
 
@@ -1042,6 +1042,7 @@ Official roster provided by the tournament owner. The lines are copied from that
 - Sandy Koufax (`koufasa01`) started L4-04-G1
 - Clayton Kershaw (`kershcl01`) started L4-04-G2
 - Dazzy Vance (`vanceda01`) started L4-04-G3
+- Don Drysdale (`drysddo01`) started L4-04-G4
 
 ### Relievers who have appeared
 
@@ -1264,7 +1265,7 @@ Firpo Marberry takes bullpen slot 4, and Jhoan Duran and Taylor Rogers move to b
 
 ## 13. Cleveland Guardians (CLE)
 
-Bracket: losers. Series losses: 1. Full 26 Index: 801.2.
+Bracket: eliminated. Series losses: 2. Full 26 Index: 801.2.
 
 Manager: Terry Francona (11 seasons).
 
@@ -1331,15 +1332,15 @@ These names are not on the active roster.
 
 ### Lineup slots that have batted
 
-- Slot 1: Kenny Lofton (`loftoke01`) in R1-13-G1; Tris Speaker (`speaktr01`) in R1-13-G2; Tris Speaker (`speaktr01`) in R1-13-G3; Tris Speaker (`speaktr01`) in R1-13-G4; Tris Speaker (`speaktr01`) in R1-13-G5; Tris Speaker (`speaktr01`) in R1-13-G6; Tris Speaker (`speaktr01`) in R1-13-G7; Kenny Lofton (`loftoke01`) in W2-05-G1; Kenny Lofton (`loftoke01`) in W2-05-G2; Kenny Lofton (`loftoke01`) in W2-05-G3; Kenny Lofton (`loftoke01`) in W2-05-G4; Kenny Lofton (`loftoke01`) in W2-05-G5; Kenny Lofton (`loftoke01`) in W3-01-G1; Tris Speaker (`speaktr01`) in W3-01-G2; Tris Speaker (`speaktr01`) in W3-01-G3; Tris Speaker (`speaktr01`) in W3-01-G4; Kenny Lofton (`loftoke01`) in L4-04-G1; Tris Speaker (`speaktr01`) in L4-04-G2; Tris Speaker (`speaktr01`) in L4-04-G3
-- Slot 2: Nap Lajoie (`lajoina01`) in R1-13-G1 (same starter in 18 later games)
-- Slot 3: Jim Thome (`thomeji01`) in R1-13-G1 (same starter in 18 later games)
-- Slot 4: Manny Ramirez (`ramirma02`) in R1-13-G1 (same starter in 18 later games)
-- Slot 5: Shoeless Joe Jackson (`jacksjo01`) in R1-13-G1 (same starter in 18 later games)
-- Slot 6: Albert Belle (`belleal01`) in R1-13-G1; Albert Belle (`belleal01`) in R1-13-G2; Albert Belle (`belleal01`) in R1-13-G3; Albert Belle (`belleal01`) in R1-13-G4; Albert Belle (`belleal01`) in R1-13-G5; Kenny Lofton (`loftoke01`) in R1-13-G6; Kenny Lofton (`loftoke01`) in R1-13-G7; Albert Belle (`belleal01`) in W2-05-G1; Albert Belle (`belleal01`) in W2-05-G2; Albert Belle (`belleal01`) in W2-05-G3; Albert Belle (`belleal01`) in W2-05-G4; Albert Belle (`belleal01`) in W2-05-G5; Albert Belle (`belleal01`) in W3-01-G1; Albert Belle (`belleal01`) in W3-01-G2; Albert Belle (`belleal01`) in W3-01-G3; Albert Belle (`belleal01`) in W3-01-G4; Albert Belle (`belleal01`) in L4-04-G1; Albert Belle (`belleal01`) in L4-04-G2; Albert Belle (`belleal01`) in L4-04-G3
-- Slot 7: José Ramírez (`ramirjo01`) in R1-13-G1 (same starter in 18 later games)
-- Slot 8: Lou Boudreau (`boudrlo01`) in R1-13-G1 (same starter in 18 later games)
-- Slot 9: Victor Martinez (`martivi01`) in R1-13-G1 (same starter in 18 later games)
+- Slot 1: Kenny Lofton (`loftoke01`) in R1-13-G1; Tris Speaker (`speaktr01`) in R1-13-G2; Tris Speaker (`speaktr01`) in R1-13-G3; Tris Speaker (`speaktr01`) in R1-13-G4; Tris Speaker (`speaktr01`) in R1-13-G5; Tris Speaker (`speaktr01`) in R1-13-G6; Tris Speaker (`speaktr01`) in R1-13-G7; Kenny Lofton (`loftoke01`) in W2-05-G1; Kenny Lofton (`loftoke01`) in W2-05-G2; Kenny Lofton (`loftoke01`) in W2-05-G3; Kenny Lofton (`loftoke01`) in W2-05-G4; Kenny Lofton (`loftoke01`) in W2-05-G5; Kenny Lofton (`loftoke01`) in W3-01-G1; Tris Speaker (`speaktr01`) in W3-01-G2; Tris Speaker (`speaktr01`) in W3-01-G3; Tris Speaker (`speaktr01`) in W3-01-G4; Kenny Lofton (`loftoke01`) in L4-04-G1; Tris Speaker (`speaktr01`) in L4-04-G2; Tris Speaker (`speaktr01`) in L4-04-G3; Tris Speaker (`speaktr01`) in L4-04-G4
+- Slot 2: Nap Lajoie (`lajoina01`) in R1-13-G1 (same starter in 19 later games)
+- Slot 3: Jim Thome (`thomeji01`) in R1-13-G1 (same starter in 19 later games)
+- Slot 4: Manny Ramirez (`ramirma02`) in R1-13-G1 (same starter in 19 later games)
+- Slot 5: Shoeless Joe Jackson (`jacksjo01`) in R1-13-G1 (same starter in 19 later games)
+- Slot 6: Albert Belle (`belleal01`) in R1-13-G1; Albert Belle (`belleal01`) in R1-13-G2; Albert Belle (`belleal01`) in R1-13-G3; Albert Belle (`belleal01`) in R1-13-G4; Albert Belle (`belleal01`) in R1-13-G5; Kenny Lofton (`loftoke01`) in R1-13-G6; Kenny Lofton (`loftoke01`) in R1-13-G7; Albert Belle (`belleal01`) in W2-05-G1; Albert Belle (`belleal01`) in W2-05-G2; Albert Belle (`belleal01`) in W2-05-G3; Albert Belle (`belleal01`) in W2-05-G4; Albert Belle (`belleal01`) in W2-05-G5; Albert Belle (`belleal01`) in W3-01-G1; Albert Belle (`belleal01`) in W3-01-G2; Albert Belle (`belleal01`) in W3-01-G3; Albert Belle (`belleal01`) in W3-01-G4; Albert Belle (`belleal01`) in L4-04-G1; Albert Belle (`belleal01`) in L4-04-G2; Albert Belle (`belleal01`) in L4-04-G3; Albert Belle (`belleal01`) in L4-04-G4
+- Slot 7: José Ramírez (`ramirjo01`) in R1-13-G1 (same starter in 19 later games)
+- Slot 8: Lou Boudreau (`boudrlo01`) in R1-13-G1 (same starter in 19 later games)
+- Slot 9: Victor Martinez (`martivi01`) in R1-13-G1 (same starter in 19 later games)
 
 ### Substitutes who have batted
 
@@ -1369,6 +1370,7 @@ These names are not on the active roster.
 - Bob Feller (`fellebo01`) started L4-04-G1
 - Stan Coveleski (`covelst01`) started L4-04-G2
 - Addie Joss (`jossad01`) started L4-04-G3
+- Corey Kluber (`klubeco01`) started L4-04-G4
 
 ### Relievers who have appeared
 
