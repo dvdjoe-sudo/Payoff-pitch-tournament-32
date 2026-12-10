@@ -183,6 +183,18 @@
    "home_runs": 3,
    "winner": "LAD",
    "recap": "Los Angeles beat Cleveland 5-3 in Game 4 of Losers Round 4, Series 4 at Progressive Field, completing a four-game sweep. Duke Snider doubled in the 2nd and Gil Hodges followed with a two-run home run off Corey Kluber. Cleveland took its only lead in the 3rd: Lou Boudreau and Victor Martinez singled, Tris Speaker's groundout moved them up, and Jim Thome hit a three-run home run off Don Drysdale. Los Angeles retook the lead in the 4th: Hodges walked, Roy Campanella's hit-and-run single sent him to third, and during Steve Garvey's at-bat a Kluber wild pitch scored Hodges (the one Dodger run that scored without an RBI); Garvey's single then scored Campanella. Pee Wee Reese singled in the 6th and Jackie Robinson doubled him home off Andrew Miller for the final run. Drysdale took the win (5.2 IP, 5 H, 3 ER, 5 SO); Jim Brewer stranded the runner he inherited in the 6th (IR 1/0) and Eric Gagne followed with a scoreless 8th, both earning holds as printed, and Kenley Jansen threw a perfect 9th with two strikeouts for the save. Kluber took the loss (4.1 IP, 5 H, 4 ER, 1 WP); Cade Smith hit Snider with a pitch in the 5th and stranded the runner he inherited (IR 1/0), and Miller stranded both of his inherited runners (IR 2/0). Gil Hodges is the export's player of the game (2 for 4, 1 HR, 2 RBI, 2 R, 1 BB). Thome drove in all three Cleveland runs. Cleveland's two double-play rows were Jos\u00e9 Ram\u00edrez's 5-4-3 grounder in the 2nd and Nap Lajoie's hit-and-run double play in the 5th, against a printed Cleveland GIDP total of 1 (Ram\u00edrez). Los Angeles wins the series 4-0 and advances to Losers Round 5; Cleveland is eliminated."
+  },
+  {
+   "id": "L5-02-G1",
+   "date": "2026-12-10",
+   "away": "LAD",
+   "home": "CHC",
+   "away_name": "Los Angeles Dodgers",
+   "home_name": "Chicago Cubs",
+   "away_runs": 7,
+   "home_runs": 2,
+   "winner": "LAD",
+   "recap": "Los Angeles beat Chicago 7-2 in the opener of Losers Round 5, Series 2 at Wrigley Field. Sandy Koufax was the export's Player of the Game, going the distance for the win (9.0 IP, 5 H, 2 ER, 3 BB, 12 SO, 1 HR). Los Angeles scored single runs on solo home runs by Duke Snider in the 2nd, Jackie Robinson in the 3rd and Pee Wee Reese in the 5th, all off Fergie Jenkins, and added a fourth in the 7th when Ron Cey singled and Zack Wheat doubled him home. Chicago's only runs came in the bottom of the 7th: Mark Grace doubled and Sammy Sosa hit a two-run home run. Los Angeles closed it with three in the 8th: Shohei Ohtani walked and Snider doubled him home, Cey singled home Snider, and after Kerry Wood relieved Jenkins, Reese singled and Robinson singled home Cey, the one runner Wood inherited, who scored (IR 1/1). Jenkins took the loss (7.2 IP, 10 H, 7 ER, 2 BB, 8 SO, 3 HR); Wood threw 1.1 scoreless innings (3 H, 1 BB, 2 SO). Neither club committed an error and neither club grounded into a double play; the game's only caught stealing was Andre Dawson, thrown out by Roy Campanella on the hit-and-run strikeout in the 7th (play row seq 53, a strikeout-plus-caught-stealing row, not a double play). The loser of this series is eliminated."
   }
  ],
  "undated": [],
@@ -260,6 +272,13 @@
     "team": "HOU",
     "k": 12,
     "ip": "7.2"
+   },
+   {
+    "game": "L5-02-G1",
+    "name": "Sandy Koufax",
+    "team": "LAD",
+    "k": 12,
+    "ip": "9.0"
    },
    {
     "game": "R1-12-G3",

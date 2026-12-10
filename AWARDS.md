@@ -13,10 +13,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
+| Duke Snider | Los Angeles Dodgers | 114.5 | 65 | 21 | 22 | 8 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
-| Duke Snider | Los Angeles Dodgers | 103.5 | 58 | 19 | 20 | 7 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
@@ -36,6 +36,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
+| Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
@@ -44,7 +45,6 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 | Don Drysdale | Los Angeles Dodgers | 42.9 | 31.2 | 3 | 25 | 7 |
 | Tommy Bridges | Detroit Tigers | 40.8 | 31.2 | 3 | 31 | 9 |
-| Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 
 ## Reliever
 
