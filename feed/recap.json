@@ -87,6 +87,18 @@
    "home_runs": 2,
    "winner": "CHC",
    "recap": "Chicago beat Baltimore 5-2 in Game 6 of Losers Round 4, Series 2 at Oriole Park at Camden Yards, winning the series 4-2 and eliminating Baltimore. Fergie Jenkins was the export's Player of the Game and got the win (8.0 IP, 7 H, 2 ER, 0 BB, 10 SO, 2 HR). Lee Smith earned the save with a scoreless 9th (1.0 IP, 0 H, 0 ER, 1 SO); Jim Palmer took the loss (8.0 IP, 7 H, 5 ER, 4 BB, 6 SO, 3 HR). Chicago scored in the 1st off Palmer on back-to-back home runs by Anthony Rizzo and Ron Santo. Pete Crow-Armstrong's solo home run off Palmer in the 5th made it 3-0; Ryne Sandberg reached on Cal Ripken Jr.'s error that inning and was caught stealing. In the 6th Sammy Sosa walked, Andre Dawson doubled, and Hack Wilson's groundout to second scored Sosa. In the 7th Sandberg doubled and Santo's sacrifice fly scored him to make it 5-0. Hack Wilson stole a base, the game's only steal. Baltimore's runs were solo home runs off Jenkins: Eddie Murray in the 7th and Frank Robinson in the 9th. Smith relieved after Robinson's home run, Johnny Kling replaced Gabby Hartnett at catcher, and Smith closed it (Murray groundout, George Sisler groundout, Ripken strikeout). Stu Miller pitched a scoreless 9th for Baltimore (1.0 IP, 1 H, 0 ER, 1 BB, 3 SO). Eddie Murray went 3 for 4 for Baltimore. The Rec extra list is null: no holds, blown saves or inherited runners were recorded."
+  },
+  {
+   "id": "W4-01-G3",
+   "date": "2026-12-09",
+   "away": "NYY",
+   "home": "DET",
+   "away_name": "New York Yankees",
+   "home_name": "Detroit Tigers",
+   "away_runs": 3,
+   "home_runs": 2,
+   "winner": "NYY",
+   "recap": "New York edged Detroit 3-2 at Comerica Park to take a 2-1 lead in Winners Round 4. Aaron Judge's first-inning solo home run off Mickey Lolich opened the scoring. In the 2nd, Joe DiMaggio walked and Willie Randolph's two-out single to right scored him to make it 2-0. Detroit got one back in the 3rd off Lefty Gomez: Bill Freehan walked, George Kell singled him to third, and Alan Trammell's forceout grounder scored Freehan. Yogi Berra's solo home run off Lolich in the 4th restored the two-run margin at 3-1, and Al Kaline's solo home run off Gomez in the 6th closed it to 3-2. Gomez took the win and was the export's Player of the Game (8.0 IP, 6 H, 2 ER, 3 BB, 4 SO, 1 HR). Lolich went the distance in defeat (9.0 IP, 7 H, 3 ER, 4 BB, 11 SO, 2 HR, 1 WP). Mariano Rivera pitched a scoreless 9th to earn the save, striking out Bobby Veach and Freehan and getting Kell on a groundout to short. Bernie Williams replaced DiMaggio in center field in the 7th, a graded defensive sub, and walked in his only plate appearance. Neither club made an error, and there were no stolen-base attempts. The Rec extra list is null: no holds, blown saves or inherited runners were recorded."
   }
  ],
  "undated": [],
@@ -239,6 +251,13 @@
     "game": "W2-06-G4",
     "name": "Pete Alexander",
     "team": "CHC",
+    "k": 11,
+    "ip": "9.0"
+   },
+   {
+    "game": "W4-01-G3",
+    "name": "Mickey Lolich",
+    "team": "DET",
     "k": 11,
     "ip": "9.0"
    },

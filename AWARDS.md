@@ -11,10 +11,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
+| Bill Freehan | Detroit Tigers | 108.5 | 59 | 20 | 26 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
-| Bill Freehan | Detroit Tigers | 107.0 | 59 | 19 | 26 | 9 |
+| Babe Ruth | New York Yankees | 106.0 | 58 | 21 | 21 | 9 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
-| Babe Ruth | New York Yankees | 105.5 | 58 | 21 | 21 | 9 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
@@ -39,12 +39,12 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
+| Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 | Tommy Bridges | Detroit Tigers | 43.9 | 26.0 | 3 | 26 | 3 |
 | Steve Rogers | Montreal Expos | 39.8 | 34.0 | 3 | 28 | 12 |
 | Nolan Ryan | Los Angeles Angels | 36.8 | 30.2 | 2 | 42 | 11 |
-| Whitey Ford | New York Yankees | 35.8 | 33.2 | 3 | 24 | 13 |
 
 ## Reliever
 
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
+| Mariano Rivera | New York Yankees | 36.2 | 5 | 5.1 | 5 | 1 |
 | Aurelio Lopez | Detroit Tigers | 35.5 | 2 | 15.1 | 17 | 8 |
 | Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
 | Roy Face | Pittsburgh Pirates | 34.5 | 1 | 15.0 | 10 | 3 |
 | Eddie Cicotte | Chicago White Sox | 34.0 | 0 | 17.1 | 17 | 5 |
-| Andy McGaffigan | Montreal Expos | 33.9 | 2 | 13.1 | 8 | 4 |
