@@ -33,7 +33,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
-| Pedro Martinez | Boston Red Sox | 59.3 | 38.0 | 3 | 45 | 6 |
+| Pedro Martinez | Boston Red Sox | 58.3 | 44.0 | 3 | 53 | 12 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
