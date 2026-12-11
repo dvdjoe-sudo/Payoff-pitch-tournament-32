@@ -1,16 +1,8 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 295,
- "next_up": {
-  "series_id": "L5-02",
-  "game_in_series": 5,
-  "home": "CHC",
-  "away": "LAD",
-  "home_name": "Chicago Cubs",
-  "away_name": "Los Angeles Dodgers",
-  "starters": {}
- },
+ "games_played": 296,
+ "next_up": null,
  "games": [
   {
    "id": "R1-01-G1",
@@ -4731,6 +4723,22 @@
    "recap": "Chicago beat Los Angeles 3-1 in Game 4 of Losers Round 5, Series 2 at Dodger Stadium. All three Chicago runs came in the 1st off Don Drysdale: Ryne Sandberg walked, Mark Grace singled, Ron Santo's hit-and-run single scored Sandberg, Billy Williams singled home Grace, and Ernie Banks's sacrifice fly scored Santo. Los Angeles scored its only run in the 3rd off Pete Alexander: Pedro Guerrero and Pee Wee Reese singled, and Zack Wheat singled home Guerrero. Alexander was the export's Player of the Game (8.0 IP, 6 H, 1 ER, 2 BB, 5 SO), and Lee Smith pitched a scoreless 9th to earn the save (1.0 IP, 1 H, 0 ER, 3 SO). Drysdale went the distance in defeat (9.0 IP, 5 H, 3 ER, 2 BB, 10 SO). Los Angeles committed both of the game's errors: Gil Hodges's in the 3rd, on Billy Williams's grounder, and Jackie Robinson's in the 8th, on Santo's grounder; neither led to a run. There were no double plays. Billy Williams was caught stealing by Roy Campanella in the 6th, on the hit-and-run strikeout. Johnny Kling replaced Gabby Hartnett at catcher in the 8th for defense. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L5-02-G4"
+  },
+  {
+   "id": "L5-02-G5",
+   "series_id": "L5-02",
+   "game_in_series": 5,
+   "date": "2026-12-11",
+   "away": "LAD",
+   "home": "CHC",
+   "away_name": "Los Angeles Dodgers",
+   "home_name": "Chicago Cubs",
+   "away_runs": 11,
+   "home_runs": 4,
+   "winner": "LAD",
+   "recap": "Los Angeles beat Chicago 11-4 in Game 5 of Losers Round 5, Series 2 at Wrigley Field to win the series 4-1. Gil Hodges opened the scoring with a solo home run off Carlos Zambrano in the 2nd. Los Angeles broke it open with five in the 3rd, all off Zambrano: Jackie Robinson singled, Zack Wheat hit a two-run home run, Shohei Ohtani doubled, Duke Snider hit a two-run home run, and Roy Campanella followed with a solo home run. Campanella's three-run home run off Zambrano in the 5th made it 9-0; Sean Marshall relieved, and Campanella finished as the export's Player of the Game (3 for 5, a double, 2 home runs, 4 RBIs, 3 runs). Orel Hershiser took the win (5.1 IP, 2 H, 2 ER, 1 BB, 5 SO) but left hurt in the 6th after walking Mark Grace; Eric Gagne relieved, and after Ron Santo popped out, Sammy Sosa hit a three-run home run, both of the runners Gagne inherited scoring (IR 2/2). Campanella doubled and scored on Pedro Guerrero's single in the 7th, and Guerrero's solo home run off Marshall in the 9th closed the Los Angeles scoring. Ernie Banks's solo home run off Clem Labine in the 9th was Chicago's last run. Zambrano took the loss (4.1 IP, 11 H, 9 ER, 2 BB, 4 SO, 5 HR); Marshall pitched the last 4.2 innings (4 H, 2 ER, 1 WP). Errors: Los Angeles 2 (Hershiser, on Banks's grounder in the 5th; Campanella, a throwing error in the 8th), Chicago 2 (Banks, on Reese's single in the 5th; Santo, on Betts's grounder in the 6th). Double plays: Chicago turned two, both 4-6-3 (Betts in the 4th, Robinson in the 7th), matching Los Angeles's printed GIDP total of 2. Ryne Sandberg stole second off Campanella in the 8th. Chicago is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L5-02-G5"
   }
  ]
 }

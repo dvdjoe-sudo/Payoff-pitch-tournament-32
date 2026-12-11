@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Duke Snider | Los Angeles Dodgers | 127.0 | 73 | 23 | 24 | 10 |
+| Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
+| Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
+| Shohei Ohtani | Los Angeles Dodgers | 104.5 | 58 | 19 | 23 | 10 |
 | Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
-| Zack Wheat | Los Angeles Dodgers | 102.0 | 61 | 19 | 17 | 5 |
-| Hack Wilson | Chicago Cubs | 101.5 | 53 | 14 | 22 | 9 |
 
 ## Cy Young
 

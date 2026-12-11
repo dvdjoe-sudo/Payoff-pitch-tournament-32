@@ -90,13 +90,13 @@
    "name": "Chicago Cubs",
    "index": 864.4,
    "game_wins": 15,
-   "game_losses": 10,
+   "game_losses": 11,
    "series_wins": 3,
-   "series_losses": 1,
-   "eliminated": false,
+   "series_losses": 2,
+   "eliminated": true,
    "champion": false,
-   "bracket": "losers",
-   "losses": 1
+   "bracket": "eliminated",
+   "losses": 2
   },
   {
    "seed": 7,
@@ -145,9 +145,9 @@
    "code": "LAD",
    "name": "Los Angeles Dodgers",
    "index": 810.9,
-   "game_wins": 18,
+   "game_wins": 19,
    "game_losses": 9,
-   "series_wins": 3,
+   "series_wins": 4,
    "series_losses": 1,
    "eliminated": false,
    "champion": false,
@@ -3414,17 +3414,18 @@
    },
    "wins": {
     "CHC": 1,
-    "LAD": 3
+    "LAD": 4
    },
    "games": [
     "L5-02-G1",
     "L5-02-G2",
     "L5-02-G3",
-    "L5-02-G4"
+    "L5-02-G4",
+    "L5-02-G5"
    ],
-   "status": "in-progress",
-   "winner": null,
-   "loser": null,
+   "status": "complete",
+   "winner": "LAD",
+   "loser": "CHC",
    "formation": {
     "rule": "reseed-high-vs-low",
     "pool": "Winners of Losers Round 4",
@@ -3434,7 +3435,19 @@
    "feeder_labels": [
     "Reseeded pool: Winners of Losers Round 4. Paired highest surviving seed vs lowest.",
     "Forms when Losers Round 4 is complete."
-   ]
+   ],
+   "mvp": {
+    "team": "LAD",
+    "player_id": "snidedu01",
+    "name": "Duke Snider",
+    "line": "7 for 20, 6 R, 1 2B, 4 HR, 6 RBI,.350"
+   },
+   "mvp_runner_up": {
+    "team": "LAD",
+    "player_id": "guerrpe01",
+    "name": "Pedro Guerrero",
+    "line": "7 for 9, 3 R, 1 2B, 2 HR, 5 RBI,.778"
+   }
   },
   {
    "id": "W4-01",
@@ -248566,6 +248579,802 @@
     "LAD": {}
    },
    "detail": "games/L5-02-G4.json"
+  },
+  {
+   "id": "L5-02-G5",
+   "series_id": "L5-02",
+   "game_in_series": 5,
+   "date": "2026-12-11",
+   "away": "LAD",
+   "home": "CHC",
+   "teams": {
+    "LAD": "Los Angeles Dodgers",
+    "CHC": "Chicago Cubs"
+   },
+   "score": {
+    "LAD": 11,
+    "CHC": 4
+   },
+   "line": {
+    "LAD": [
+     0,
+     1,
+     5,
+     0,
+     3,
+     0,
+     1,
+     0,
+     1
+    ],
+    "CHC": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1
+    ]
+   },
+   "winner": "LAD",
+   "wls": {
+    "W": {
+     "team": "LAD",
+     "player_id": "hershor01",
+     "name": "Orel Hershiser"
+    },
+    "L": {
+     "team": "CHC",
+     "player_id": "zambrca01",
+     "name": "Carlos Zambrano"
+    },
+    "S": null
+   },
+   "resolutions": null,
+   "batting": [
+    {
+     "team": "LAD",
+     "player_id": "robinja02",
+     "name": "Jackie Robinson",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "wheatza01",
+     "name": "Zack Wheat",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 3,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 2,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "bettsmo01",
+     "name": "Mookie Betts",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "ohtansh01",
+     "name": "Shohei Ohtani",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 1,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "snidedu01",
+     "name": "Duke Snider",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 2,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 2,
+     "bb": 1,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "hodgegi01",
+     "name": "Gil Hodges",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 2,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 1,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "camparo01",
+     "name": "Roy Campanella",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 3,
+     "h": 3,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 2,
+     "rbi": 4,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "guerrpe01",
+     "name": "Pedro Guerrero",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 2,
+     "bb": 2,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "reesepe01",
+     "name": "Pee Wee Reese",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "sandbry01",
+     "name": "Ryne Sandberg",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 1,
+     "hbp": 0,
+     "sb": 1,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "gracema01",
+     "name": "Mark Grace",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "santoro01",
+     "name": "Ron Santo",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "sosasa01",
+     "name": "Sammy Sosa",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 3,
+     "bb": 0,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "willibi01",
+     "name": "Billy Williams",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "bankser01",
+     "name": "Ernie Banks",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 1,
+     "bb": 0,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "wilsoha01",
+     "name": "Hack Wilson",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 3,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "hartnga01",
+     "name": "Gabby Hartnett",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "crowape01",
+     "name": "Pete Crow-Armstrong",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    }
+   ],
+   "pitching": [
+    {
+     "team": "LAD",
+     "player_id": "hershor01",
+     "name": "Orel Hershiser",
+     "appearance_order": 1,
+     "outs": 16,
+     "h": 2,
+     "r": 2,
+     "er": 2,
+     "bb": 1,
+     "k": 5,
+     "hr": 0,
+     "hb": 0,
+     "bf": 20,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "LAD",
+     "player_id": "gagneer01",
+     "name": "Eric Gagne",
+     "appearance_order": 2,
+     "outs": 8,
+     "h": 2,
+     "r": 1,
+     "er": 1,
+     "bb": 1,
+     "k": 4,
+     "hr": 1,
+     "hb": 0,
+     "bf": 11,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "LAD",
+     "player_id": "labincl01",
+     "name": "Clem Labine",
+     "appearance_order": 3,
+     "outs": 3,
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
+     "k": 1,
+     "hr": 1,
+     "hb": 0,
+     "bf": 4,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "CHC",
+     "player_id": "zambrca01",
+     "name": "Carlos Zambrano",
+     "appearance_order": 1,
+     "outs": 13,
+     "h": 11,
+     "r": 9,
+     "er": 9,
+     "bb": 2,
+     "k": 4,
+     "hr": 5,
+     "hb": 0,
+     "bf": 25,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "CHC",
+     "player_id": "marshse01",
+     "name": "Sean Marshall",
+     "appearance_order": 2,
+     "outs": 14,
+     "h": 4,
+     "r": 2,
+     "er": 2,
+     "bb": 2,
+     "k": 2,
+     "hr": 1,
+     "hb": 0,
+     "bf": 20,
+     "entry_diff": null,
+     "entry_inning": null
+    }
+   ],
+   "errors_by": [
+    {
+     "errors": 1,
+     "name": "Roy Campanella",
+     "player_id": "camparo01",
+     "team": "LAD"
+    },
+    {
+     "errors": 1,
+     "name": "Orel Hershiser",
+     "player_id": "hershor01",
+     "team": "LAD"
+    },
+    {
+     "errors": 1,
+     "name": "Ron Santo",
+     "player_id": "santoro01",
+     "team": "CHC"
+    },
+    {
+     "errors": 1,
+     "name": "Ernie Banks",
+     "player_id": "bankser01",
+     "team": "CHC"
+    }
+   ],
+   "team_errors": {
+    "LAD": 2,
+    "CHC": 2
+   },
+   "defense": {
+    "CHC": {
+     "pb": {},
+     "players": {
+      "bankser01": {
+       "a": 5,
+       "e": 1,
+       "name": "Ernie Banks",
+       "po": 3
+      },
+      "crowape01": {
+       "a": 0,
+       "e": 0,
+       "name": "Pete Crow-Armstrong",
+       "po": 1
+      },
+      "gracema01": {
+       "a": 0,
+       "e": 0,
+       "name": "Mark Grace",
+       "po": 12
+      },
+      "hartnga01": {
+       "a": 0,
+       "e": 0,
+       "name": "Gabby Hartnett",
+       "po": 7
+      },
+      "sandbry01": {
+       "a": 6,
+       "e": 0,
+       "name": "Ryne Sandberg",
+       "po": 0
+      },
+      "santoro01": {
+       "a": 2,
+       "e": 1,
+       "name": "Ron Santo",
+       "po": 2
+      },
+      "sosasa01": {
+       "a": 0,
+       "e": 0,
+       "name": "Sammy Sosa",
+       "po": 1
+      },
+      "willibi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Billy Williams",
+       "po": 1
+      }
+     },
+     "wp": {
+      "marshse01": 1
+     }
+    },
+    "LAD": {
+     "pb": {},
+     "players": {
+      "bettsmo01": {
+       "a": 0,
+       "e": 0,
+       "name": "Mookie Betts",
+       "po": 3
+      },
+      "camparo01": {
+       "a": 0,
+       "e": 1,
+       "name": "Roy Campanella",
+       "po": 10
+      },
+      "guerrpe01": {
+       "a": 3,
+       "e": 0,
+       "name": "Pedro Guerrero",
+       "po": 1
+      },
+      "hershor01": {
+       "a": 0,
+       "e": 1,
+       "name": "Orel Hershiser",
+       "po": 0
+      },
+      "hodgegi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Gil Hodges",
+       "po": 8
+      },
+      "reesepe01": {
+       "a": 4,
+       "e": 0,
+       "name": "Pee Wee Reese",
+       "po": 1
+      },
+      "robinja02": {
+       "a": 1,
+       "e": 0,
+       "name": "Jackie Robinson",
+       "po": 0
+      },
+      "snidedu01": {
+       "a": 0,
+       "e": 0,
+       "name": "Duke Snider",
+       "po": 3
+      },
+      "wheatza01": {
+       "a": 0,
+       "e": 0,
+       "name": "Zack Wheat",
+       "po": 1
+      }
+     },
+     "wp": {}
+    }
+   },
+   "final_grades": {
+    "Frank Chance": {
+     "backfired": 3,
+     "by_type": {
+      "Hit and run": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      },
+      "Left pitcher in": {
+       "backfired": 2,
+       "count": 6,
+       "neutral": 2,
+       "paid_off": 2
+      },
+      "Pitching change": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 1
+      },
+      "Steal": {
+       "backfired": 0,
+       "count": 2,
+       "neutral": 1,
+       "paid_off": 1
+      }
+     },
+     "decisions": 10,
+     "neutral": 3,
+     "paid_off": 4,
+     "team": "CHC"
+    },
+    "Tommy Lasorda": {
+     "backfired": 0,
+     "by_type": {
+      "Pitching change": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 1,
+       "paid_off": 0
+      },
+      "Steal": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 1
+      }
+     },
+     "decisions": 2,
+     "neutral": 1,
+     "paid_off": 1,
+     "team": "LAD"
+    }
+   },
+   "fatigue_end_states": {},
+   "game_recap": "Los Angeles beat Chicago 11-4 in Game 5 of Losers Round 5, Series 2 at Wrigley Field to win the series 4-1. Gil Hodges opened the scoring with a solo home run off Carlos Zambrano in the 2nd. Los Angeles broke it open with five in the 3rd, all off Zambrano: Jackie Robinson singled, Zack Wheat hit a two-run home run, Shohei Ohtani doubled, Duke Snider hit a two-run home run, and Roy Campanella followed with a solo home run. Campanella's three-run home run off Zambrano in the 5th made it 9-0; Sean Marshall relieved, and Campanella finished as the export's Player of the Game (3 for 5, a double, 2 home runs, 4 RBIs, 3 runs). Orel Hershiser took the win (5.1 IP, 2 H, 2 ER, 1 BB, 5 SO) but left hurt in the 6th after walking Mark Grace; Eric Gagne relieved, and after Ron Santo popped out, Sammy Sosa hit a three-run home run, both of the runners Gagne inherited scoring (IR 2/2). Campanella doubled and scored on Pedro Guerrero's single in the 7th, and Guerrero's solo home run off Marshall in the 9th closed the Los Angeles scoring. Ernie Banks's solo home run off Clem Labine in the 9th was Chicago's last run. Zambrano took the loss (4.1 IP, 11 H, 9 ER, 2 BB, 4 SO, 5 HR); Marshall pitched the last 4.2 innings (4 H, 2 ER, 1 WP). Errors: Los Angeles 2 (Hershiser, on Banks's grounder in the 5th; Campanella, a throwing error in the 8th), Chicago 2 (Banks, on Reese's single in the 5th; Santo, on Betts's grounder in the 6th). Double plays: Chicago turned two, both 4-6-3 (Betts in the 4th, Robinson in the 7th), matching Los Angeles's printed GIDP total of 2. Ryne Sandberg stole second off Campanella in the 8th. Chicago is eliminated.",
+   "series_recap": "Los Angeles wins the series 4-1. Losers Bracket, Round 5, Series 2, Game 5 at Wrigley Field. Booked from the single master export file, played by Joe in the app: the report, the box score text, the full CSV block (linescore, batting, pitching, and fielding sections), the native PLAYS (JSON) rows, the narrative play log, the graded play-by-play with its manager decisions and decisions summary, and the full Rec JSON (W LAD|hershor01, L CHC|zambrca01, no save; the Rec extra list reads IR Gagne 2/2, exactly as printed). No save: the save marker appears nowhere in this import markdown, per the standing caution (the strengthened lesson of the L4-03 Game 2 booking), and the booked wls was verified to carry no save in rehearsal and again in the real archive before committing. The export's filename and header date read 2026-12-11, and the Rec's recorded stamp is 2026-12-11T23:08:38Z, 3:08 PM PT on 2026-12-11, and that is the played date the book carries. Los Angeles entered 18-9 in games and 3-1 in series play; Chicago entered 15-10 in games and 3-1 in series play; both clubs carried one series loss, so the loser of this series is eliminated: Chicago is eliminated, the twenty-fifth club out of the tournament, and seven clubs remain. Series runs: Los Angeles 33, Chicago 16. Series MVP (named by the series export and booked under Joe's standing rule): Duke Snider (Los Angeles), 7 for 20, 6 R, 1 2B, 4 HR, 6 RBI, .350. Runner-up: Pedro Guerrero (Los Angeles), 7 for 9, 3 R, 1 2B, 2 HR, 5 RBI, .778. Los Angeles advances to Losers Round 6. Managers: Frank Chance (Chicago) and Tommy Lasorda (Los Angeles). Venue is Wrigley Field, as printed.",
+   "rng_seed": 0,
+   "scoring_plays": [],
+   "injuries": [],
+   "n41": null,
+   "caps_in": {
+    "LAD": {},
+    "CHC": {}
+   },
+   "caps_out": {
+    "LAD": {},
+    "CHC": {}
+   },
+   "detail": "games/L5-02-G5.json"
   }
  ]
 }
