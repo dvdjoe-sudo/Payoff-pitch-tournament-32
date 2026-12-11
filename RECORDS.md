@@ -115,3 +115,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Baltimore Orioles scored 11 against Chicago Cubs in L4-02-G4.
 - Chicago Cubs scored 11 against Baltimore Orioles in L4-02-G5.
 - Los Angeles Dodgers scored 25 against Cleveland Guardians in L4-04-G3.
+- Los Angeles Dodgers scored 10 against Chicago Cubs in L5-02-G3.

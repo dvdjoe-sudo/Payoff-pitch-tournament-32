@@ -8,10 +8,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
+| Duke Snider | Los Angeles Dodgers | 127.0 | 73 | 23 | 24 | 10 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Duke Snider | Los Angeles Dodgers | 120.5 | 69 | 22 | 23 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
 | Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
@@ -21,8 +21,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
+| Hack Wilson | Chicago Cubs | 101.5 | 53 | 14 | 22 | 9 |
 | Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
-| Stan Musial | St. Louis Cardinals | 101.0 | 55 | 20 | 19 | 2 |
 
 ## Cy Young
 
@@ -39,12 +39,12 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
+| Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
 | Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
-| Don Drysdale | Los Angeles Dodgers | 42.9 | 31.2 | 3 | 25 | 7 |
 
 ## Reliever
 
