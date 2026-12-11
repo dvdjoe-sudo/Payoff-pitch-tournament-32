@@ -21,8 +21,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
+| Zack Wheat | Los Angeles Dodgers | 102.0 | 61 | 19 | 17 | 5 |
 | Hack Wilson | Chicago Cubs | 101.5 | 53 | 14 | 22 | 9 |
-| Dale Murphy | Atlanta Braves | 101.0 | 59 | 16 | 21 | 10 |
 
 ## Cy Young
 
@@ -38,13 +38,13 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
+| Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 | Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
-| Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 
 ## Reliever
 
@@ -55,8 +55,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
+| Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Lee Smith | Chicago Cubs | 44.6 | 4 | 11.0 | 14 | 2 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
