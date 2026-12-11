@@ -195,6 +195,18 @@
    "home_runs": 2,
    "winner": "LAD",
    "recap": "Los Angeles beat Chicago 7-2 in the opener of Losers Round 5, Series 2 at Wrigley Field. Sandy Koufax was the export's Player of the Game, going the distance for the win (9.0 IP, 5 H, 2 ER, 3 BB, 12 SO, 1 HR). Los Angeles scored single runs on solo home runs by Duke Snider in the 2nd, Jackie Robinson in the 3rd and Pee Wee Reese in the 5th, all off Fergie Jenkins, and added a fourth in the 7th when Ron Cey singled and Zack Wheat doubled him home. Chicago's only runs came in the bottom of the 7th: Mark Grace doubled and Sammy Sosa hit a two-run home run. Los Angeles closed it with three in the 8th: Shohei Ohtani walked and Snider doubled him home, Cey singled home Snider, and after Kerry Wood relieved Jenkins, Reese singled and Robinson singled home Cey, the one runner Wood inherited, who scored (IR 1/1). Jenkins took the loss (7.2 IP, 10 H, 7 ER, 2 BB, 8 SO, 3 HR); Wood threw 1.1 scoreless innings (3 H, 1 BB, 2 SO). Neither club committed an error and neither club grounded into a double play; the game's only caught stealing was Andre Dawson, thrown out by Roy Campanella on the hit-and-run strikeout in the 7th (play row seq 53, a strikeout-plus-caught-stealing row, not a double play). The loser of this series is eliminated."
+  },
+  {
+   "id": "L5-02-G2",
+   "date": "2026-12-10",
+   "away": "LAD",
+   "home": "CHC",
+   "away_name": "Los Angeles Dodgers",
+   "home_name": "Chicago Cubs",
+   "away_runs": 4,
+   "home_runs": 2,
+   "winner": "LAD",
+   "recap": "Los Angeles beat Chicago 4-2 in Game 2 of Losers Round 5, Series 2 at Wrigley Field. Chicago scored first, on Hack Wilson's solo home run off Clayton Kershaw in the 2nd. All four Los Angeles runs came in the 3rd: Pee Wee Reese singled, Jackie Robinson reached on a forceout and took an extra base on catcher Gabby Hartnett's throwing error, Mookie Betts walked, Shohei Ohtani hit a three-run home run, and Duke Snider followed with a solo home run, all off Mordecai Brown. Ohtani was the export's Player of the Game (3 for 5, 1 HR, 3 RBI). Chicago's second run came in the 5th, when Ryne Sandberg singled and Mark Grace's hit-and-run single scored him from first. Kershaw took the win (5.0 IP, 6 H, 2 ER, 4 BB, 5 SO, 1 HR, 1 HB, 1 WP); Jim Brewer (1.0 IP, 1 SO) and Eric Gagne (1.1 IP, 2 BB, 2 SO) each earned a hold, and Kenley Jansen earned the save (1.2 IP, 0 H, 0 ER, 3 SO), stranding the two runners he inherited in the 8th; Brewer also stranded both runners he inherited in the 6th. Brown went the distance in defeat (9.0 IP, 9 H, 4 R, 4 ER, 3 BB, 9 SO, 2 HR, 1 HB, 1 WP). Both benches were warned in the 1st inning, after Brown hit Robinson and Kershaw hit Sandberg. Chicago committed two errors (Hartnett's throw in the 3rd and Ron Santo's in the 4th); Los Angeles committed none. The game's only double play was Sandberg's 4-6-3 in the 2nd, matching Chicago's printed GIDP total of 1. The loser of this series is eliminated."
   }
  ],
  "undated": [],
