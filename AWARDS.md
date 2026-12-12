@@ -37,14 +37,14 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
+| Roger Clemens | Boston Red Sox | 53.0 | 40.0 | 3 | 52 | 13 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
-| Roger Clemens | Boston Red Sox | 49.3 | 32.0 | 3 | 44 | 9 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
-| Carl Hubbell | San Francisco Giants | 45.2 | 31.1 | 4 | 17 | 6 |
 | Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
+| Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 
 ## Reliever
 
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
-| Jonathan Papelbon | Boston Red Sox | 38.1 | 4 | 10.0 | 14 | 5 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |
+| Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
