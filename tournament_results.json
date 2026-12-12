@@ -62,22 +62,22 @@
    "name": "Detroit Tigers",
    "index": 922.1,
    "game_wins": 16,
-   "game_losses": 12,
+   "game_losses": 13,
    "series_wins": 3,
-   "series_losses": 1,
-   "eliminated": false,
+   "series_losses": 2,
+   "eliminated": true,
    "champion": false,
-   "bracket": "losers",
-   "losses": 1
+   "bracket": "eliminated",
+   "losses": 2
   },
   {
    "seed": 5,
    "code": "STL",
    "name": "St. Louis Cardinals",
    "index": 872.1,
-   "game_wins": 24,
+   "game_wins": 25,
    "game_losses": 13,
-   "series_wins": 5,
+   "series_wins": 6,
    "series_losses": 1,
    "eliminated": false,
    "champion": false,
@@ -3655,18 +3655,19 @@
    },
    "wins": {
     "DET": 2,
-    "STL": 3
+    "STL": 4
    },
    "games": [
     "L6-02-G1",
     "L6-02-G2",
     "L6-02-G3",
     "L6-02-G4",
-    "L6-02-G5"
+    "L6-02-G5",
+    "L6-02-G6"
    ],
-   "status": "in-progress",
-   "winner": null,
-   "loser": null,
+   "status": "complete",
+   "winner": "STL",
+   "loser": "DET",
    "formation": {
     "rule": "reseed-high-vs-low",
     "pool": "Winners of Losers Round 5, plus the losers of Winners Round 4 dropping in",
@@ -3676,7 +3677,19 @@
    "feeder_labels": [
     "Reseeded pool: Winners of Losers Round 5, plus the losers of Winners Round 4 dropping in. Paired highest surviving seed vs lowest.",
     "Forms when Losers Round 5 and Winners Round 4 are complete."
-   ]
+   ],
+   "mvp": {
+    "team": "STL",
+    "player_id": "medwijo01",
+    "name": "Joe Medwick",
+    "line": "9 for 24, 8 R, 2 2B, 2 HR, 6 RBI,.375"
+   },
+   "mvp_runner_up": {
+    "team": "STL",
+    "player_id": "musiast01",
+    "name": "Stan Musial",
+    "line": "11 for 25, 4 R, 2 2B, 2 HR, 5 RBI,.440"
+   }
   },
   {
    "id": "L7-01",
@@ -265022,6 +265035,840 @@
      }
     }
    }
+  },
+  {
+   "id": "L6-02-G6",
+   "series_id": "L6-02",
+   "game_in_series": 6,
+   "date": "2026-12-12",
+   "away": "DET",
+   "home": "STL",
+   "teams": {
+    "DET": "Detroit Tigers",
+    "STL": "St. Louis Cardinals"
+   },
+   "score": {
+    "DET": 1,
+    "STL": 14
+   },
+   "line": {
+    "DET": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "STL": [
+     0,
+     0,
+     2,
+     3,
+     2,
+     0,
+     7,
+     0
+    ]
+   },
+   "winner": "STL",
+   "wls": {
+    "W": {
+     "team": "STL",
+     "player_id": "worreto01",
+     "name": "Todd Worrell"
+    },
+    "L": {
+     "team": "DET",
+     "player_id": "lopezau01",
+     "name": "Aurelio Lopez"
+    },
+    "S": {
+     "team": "STL",
+     "player_id": "isrinja01",
+     "name": "Jason Isringhausen"
+    }
+   },
+   "resolutions": null,
+   "batting": [
+    {
+     "team": "DET",
+     "player_id": "cobbty01",
+     "name": "Ty Cobb",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 1,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "whitalo01",
+     "name": "Lou Whitaker",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "kalinal01",
+     "name": "Al Kaline",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "greenha01",
+     "name": "Hank Greenberg",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "crawfsa01",
+     "name": "Sam Crawford",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "veachbo01",
+     "name": "Bobby Veach",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "freehbi01",
+     "name": "Bill Freehan",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "kellge01",
+     "name": "George Kell",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "DET",
+     "player_id": "trammal01",
+     "name": "Alan Trammell",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "smithoz01",
+     "name": "Ozzie Smith",
+     "lineup_slot": 1,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 0,
+     "h": 0,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 1,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "musiast01",
+     "name": "Stan Musial",
+     "lineup_slot": 2,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 1,
+     "h": 2,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 1,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "hornsro01",
+     "name": "Rogers Hornsby",
+     "lineup_slot": 3,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 2,
+     "h": 3,
+     "doubles": 1,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "pujolal01",
+     "name": "Albert Pujols",
+     "lineup_slot": 4,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 5,
+     "r": 1,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 0,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "brocklo01",
+     "name": "Lou Brock",
+     "lineup_slot": 5,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 2,
+     "h": 2,
+     "doubles": 0,
+     "triples": 1,
+     "hr": 0,
+     "rbi": 2,
+     "bb": 0,
+     "k": 1,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 1,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "medwijo01",
+     "name": "Joe Medwick",
+     "lineup_slot": 6,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 3,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 2,
+     "bb": 0,
+     "k": 1,
+     "hbp": 1,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "mcgwima01",
+     "name": "Mark McGwire",
+     "lineup_slot": 7,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 2,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 3,
+     "bb": 1,
+     "k": 2,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "molinya01",
+     "name": "Yadier Molina",
+     "lineup_slot": 8,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 4,
+     "r": 2,
+     "h": 2,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 0,
+     "rbi": 1,
+     "bb": 0,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    },
+    {
+     "team": "STL",
+     "player_id": "boyerke01",
+     "name": "Ken Boyer",
+     "lineup_slot": 9,
+     "entry_order": 1,
+     "is_substitute": false,
+     "ab": 3,
+     "r": 1,
+     "h": 1,
+     "doubles": 0,
+     "triples": 0,
+     "hr": 1,
+     "rbi": 4,
+     "bb": 1,
+     "k": 0,
+     "hbp": 0,
+     "sb": 0,
+     "cs": 0,
+     "sac": 0,
+     "sf": 0,
+     "gidp": 0,
+     "ibb": null
+    }
+   ],
+   "pitching": [
+    {
+     "team": "DET",
+     "player_id": "newhoha01",
+     "name": "Hal Newhouser",
+     "appearance_order": 1,
+     "outs": 6,
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 3,
+     "hr": 0,
+     "hb": 0,
+     "bf": 7,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "DET",
+     "player_id": "lopezau01",
+     "name": "Aurelio Lopez",
+     "appearance_order": 2,
+     "outs": 3,
+     "h": 5,
+     "r": 5,
+     "er": 4,
+     "bb": 0,
+     "k": 0,
+     "hr": 1,
+     "hb": 0,
+     "bf": 9,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "DET",
+     "player_id": "troutdi01",
+     "name": "Dizzy Trout",
+     "appearance_order": 3,
+     "outs": 10,
+     "h": 7,
+     "r": 9,
+     "er": 9,
+     "bb": 2,
+     "k": 1,
+     "hr": 2,
+     "hb": 1,
+     "bf": 20,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "DET",
+     "player_id": "hernawi01",
+     "name": "Willie Hernandez",
+     "appearance_order": 4,
+     "outs": 5,
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 1,
+     "k": 2,
+     "hr": 0,
+     "hb": 0,
+     "bf": 7,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "STL",
+     "player_id": "gibsobo01",
+     "name": "Bob Gibson",
+     "appearance_order": 1,
+     "outs": 6,
+     "h": 2,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 0,
+     "hr": 0,
+     "hb": 0,
+     "bf": 8,
+     "entry_diff": null,
+     "entry_inning": 1
+    },
+    {
+     "team": "STL",
+     "player_id": "worreto01",
+     "name": "Todd Worrell",
+     "appearance_order": 2,
+     "outs": 3,
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 2,
+     "hr": 0,
+     "hb": 0,
+     "bf": 4,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "STL",
+     "player_id": "suttebr01",
+     "name": "Bruce Sutter",
+     "appearance_order": 3,
+     "outs": 3,
+     "h": 1,
+     "r": 1,
+     "er": 0,
+     "bb": 1,
+     "k": 1,
+     "hr": 0,
+     "hb": 0,
+     "bf": 6,
+     "entry_diff": null,
+     "entry_inning": null
+    },
+    {
+     "team": "STL",
+     "player_id": "isrinja01",
+     "name": "Jason Isringhausen",
+     "appearance_order": 4,
+     "outs": 15,
+     "h": 2,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "k": 5,
+     "hr": 0,
+     "hb": 0,
+     "bf": 16,
+     "entry_diff": null,
+     "entry_inning": null
+    }
+   ],
+   "errors_by": [
+    {
+     "errors": 1,
+     "name": "Lou Whitaker",
+     "player_id": "whitalo01",
+     "team": "DET"
+    },
+    {
+     "errors": 1,
+     "name": "Ozzie Smith",
+     "player_id": "smithoz01",
+     "team": "STL"
+    }
+   ],
+   "team_errors": {
+    "DET": 1,
+    "STL": 1
+   },
+   "defense": {
+    "DET": {
+     "pb": {},
+     "players": {
+      "cobbty01": {
+       "a": 0,
+       "e": 0,
+       "name": "Ty Cobb",
+       "po": 3
+      },
+      "freehbi01": {
+       "a": 0,
+       "e": 0,
+       "name": "Bill Freehan",
+       "po": 6
+      },
+      "greenha01": {
+       "a": 0,
+       "e": 0,
+       "name": "Hank Greenberg",
+       "po": 7
+      },
+      "kalinal01": {
+       "a": 0,
+       "e": 0,
+       "name": "Al Kaline",
+       "po": 2
+      },
+      "kellge01": {
+       "a": 2,
+       "e": 0,
+       "name": "George Kell",
+       "po": 0
+      },
+      "trammal01": {
+       "a": 2,
+       "e": 0,
+       "name": "Alan Trammell",
+       "po": 0
+      },
+      "troutdi01": {
+       "a": 1,
+       "e": 0,
+       "name": "Dizzy Trout",
+       "po": 0
+      },
+      "veachbo01": {
+       "a": 0,
+       "e": 0,
+       "name": "Bobby Veach",
+       "po": 5
+      },
+      "whitalo01": {
+       "a": 1,
+       "e": 1,
+       "name": "Lou Whitaker",
+       "po": 1
+      }
+     }
+    },
+    "STL": {
+     "pb": {},
+     "players": {
+      "boyerke01": {
+       "a": 0,
+       "e": 0,
+       "name": "Ken Boyer",
+       "po": 2
+      },
+      "brocklo01": {
+       "a": 0,
+       "e": 0,
+       "name": "Lou Brock",
+       "po": 1
+      },
+      "hornsro01": {
+       "a": 3,
+       "e": 0,
+       "name": "Rogers Hornsby",
+       "po": 2
+      },
+      "medwijo01": {
+       "a": 0,
+       "e": 0,
+       "name": "Joe Medwick",
+       "po": 3
+      },
+      "molinya01": {
+       "a": 0,
+       "e": 0,
+       "name": "Yadier Molina",
+       "po": 8
+      },
+      "musiast01": {
+       "a": 0,
+       "e": 0,
+       "name": "Stan Musial",
+       "po": 3
+      },
+      "pujolal01": {
+       "a": 0,
+       "e": 0,
+       "name": "Albert Pujols",
+       "po": 7
+      },
+      "smithoz01": {
+       "a": 3,
+       "e": 1,
+       "name": "Ozzie Smith",
+       "po": 1
+      }
+     }
+    }
+   },
+   "final_grades": {
+    "Sparky Anderson": {
+     "backfired": 1,
+     "by_type": {
+      "Left pitcher in": {
+       "backfired": 1,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 0
+      },
+      "Pitching change": {
+       "backfired": 0,
+       "count": 2,
+       "neutral": 0,
+       "paid_off": 2
+      }
+     },
+     "decisions": 3,
+     "neutral": 0,
+     "paid_off": 2,
+     "team": "DET"
+    },
+    "Tony La Russa": {
+     "backfired": 0,
+     "by_type": {
+      "Hit and run": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 0,
+       "paid_off": 1
+      },
+      "Left pitcher in": {
+       "backfired": 0,
+       "count": 3,
+       "neutral": 1,
+       "paid_off": 2
+      },
+      "Pitching change": {
+       "backfired": 0,
+       "count": 2,
+       "neutral": 1,
+       "paid_off": 1
+      },
+      "Steal": {
+       "backfired": 0,
+       "count": 1,
+       "neutral": 1,
+       "paid_off": 0
+      }
+     },
+     "decisions": 7,
+     "neutral": 3,
+     "paid_off": 4,
+     "team": "STL"
+    }
+   },
+   "fatigue_end_states": {},
+   "game_recap": "St. Louis routed Detroit 14-1 in Game 6 of Losers Round 6, Series 2 at Busch Stadium to win the series 4-2 and eliminate the Tigers. Bob Gibson and Hal Newhouser each threw two scoreless innings, and St. Louis broke through in the 3rd against Aurelio Lopez: Yadier Molina scored on Stan Musial's double, and Rogers Hornsby singled Musial home. Todd Worrell, who pitched a scoreless 3rd, took the win as the pitcher of record when the Cardinals took the lead in the bottom of that inning. Detroit's only run came in the 4th off Bruce Sutter and carried no RBI: Sam Crawford scored as George Kell reached on Ozzie Smith's error. Sutter is charged with a hold, exactly as printed in the Rec extra list. In the bottom of the 4th, Joe Medwick reached on Lou Whitaker's error and Mark McGwire, the export's Player of the Game, hit a three-run home run off Lopez, who took the loss (1.0 IP, 9 BF, 5 H, 5 R, 4 ER, 0 BB, 0 SO, 1 HR). Dizzy Trout relieved, and Medwick hit a two-run home run off him in the 5th. Jason Isringhausen threw the final five innings (5.0 IP, 16 BF, 2 H, 0 ER, 5 SO) and earned the save as printed, entering in the 5th with the score 7-1. St. Louis put the game away with seven runs in the 7th off Trout: Lou Brock tripled home Hornsby and Albert Pujols, Medwick was hit by a pitch, Molina singled Brock home, and Ken Boyer hit a grand slam. Trout's line reads 3.1 IP, 20 BF, 7 H, 9 R, 9 ER, 2 BB, 1 HB, 1 SO, 2 HR, with one wild pitch as printed in the box; Willie Hernandez threw the last 1.2 scoreless innings for Detroit. Medwick finished 1 for 4 with the home run, 2 RBI, three runs scored and a hit by pitch; McGwire went 1 for 4 with the three-run homer, 3 RBI, two runs and a walk; Boyer drove in four with the grand slam; Hornsby went 3 for 5 with a double, an RBI and two runs scored; Musial went 2 for 4 with a double, an RBI, a run, a walk and a stolen base. Bill Freehan went 2 for 4 for Detroit. Errors: one for each club, Whitaker for Detroit and Ozzie Smith for St. Louis, confirmed by the play rows' rebuilt error count (DET 1 / STL 1). Double plays: one DP-coded row, Ty Cobb's 6-4-3 in the 7th, matching Detroit's printed GIDP total of 1 (St. Louis 0), so there is no GIDP-practice divergence to document in this game. There were no caught stealings and no passed balls. St. Louis wins the series 4-2; Detroit is eliminated.",
+   "series_recap": "St. Louis wins the series 4-2 and advances to Losers Round 7 (L7-01), where it meets the L6-01 winner. Losers Bracket, Round 6, Series 2, Game 6 at Busch Stadium. Booked from the single master export file, played by Joe in the app: the report, the box score text, the full CSV block (linescore, batting, pitching, and fielding sections, inside the game's Rec record), the native PLAYS (JSON) rows, the narrative play log, the graded play-by-play with its manager decisions and decisions summary, and the full Rec JSON (W STL|worreto01, L DET|lopezau01, S STL|isrinja01; the Rec extra list reads H Sutter, exactly as printed). The save is credited in the decisions line only, per the standing caution (the strengthened lesson of the L4-03 Game 2 booking), and the booked wls verified to carry the save in rehearsal and again in the real archive before committing. The export's filename and header date read 2026-12-12, and the Rec's recorded stamp is 2026-12-12T19:19:11Z, 11:19 AM PT on 2026-12-12, and that is the played date the book carries. The series master export was cross-checked against the six game exports and agreed in every field checked: all six finals and decisions, the bundled per-game Recs (score, decisions, extra lists, batting and pitching arrays, CSV blocks), and the printed series totals tables. Series MVP, named by the series master export and booked under Joe's standing rule of 2026-11-15 (the export's MVP is the MVP): Joe Medwick (STL), 9 for 24, 8 R, 2 2B, 2 HR, 6 RBI,.375, every component verified from the six games' Rec batting arrays. Runner-up: Stan Musial (STL), 11 for 25, 4 R, 2 2B, 2 HR, 5 RBI,.440. Series runs: St. Louis 40, Detroit 25. Detroit is eliminated, the twenty-seventh club out of the tournament; five clubs remain. Availability for this game, from Game 5's outs: Chris Carpenter (16 outs), Jack Morris (15 outs) and John Hiller (9 outs) were unavailable under the convention and none pitched; Lindy McDaniel (8 outs in Game 5) sat in the 6-to-8-out cap band, capped at 3 outs, and did not pitch.",
+   "rng_seed": 0,
+   "scoring_plays": [],
+   "injuries": [],
+   "n41": null,
+   "caps_in": {
+    "DET": {},
+    "STL": {}
+   },
+   "caps_out": {
+    "DET": {},
+    "STL": {}
+   },
+   "detail": "games/L6-02-G6.json"
   }
  ]
 }
