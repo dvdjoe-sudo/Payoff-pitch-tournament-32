@@ -9,20 +9,20 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
+| Rogers Hornsby | St. Louis Cardinals | 145.5 | 81 | 26 | 27 | 6 |
 | Albert Pujols | St. Louis Cardinals | 144.5 | 73 | 34 | 26 | 7 |
-| Rogers Hornsby | St. Louis Cardinals | 142.5 | 79 | 26 | 26 | 6 |
-| Stan Musial | St. Louis Cardinals | 142.5 | 81 | 25 | 25 | 4 |
+| Stan Musial | St. Louis Cardinals | 144.0 | 82 | 25 | 25 | 4 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
+| Ozzie Smith | St. Louis Cardinals | 137.0 | 69 | 28 | 24 | 2 |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
-| Ozzie Smith | St. Louis Cardinals | 134.0 | 67 | 27 | 24 | 2 |
+| Bill Freehan | Detroit Tigers | 127.5 | 71 | 23 | 29 | 9 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
 | Ken Boyer | St. Louis Cardinals | 123.0 | 69 | 25 | 22 | 9 |
-| Bill Freehan | Detroit Tigers | 122.5 | 68 | 22 | 28 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Eddie Collins | Chicago White Sox | 114.5 | 62 | 20 | 17 | 4 |
-| Ty Cobb | Detroit Tigers | 114.5 | 68 | 25 | 12 | 4 |
+| Ty Cobb | Detroit Tigers | 116.5 | 69 | 25 | 13 | 4 |
+| Hank Greenberg | Detroit Tigers | 116.0 | 61 | 19 | 28 | 7 |
 
 ## Cy Young
 
@@ -42,9 +42,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
+| Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Carl Hubbell | San Francisco Giants | 46.6 | 45.0 | 4 | 23 | 15 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
-| Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 
 ## Reliever
 
@@ -58,8 +58,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 51.8 | 2 | 23.1 | 14 | 7 |
+| Lindy McDaniel | St. Louis Cardinals | 50.2 | 1 | 31.2 | 26 | 19 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Lindy McDaniel | St. Louis Cardinals | 46.7 | 1 | 29.0 | 23 | 17 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | Willie Hernandez | Detroit Tigers | 41.1 | 3 | 15.1 | 11 | 6 |
