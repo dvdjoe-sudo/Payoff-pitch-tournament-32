@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Duke Snider | Los Angeles Dodgers | 165.0 | 97 | 31 | 29 | 13 |
-| Stan Musial | St. Louis Cardinals | 159.5 | 90 | 28 | 27 | 4 |
+| Stan Musial | St. Louis Cardinals | 176.0 | 100 | 30 | 31 | 6 |
+| Duke Snider | Los Angeles Dodgers | 166.0 | 97 | 31 | 29 | 13 |
+| Albert Pujols | St. Louis Cardinals | 158.0 | 81 | 37 | 28 | 8 |
 | Rogers Hornsby | St. Louis Cardinals | 154.0 | 86 | 28 | 28 | 6 |
-| Albert Pujols | St. Louis Cardinals | 149.5 | 76 | 35 | 27 | 7 |
+| Ozzie Smith | St. Louis Cardinals | 150.0 | 78 | 30 | 26 | 3 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
+| Ken Boyer | St. Louis Cardinals | 142.5 | 79 | 29 | 27 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Ozzie Smith | St. Louis Cardinals | 142.0 | 73 | 29 | 24 | 2 |
-| Ken Boyer | St. Louis Cardinals | 132.5 | 73 | 26 | 26 | 10 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
 | Barry Bonds | San Francisco Giants | 126.5 | 70 | 20 | 23 | 10 |
+| Joe Medwick | St. Louis Cardinals | 126.0 | 72 | 20 | 27 | 6 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
-| Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Shohei Ohtani | Los Angeles Dodgers | 123.5 | 69 | 22 | 27 | 11 |
-| Zack Wheat | Los Angeles Dodgers | 123.0 | 74 | 21 | 22 | 6 |
+| Zack Wheat | Los Angeles Dodgers | 125.0 | 76 | 21 | 22 | 6 |
+| Jackie Robinson | Los Angeles Dodgers | 124.0 | 64 | 27 | 22 | 4 |
 
 ## Cy Young
 
@@ -54,15 +54,15 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | --- | --- | --- | --- | --- | --- | --- |
 | Jason Isringhausen | St. Louis Cardinals | 114.1 | 11 | 29.0 | 29 | 7 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
+| Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Ryan Helsley | St. Louis Cardinals | 53.9 | 2 | 24.0 | 16 | 7 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 50.9 | 3 | 18.0 | 26 | 7 |
-| Lindy McDaniel | St. Louis Cardinals | 50.2 | 1 | 31.2 | 26 | 19 |
+| Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
-| Clem Labine | Los Angeles Dodgers | 44.1 | 2 | 18.2 | 22 | 8 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Hoyt Wilhelm | San Francisco Giants | 41.1 | 1 | 21.1 | 21 | 10 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
