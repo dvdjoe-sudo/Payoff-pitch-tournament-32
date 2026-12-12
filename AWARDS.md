@@ -18,11 +18,11 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Jackie Robinson | Los Angeles Dodgers | 140.5 | 73 | 29 | 27 | 5 |
+| Babe Ruth | New York Yankees | 139.5 | 73 | 27 | 29 | 12 |
 | Zack Wheat | Los Angeles Dodgers | 135.5 | 82 | 23 | 24 | 6 |
 | Mookie Betts | Los Angeles Dodgers | 134.0 | 75 | 26 | 26 | 8 |
 | Roy Campanella | Los Angeles Dodgers | 134.0 | 81 | 24 | 27 | 11 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
-| Joe Medwick | St. Louis Cardinals | 129.0 | 73 | 20 | 27 | 6 |
 
 ## Cy Young
 
@@ -36,7 +36,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Sandy Koufax | Los Angeles Dodgers | 69.5 | 72.0 | 3 | 65 | 23 |
 | Don Drysdale | Los Angeles Dodgers | 68.9 | 57.2 | 4 | 47 | 15 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
-| Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
+| Roger Clemens | Boston Red Sox | 64.4 | 54.2 | 4 | 62 | 20 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Clayton Kershaw | Los Angeles Dodgers | 63.1 | 51.2 | 5 | 47 | 17 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |

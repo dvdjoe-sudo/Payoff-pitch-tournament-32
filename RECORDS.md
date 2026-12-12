@@ -129,3 +129,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - San Francisco Giants scored 11 against Los Angeles Dodgers in L6-01-G6.
 - St. Louis Cardinals scored 12 against Los Angeles Dodgers in L7-01-G3.
 - New York Yankees scored 10 against Boston Red Sox in W5-01-G1.
+- New York Yankees scored 11 against Boston Red Sox in W5-01-G2.

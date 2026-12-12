@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 330,
+ "games_played": 331,
  "next_up": {
   "series_id": "W5-01",
-  "game_in_series": 2,
-  "home": "NYY",
-  "away": "BOS",
-  "home_name": "New York Yankees",
-  "away_name": "Boston Red Sox",
+  "game_in_series": 3,
+  "home": "BOS",
+  "away": "NYY",
+  "home_name": "Boston Red Sox",
+  "away_name": "New York Yankees",
   "starters": {}
  },
  "games": [
@@ -5291,6 +5291,22 @@
    "recap": "New York beat Boston 10-8 in the opener of the Winners Bracket Final at Yankee Stadium. Lou Gehrig was the export's Player of the Game (2 for 5, a double, a home run, 4 RBI, 2 runs scored); his three-run home run in the bottom of the 8th was the decisive play. Boston struck first: Dwight Evans hit a solo home run off Whitey Ford in the 2nd. New York answered in the bottom half: Joe DiMaggio walked, Alex Rodriguez forced him at second, Yogi Berra singled, and Willie Randolph singled Rodriguez home. The Yankees scored three in the 3rd off Pedro Martinez: Babe Ruth was hit by a pitch, Gehrig doubled him home, Mickey Mantle singled Gehrig home, DiMaggio doubled, and Rodriguez's groundout scored Mantle. Nomar Garciaparra's solo home run off Ford in the 4th made it 4-2. Boston took the lead with five in the 6th: Garciaparra doubled off Ford; David Robertson relieved and gave up Carlton Fisk's run-scoring double, walks to Tris Speaker and Ted Williams, and David Ortiz's grand slam; Dave Righetti relieved Robertson and finished the inning. Robertson is charged with the blown save as printed, and with one inherited runner, who scored (IR 1/1: Garciaparra, aboard at second when Robertson entered). Boston added one in the 8th: Evans doubled, Wade Boggs sacrificed him to third, and Garciaparra singled him home. New York scored six in the bottom of the 8th to win it: Dick Radatz relieved Martinez, struck out DiMaggio, walked Rodriguez, and gave up a single to Berra and Randolph's three-run home run; Koji Uehara relieved Radatz, walked Derek Jeter, gave up a single to Aaron Judge and a forceout grounder to Ruth, and Gehrig hit the three-run home run that put New York ahead. Uehara took the loss (0.1 IP, 4 BF, 2 H, 3 R, 3 ER, 1 BB, 0 SO, 1 HR) and is charged with the blown save as printed. Tom Burgmeier retired Mantle to end the 8th. Righetti took the win (2.2 IP, 14 BF, 3 H, 1 R, 1 ER, 2 BB, 2 SO); he hit Fisk with a pitch in the 7th. Mariano Rivera worked a scoreless 9th for the save (1.0 IP, 3 BF, 0 H, 0 ER). Garciaparra went 3 for 5 with a double, a home run, 2 RBI and 2 runs scored for Boston; Evans went 3 for 5 with a double, a home run and 2 runs scored. Neither club committed an error, and there were no double plays, no stolen bases, no wild pitches and no passed balls. Boggs's sacrifice bunt in the 8th was the game's only sacrifice.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W5-01-G1"
+  },
+  {
+   "id": "W5-01-G2",
+   "series_id": "W5-01",
+   "game_in_series": 2,
+   "date": "2026-12-12",
+   "away": "BOS",
+   "home": "NYY",
+   "away_name": "Boston Red Sox",
+   "home_name": "New York Yankees",
+   "away_runs": 1,
+   "home_runs": 11,
+   "winner": "NYY",
+   "recap": "New York beat Boston 11-1 in Game 2 of the Winners Bracket Final at Yankee Stadium. Red Ruffing was the export's Player of the Game: a complete game (9.0 IP, 32 BF, 4 H, 1 R, 1 ER, 2 BB, 4 SO, 1 HR). New York scored in the 1st: Derek Jeter singled, Babe Ruth reached on Wade Boggs's error, and Lou Gehrig singled Jeter home. David Ortiz tied it with a solo home run off Ruffing in the 2nd. Yogi Berra put New York back ahead with a solo home run off Roger Clemens in the bottom half; Willie Randolph reached on Nomar Garciaparra's error later in the inning but was stranded. Berra homered again in the 4th, Jeter walked, and Aaron Judge hit a two-run home run to make it 5-1. In the 7th, Ruth singled off Clemens, Gehrig's groundout advanced him, and Mickey Mantle singled him home; Dick Radatz relieved Clemens and struck out Bernie Williams. Williams had replaced Joe DiMaggio at center field for defense in the top of the 7th, Casey Stengel's only graded decision of the game, and it paid off. New York scored five in the 8th, all off Radatz: Alex Rodriguez and Berra singled, Randolph struck out, Jeter walked, Judge walked to force in Rodriguez, and Ruth hit a grand slam. Radatz is charged with one inherited runner, who did not score (IR 1/0: Mantle, aboard at first when Radatz entered in the 7th). Bob Stanley relieved Radatz, gave up singles to Gehrig and Mantle, and Williams grounded into a double play to end the inning. Clemens took the loss (6.2 IP, 32 BF, 7 H, 6 R, 6 ER, 3 BB, 7 SO, 3 HR, two of them Berra's). Berra went 3 for 4 with two home runs, 2 RBI and 3 runs scored; Ruth went 2 for 4 with the grand slam, 4 RBI and 2 runs scored; Judge drove in 3. Boston's four hits were singles by Jimmie Foxx and Dwight Evans, Tris Speaker's double, and Ortiz's home run. Boston committed both of the game's errors (Boggs in the 1st, Garciaparra in the 2nd); New York committed none. The two double plays were Boggs's 6-4-3 grounder in the 2nd and Williams's 3-4-3 grounder in the 8th. There were no stolen bases, no caught stealing, no hit batsmen, no sacrifices, no wild pitches and no passed balls.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W5-01-G2"
   }
  ]
 }
