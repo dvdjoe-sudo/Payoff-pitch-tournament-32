@@ -13,8 +13,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Albert Pujols | St. Louis Cardinals | 147.5 | 75 | 35 | 26 | 7 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
+| Duke Snider | Los Angeles Dodgers | 137.5 | 79 | 25 | 26 | 11 |
 | Ozzie Smith | St. Louis Cardinals | 137.0 | 69 | 28 | 24 | 2 |
-| Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
 | Ken Boyer | St. Louis Cardinals | 132.5 | 73 | 26 | 26 | 10 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
@@ -37,14 +37,14 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
+| Sandy Koufax | Los Angeles Dodgers | 59.0 | 56.1 | 3 | 51 | 17 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
-| Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
+| Christy Mathewson | San Francisco Giants | 48.0 | 49.0 | 3 | 47 | 21 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Carl Hubbell | San Francisco Giants | 46.6 | 45.0 | 4 | 23 | 15 |
-| Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
 
 ## Reliever
 
@@ -61,9 +61,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Lindy McDaniel | St. Louis Cardinals | 50.2 | 1 | 31.2 | 26 | 19 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
+| Kenley Jansen | Los Angeles Dodgers | 42.6 | 3 | 13.1 | 21 | 5 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
-| Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
+| Robb Nen | San Francisco Giants | 38.7 | 5 | 9.1 | 10 | 6 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
-| Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
