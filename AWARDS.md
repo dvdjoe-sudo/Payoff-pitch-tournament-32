@@ -9,8 +9,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Duke Snider | Los Angeles Dodgers | 165.0 | 97 | 31 | 29 | 13 |
-| Stan Musial | St. Louis Cardinals | 155.5 | 88 | 27 | 27 | 4 |
-| Rogers Hornsby | St. Louis Cardinals | 153.0 | 85 | 28 | 28 | 6 |
+| Stan Musial | St. Louis Cardinals | 159.5 | 90 | 28 | 27 | 4 |
+| Rogers Hornsby | St. Louis Cardinals | 154.0 | 86 | 28 | 28 | 6 |
 | Albert Pujols | St. Louis Cardinals | 149.5 | 76 | 35 | 27 | 7 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
@@ -21,8 +21,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Shohei Ohtani | Los Angeles Dodgers | 122.5 | 68 | 22 | 27 | 11 |
-| Zack Wheat | Los Angeles Dodgers | 121.0 | 73 | 21 | 21 | 6 |
+| Shohei Ohtani | Los Angeles Dodgers | 123.5 | 69 | 22 | 27 | 11 |
+| Zack Wheat | Los Angeles Dodgers | 123.0 | 74 | 21 | 22 | 6 |
 
 ## Cy Young
 
@@ -37,12 +37,12 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Sandy Koufax | Los Angeles Dodgers | 64.3 | 67.0 | 3 | 60 | 22 |
+| Clayton Kershaw | Los Angeles Dodgers | 63.1 | 51.2 | 5 | 47 | 17 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Don Drysdale | Los Angeles Dodgers | 53.1 | 48.2 | 3 | 41 | 15 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
-| Clayton Kershaw | Los Angeles Dodgers | 48.6 | 44.2 | 4 | 40 | 17 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
 
@@ -58,7 +58,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Ryan Helsley | St. Louis Cardinals | 53.9 | 2 | 24.0 | 16 | 7 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
-| Kenley Jansen | Los Angeles Dodgers | 52.4 | 3 | 18.0 | 26 | 6 |
+| Kenley Jansen | Los Angeles Dodgers | 50.9 | 3 | 18.0 | 26 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 50.2 | 1 | 31.2 | 26 | 19 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |

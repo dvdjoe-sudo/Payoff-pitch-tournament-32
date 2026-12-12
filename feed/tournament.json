@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 324,
+ "games_played": 325,
  "next_up": {
   "series_id": "L7-01",
-  "game_in_series": 2,
-  "home": "STL",
-  "away": "LAD",
-  "home_name": "St. Louis Cardinals",
-  "away_name": "Los Angeles Dodgers",
+  "game_in_series": 3,
+  "home": "LAD",
+  "away": "STL",
+  "home_name": "Los Angeles Dodgers",
+  "away_name": "St. Louis Cardinals",
   "starters": {}
  },
  "games": [
@@ -5195,6 +5195,22 @@
    "recap": "St. Louis beat Los Angeles 5-2 in the opener of Losers Round 7 at Busch Stadium. Bob Gibson was the export's Player of the Game (7.0 IP, 6 H, 2 ER, 3 BB, 9 SO, 1 HR). Los Angeles scored both of its runs in the 3rd off Gibson: Roy Campanella hit a solo home run, Ron Cey singled, and Zack Wheat tripled Cey home. Sandy Koufax held St. Louis scoreless into the 6th, when Jim Edmonds walked and Joe Medwick singled; Jim Brewer relieved Koufax, Mark McGwire pinch-hit for Enos Slaughter, and McGwire hit a three-run home run. Brewer took the loss (0.1 IP, 4 BF, 2 H, 2 R, 2 ER, 1 BB, 0 SO, 1 HR) and is charged with the blown save as printed; both of his inherited runners scored (IR 2/2). Koufax's line reads 5.2 IP, 24 BF, 5 H, 2 R, 2 ER, 3 BB, 4 SO. St. Louis added two in the 7th off Kenley Jansen: Ozzie Smith doubled, Stan Musial doubled him home, and Albert Pujols singled Musial home. Jansen (2.0 IP, 9 BF, 3 H, 1 R, 1 ER, 0 BB, 3 SO) is charged with one inherited runner, who scored (IR 1/1). Al Brazle retired the only batter he faced in the 8th and Ryan Helsley threw 0.2 scoreless (3 BF, 1 H, 2 SO); each is credited with a hold, exactly as printed in the Rec extra list. Jason Isringhausen took the 9th for the save (1.0 IP, 4 BF, 0 H, 0 ER, 1 BB, 1 SO). Ozzie Smith went 3 for 5 with a double, a run, a stolen base and a caught stealing; Campanella went 2 for 4 with the home run for Los Angeles. Substitutes: McGwire pinch-hit in the 6th and stayed in the game; Red Schoendienst replaced Rogers Hornsby at second base for defense in the 7th; Ted Simmons pinch-hit for Yadier Molina in the 8th and caught the 9th. Los Angeles's two double plays (Snider, 6-4-3 in the 2nd, and Cey, 4-6-3 in the 5th) match its printed GIDP total of 2, so there is no GIDP-practice divergence to document in this game. Neither club committed an error. There were no wild pitches, no passed balls and no hit batsmen. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L7-01-G1"
+  },
+  {
+   "id": "L7-01-G2",
+   "series_id": "L7-01",
+   "game_in_series": 2,
+   "date": "2026-12-12",
+   "away": "LAD",
+   "home": "STL",
+   "away_name": "Los Angeles Dodgers",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 2,
+   "home_runs": 1,
+   "winner": "LAD",
+   "recap": "Los Angeles beat St. Louis 2-1 in Game 2 of Losers Round 7 at Busch Stadium. Clayton Kershaw was the export's Player of the Game (7.0 IP, 4 H, 0 ER, 1 BB, 7 SO). Dizzy Dean went the distance for St. Louis in the loss (9.0 IP, 36 BF, 6 H, 2 R, 2 ER, 1 BB, 9 SO, 2 HB). Los Angeles scored both of its runs in the 5th off Dean: Roy Campanella singled, Ron Cey doubled, Pee Wee Reese walked, Jackie Robinson's fielder's choice scored Campanella, and Zack Wheat's forceout scored Cey. St. Louis's only run came in the 9th: Stan Musial and Rogers Hornsby singled off Kenley Jansen, Mike Marshall relieved, Albert Pujols struck out on the hit and run, and Jim Edmonds's sacrifice fly scored Musial before Joe Medwick struck out to end the game. Marshall is charged with one of his two inherited runners scoring (IR 2/1) and earned the save (1.0 IP, 3 BF, 0 H, 0 ER, 2 SO). Jansen faced two batters in the 9th and recorded no outs (2 BF, 2 H, 1 R, 1 ER). Eric Gagne threw a scoreless 8th (3 BF, 0 H, 1 SO) and is credited with a hold, exactly as printed in the Rec extra list. Mookie Betts reached on Jim Edmonds's error in the 1st, the game's only error, charged to Edmonds in center field. The two double plays (Molina, 3-4-3 in the 3rd, and Snider, 5-4-3 in the 8th) match the printed GIDP totals (St. Louis 1, Los Angeles 1), so there is no GIDP-practice divergence to document in this game. Stan Musial stole one base. Ted Simmons pinch-hit for Yadier Molina in the 8th and caught the 9th. There were no wild pitches and no passed balls. Dean hit two batters (Gil Hodges in the 6th and Jackie Robinson in the 7th). The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L7-01-G2"
   }
  ]
 }
