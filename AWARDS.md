@@ -13,16 +13,16 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
+| Joe Jackson | Chicago White Sox | 115.5 | 66 | 25 | 18 | 4 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
+| Frank Thomas | Chicago White Sox | 115.0 | 66 | 17 | 24 | 7 |
 | Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
-| Frank Thomas | Chicago White Sox | 108.0 | 61 | 16 | 23 | 6 |
+| Rogers Hornsby | St. Louis Cardinals | 109.5 | 63 | 18 | 21 | 5 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
 | Eddie Collins | Chicago White Sox | 105.5 | 58 | 19 | 16 | 4 |
+| Stan Musial | St. Louis Cardinals | 105.0 | 56 | 21 | 19 | 2 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Shohei Ohtani | Los Angeles Dodgers | 104.5 | 58 | 19 | 23 | 10 |
-| Rogers Hornsby | St. Louis Cardinals | 104.0 | 59 | 18 | 20 | 5 |
-| Joe Jackson | Chicago White Sox | 103.0 | 59 | 22 | 17 | 3 |
-| Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
 
 ## Cy Young
 
@@ -36,13 +36,13 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Ed Walsh | Chicago White Sox | 61.2 | 53.2 | 5 | 41 | 20 |
+| Red Faber | Chicago White Sox | 58.1 | 47.1 | 5 | 26 | 14 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Carl Hubbell | San Francisco Giants | 46.6 | 45.0 | 4 | 23 | 15 |
-| Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 | Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
 
@@ -58,12 +58,12 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jason Isringhausen | St. Louis Cardinals | 54.3 | 6 | 12.0 | 12 | 3 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
+| Lindy McDaniel | St. Louis Cardinals | 42.8 | 1 | 23.0 | 17 | 10 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 38.1 | 2 | 16.0 | 9 | 5 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
-| Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
 | Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |
