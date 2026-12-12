@@ -31,9 +31,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
+| Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
 | Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
-| Pedro Martinez | Boston Red Sox | 58.3 | 44.0 | 3 | 53 | 12 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
@@ -56,8 +56,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
+| Jonathan Papelbon | Boston Red Sox | 50.1 | 6 | 12.2 | 17 | 8 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Jonathan Papelbon | Boston Red Sox | 42.3 | 5 | 11.2 | 15 | 8 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
