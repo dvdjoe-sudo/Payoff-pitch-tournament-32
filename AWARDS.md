@@ -34,17 +34,17 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
 | Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
+| Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
-| Roger Clemens | Boston Red Sox | 53.0 | 40.0 | 3 | 52 | 13 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
+| Carl Hubbell | San Francisco Giants | 46.6 | 45.0 | 4 | 23 | 15 |
 | Red Faber | Chicago White Sox | 45.8 | 38.1 | 4 | 19 | 12 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
 | Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
-| Walter Johnson | Minnesota Twins | 44.1 | 38.0 | 2 | 36 | 9 |
 
 ## Reliever
 
@@ -54,9 +54,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | --- | --- | --- | --- | --- | --- | --- |
 | Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
+| Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
-| Jonathan Papelbon | Boston Red Sox | 50.1 | 6 | 12.2 | 17 | 8 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |

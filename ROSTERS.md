@@ -162,7 +162,7 @@ Owner-approved final Yankees bench completion (2026-10-27): Rickey Henderson (`h
 
 ## 2. San Francisco Giants (SF)
 
-Bracket: winners. Series losses: 0. Full 26 Index: 971.2.
+Bracket: losers. Series losses: 1. Full 26 Index: 971.2.
 
 ### Approved active roster amendment (2026-10-27)
 
@@ -176,15 +176,15 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 
 ### Lineup slots that have batted
 
-- Slot 1: Willie Mays (`mayswi01`) in R1-02-G1 (same starter in 21 later games)
-- Slot 2: Will Clark (`clarkwi02`) in R1-02-G1; Will Clark (`clarkwi02`) in R1-02-G2; Will Clark (`clarkwi02`) in R1-02-G3; Will Clark (`clarkwi02`) in R1-02-G4; Will Clark (`clarkwi02`) in R1-02-G5; Will Clark (`clarkwi02`) in W2-02-G1; Will Clark (`clarkwi02`) in W2-02-G2; Will Clark (`clarkwi02`) in W2-02-G3; Will Clark (`clarkwi02`) in W2-02-G4; Will Clark (`clarkwi02`) in W3-02-G1; Will Clark (`clarkwi02`) in W3-02-G2; Will Clark (`clarkwi02`) in W3-02-G3; Johnny Mize (`mizejo01`) in W3-02-G4; Johnny Mize (`mizejo01`) in W3-02-G5; Johnny Mize (`mizejo01`) in W3-02-G6; Johnny Mize (`mizejo01`) in W3-02-G7; Will Clark (`clarkwi02`) in W4-02-G1; Will Clark (`clarkwi02`) in W4-02-G2; Will Clark (`clarkwi02`) in W4-02-G3; Will Clark (`clarkwi02`) in W4-02-G4; Will Clark (`clarkwi02`) in W4-02-G5; Will Clark (`clarkwi02`) in W4-02-G6
-- Slot 3: Mel Ott (`ottme01`) in R1-02-G1 (same starter in 21 later games)
-- Slot 4: Barry Bonds (`bondsba01`) in R1-02-G1 (same starter in 21 later games)
-- Slot 5: Willie McCovey (`mccovwi01`) in R1-02-G1 (same starter in 21 later games)
-- Slot 6: Jeff Kent (`kentje01`) in R1-02-G1; Jeff Kent (`kentje01`) in R1-02-G2; Jeff Kent (`kentje01`) in R1-02-G3; Jeff Kent (`kentje01`) in R1-02-G4; Jeff Kent (`kentje01`) in R1-02-G5; Jeff Kent (`kentje01`) in W2-02-G1; Jeff Kent (`kentje01`) in W2-02-G2; Jeff Kent (`kentje01`) in W2-02-G3; Jeff Kent (`kentje01`) in W2-02-G4; Jeff Kent (`kentje01`) in W3-02-G1; Jeff Kent (`kentje01`) in W3-02-G2; Jeff Kent (`kentje01`) in W3-02-G3; Jeff Kent (`kentje01`) in W3-02-G4; Jeff Kent (`kentje01`) in W3-02-G5; Jeff Kent (`kentje01`) in W3-02-G6; Jeff Kent (`kentje01`) in W3-02-G7; Jeff Kent (`kentje01`) in W4-02-G1; Jeff Kent (`kentje01`) in W4-02-G2; Frankie Frisch (`friscfr01`) in W4-02-G3; Jeff Kent (`kentje01`) in W4-02-G4; Jeff Kent (`kentje01`) in W4-02-G5; Jeff Kent (`kentje01`) in W4-02-G6
-- Slot 7: Buster Posey (`poseybu01`) in R1-02-G1 (same starter in 21 later games)
-- Slot 8: Matt Williams (`willima04`) in R1-02-G1 (same starter in 21 later games)
-- Slot 9: Art Fletcher (`fletcar01`) in R1-02-G1 (same starter in 21 later games)
+- Slot 1: Willie Mays (`mayswi01`) in R1-02-G1 (same starter in 22 later games)
+- Slot 2: Will Clark (`clarkwi02`) in R1-02-G1; Will Clark (`clarkwi02`) in R1-02-G2; Will Clark (`clarkwi02`) in R1-02-G3; Will Clark (`clarkwi02`) in R1-02-G4; Will Clark (`clarkwi02`) in R1-02-G5; Will Clark (`clarkwi02`) in W2-02-G1; Will Clark (`clarkwi02`) in W2-02-G2; Will Clark (`clarkwi02`) in W2-02-G3; Will Clark (`clarkwi02`) in W2-02-G4; Will Clark (`clarkwi02`) in W3-02-G1; Will Clark (`clarkwi02`) in W3-02-G2; Will Clark (`clarkwi02`) in W3-02-G3; Johnny Mize (`mizejo01`) in W3-02-G4; Johnny Mize (`mizejo01`) in W3-02-G5; Johnny Mize (`mizejo01`) in W3-02-G6; Johnny Mize (`mizejo01`) in W3-02-G7; Will Clark (`clarkwi02`) in W4-02-G1; Will Clark (`clarkwi02`) in W4-02-G2; Will Clark (`clarkwi02`) in W4-02-G3; Will Clark (`clarkwi02`) in W4-02-G4; Will Clark (`clarkwi02`) in W4-02-G5; Will Clark (`clarkwi02`) in W4-02-G6; Will Clark (`clarkwi02`) in W4-02-G7
+- Slot 3: Mel Ott (`ottme01`) in R1-02-G1 (same starter in 22 later games)
+- Slot 4: Barry Bonds (`bondsba01`) in R1-02-G1 (same starter in 22 later games)
+- Slot 5: Willie McCovey (`mccovwi01`) in R1-02-G1 (same starter in 22 later games)
+- Slot 6: Jeff Kent (`kentje01`) in R1-02-G1; Jeff Kent (`kentje01`) in R1-02-G2; Jeff Kent (`kentje01`) in R1-02-G3; Jeff Kent (`kentje01`) in R1-02-G4; Jeff Kent (`kentje01`) in R1-02-G5; Jeff Kent (`kentje01`) in W2-02-G1; Jeff Kent (`kentje01`) in W2-02-G2; Jeff Kent (`kentje01`) in W2-02-G3; Jeff Kent (`kentje01`) in W2-02-G4; Jeff Kent (`kentje01`) in W3-02-G1; Jeff Kent (`kentje01`) in W3-02-G2; Jeff Kent (`kentje01`) in W3-02-G3; Jeff Kent (`kentje01`) in W3-02-G4; Jeff Kent (`kentje01`) in W3-02-G5; Jeff Kent (`kentje01`) in W3-02-G6; Jeff Kent (`kentje01`) in W3-02-G7; Jeff Kent (`kentje01`) in W4-02-G1; Jeff Kent (`kentje01`) in W4-02-G2; Frankie Frisch (`friscfr01`) in W4-02-G3; Jeff Kent (`kentje01`) in W4-02-G4; Jeff Kent (`kentje01`) in W4-02-G5; Jeff Kent (`kentje01`) in W4-02-G6; Jeff Kent (`kentje01`) in W4-02-G7
+- Slot 7: Buster Posey (`poseybu01`) in R1-02-G1 (same starter in 22 later games)
+- Slot 8: Matt Williams (`willima04`) in R1-02-G1 (same starter in 22 later games)
+- Slot 9: Art Fletcher (`fletcar01`) in R1-02-G1 (same starter in 22 later games)
 - Slot 10: Bob Brenly (`brenlbo01`) in R1-02-G4; Frankie Frisch (`friscfr01`) in W2-02-G3; Bob Brenly (`brenlbo01`) in W3-02-G7
 - Slot 11: Bob Brenly (`brenlbo01`) in W2-02-G3
 
@@ -217,6 +217,7 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 - Gaylord Perry (`perryga01`) started W4-02-G4
 - Tim Lincecum (`linceti01`) started W4-02-G5
 - Christy Mathewson (`mathech01`) started W4-02-G6
+- Carl Hubbell (`hubbeca01`) started W4-02-G7
 
 ### Relievers who have appeared
 
@@ -240,15 +241,15 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 
 ### Lineup slots that have batted
 
-- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1; David Ortiz (`ortizda01`) in R1-03-G2; David Ortiz (`ortizda01`) in R1-03-G3; David Ortiz (`ortizda01`) in R1-03-G4; David Ortiz (`ortizda01`) in R1-03-G5; David Ortiz (`ortizda01`) in R1-03-G6; David Ortiz (`ortizda01`) in R1-03-G7; David Ortiz (`ortizda01`) in W2-03-G1; David Ortiz (`ortizda01`) in W2-03-G2; David Ortiz (`ortizda01`) in W2-03-G3; David Ortiz (`ortizda01`) in W2-03-G4; David Ortiz (`ortizda01`) in W3-03-G1; David Ortiz (`ortizda01`) in W3-03-G2; David Ortiz (`ortizda01`) in W3-03-G3; Carl Yastrzemski (`yastrca01`) in W3-03-G4; Carl Yastrzemski (`yastrca01`) in W3-03-G5; Carl Yastrzemski (`yastrca01`) in W3-03-G6; David Ortiz (`ortizda01`) in W4-02-G1; David Ortiz (`ortizda01`) in W4-02-G2; David Ortiz (`ortizda01`) in W4-02-G3; Carl Yastrzemski (`yastrca01`) in W4-02-G4; Carl Yastrzemski (`yastrca01`) in W4-02-G5; Carl Yastrzemski (`yastrca01`) in W4-02-G6
-- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 22 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 22 later games)
+- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1; David Ortiz (`ortizda01`) in R1-03-G2; David Ortiz (`ortizda01`) in R1-03-G3; David Ortiz (`ortizda01`) in R1-03-G4; David Ortiz (`ortizda01`) in R1-03-G5; David Ortiz (`ortizda01`) in R1-03-G6; David Ortiz (`ortizda01`) in R1-03-G7; David Ortiz (`ortizda01`) in W2-03-G1; David Ortiz (`ortizda01`) in W2-03-G2; David Ortiz (`ortizda01`) in W2-03-G3; David Ortiz (`ortizda01`) in W2-03-G4; David Ortiz (`ortizda01`) in W3-03-G1; David Ortiz (`ortizda01`) in W3-03-G2; David Ortiz (`ortizda01`) in W3-03-G3; Carl Yastrzemski (`yastrca01`) in W3-03-G4; Carl Yastrzemski (`yastrca01`) in W3-03-G5; Carl Yastrzemski (`yastrca01`) in W3-03-G6; David Ortiz (`ortizda01`) in W4-02-G1; David Ortiz (`ortizda01`) in W4-02-G2; David Ortiz (`ortizda01`) in W4-02-G3; Carl Yastrzemski (`yastrca01`) in W4-02-G4; Carl Yastrzemski (`yastrca01`) in W4-02-G5; Carl Yastrzemski (`yastrca01`) in W4-02-G6; Carl Yastrzemski (`yastrca01`) in W4-02-G7
+- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 23 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 23 later games)
 
 ### Substitutes who have batted
 
@@ -282,6 +283,7 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 - Smoky Joe Wood (`woodjo02`) started W4-02-G4
 - Lefty Grove (`grovele01`) started W4-02-G5
 - Pedro Martinez (`martipe02`) started W4-02-G6
+- Roger Clemens (`clemero02`) started W4-02-G7
 
 ### Relievers who have appeared
 

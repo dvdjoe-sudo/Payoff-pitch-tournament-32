@@ -734,7 +734,9 @@ def documents(check: Check) -> None:
     # (24 outs) moves the pin 2.25 to 2.53 (96 outs, 9 ER in the tournament).
     # Clemens ERA pin reset 2026-12-11 for W4-02 Game 2: 4 ER in 8.0 IP
     # (24 outs) moves the pin 2.53 to 2.92 (120 outs, 13 ER in the tournament).
-    check.expect("| Roger Clemens | Boston Red Sox | 2.92 |" in leaders_text, "Clemens ERA is 2.92")
+    # Clemens ERA pin reset 2026-12-11 for W4-02 Game 7: 1 ER in 8.0 IP
+    # (24 outs) moves the pin 2.92 to 2.62 (144 outs, 14 ER in the tournament).
+    check.expect("| Roger Clemens | Boston Red Sox | 2.62 |" in leaders_text, "Clemens ERA is 2.62")
     # Hubbell ERA pin reset 2026-11-26 for W3-02 Game 2: his first earned
     # run of the tournament (1 ER in the 10-inning complete game, 30 outs)
     # moves the pin 0.00 to 0.39 (69 outs, 1 ER in the tournament).
@@ -742,7 +744,9 @@ def documents(check: Check) -> None:
     # (25 outs) moves the pin 0.39 to 1.72 (94 outs, 6 ER in the tournament).
     # Hubbell ERA pin reset 2026-12-11 for W4-02 Game 2: 6 ER in 6.0 IP
     # (18 outs) moves the pin 1.72 to 2.89 (112 outs, 12 ER in the tournament).
-    check.expect("| Carl Hubbell | San Francisco Giants | 2.89 |" in leaders_text, "Hubbell ERA is 2.89")
+    # Hubbell ERA pin reset 2026-12-11 for W4-02 Game 7: 3 ER in 7.2 IP
+    # (23 outs) moves the pin 2.89 to 3.00 (135 outs, 15 ER in the tournament).
+    check.expect("| Carl Hubbell | San Francisco Giants | 3.00 |" in leaders_text, "Hubbell ERA is 3.00")
     check.expect("TODO for Joe" in (ROOT / "ROSTERS.md").read_text(encoding="utf-8"), "roster stubs")
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     script = (ROOT / "js" / "bracket.js").read_text(encoding="utf-8")

@@ -1,16 +1,8 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 302,
- "next_up": {
-  "series_id": "W4-02",
-  "game_in_series": 7,
-  "home": "SF",
-  "away": "BOS",
-  "home_name": "San Francisco Giants",
-  "away_name": "Boston Red Sox",
-  "starters": {}
- },
+ "games_played": 303,
+ "next_up": null,
  "games": [
   {
    "id": "R1-01-G1",
@@ -4843,6 +4835,22 @@
    "recap": "Boston beat San Francisco 4-1 in Game 6 of Winners Round 4, Series 2 at Fenway Park, tying the series 3-3. Pedro Martinez was the export's Player of the Game (7.0 IP, 7 H, 1 R, 1 ER, 5 K). Boston scored in the 1st: Dustin Pedroia and Ted Williams singled and Carl Yastrzemski singled home Pedroia. Boston added two in the 2nd: Nomar Garciaparra singled, Carlton Fisk's groundout moved him to second, and Tris Speaker hit a two-run home run. Wade Boggs's solo home run in the 6th made it 4-0. San Francisco's only run came in the 7th: Matt Williams singled, Art Fletcher forced him at second, Willie Mays singled on the hit and run with the runners taking two, and Will Clark singled home Fletcher. Christy Mathewson took the loss with a complete game (8.0 IP, 12 H, 4 R, 4 ER, 0 BB, 5 SO, 2 HR, 1 WP). Martinez took the win (7.0 IP, 7 H, 1 R, 1 ER, 4 BB, 5 SO, 1 WP). Koji Uehara threw a scoreless 8th (1.0 IP, 0 ER, 1 SO) and is charged with a hold in the Rec extra list, exactly as printed; Jonathan Papelbon threw a scoreless 9th (1.0 IP, 1 H, 0 ER, 2 SO) for the save. Errors: San Francisco 1 (Mel Ott, on Jimmie Foxx's single in the 7th, the batter taking second), Boston 0, confirmed by the play rows' rebuilt error count (SF 1 / BOS 0). Double plays: no DP-coded rows and both clubs printed GIDP 0, so there is no GIDP-practice divergence to document in this game; the hit-and-run strikeout that ended San Francisco's 7th, with Mays caught stealing on the play, is a strikeout-plus-caught-stealing and not a double play row. Caught stealing: Mays and Bonds, both by Fisk (Fisk SB against 0, CS 2); no stolen bases in the game. Hit by pitch: none on the printed pitching lines. Wild pitches: Mathewson 1 and Martinez 1, on the printed pitching lines. Substitutes: Mookie Betts replaced Dwight Evans in right field for defense in the 8th and carries no batting or fielding line in the export. The loser of this series drops to Losers Round 6; neither club is eliminated by a loss in this series.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W4-02-G6"
+  },
+  {
+   "id": "W4-02-G7",
+   "series_id": "W4-02",
+   "game_in_series": 7,
+   "date": "2026-12-11",
+   "away": "BOS",
+   "home": "SF",
+   "away_name": "Boston Red Sox",
+   "home_name": "San Francisco Giants",
+   "away_runs": 3,
+   "home_runs": 1,
+   "winner": "BOS",
+   "recap": "Boston beat San Francisco 3-1 in Game 7 of Winners Round 4, Series 2 at Oracle Park, winning the series 4-3 and advancing to the Winners Bracket Final against New York. Roger Clemens was the export's Player of the Game (8.0 IP, 4 H, 1 R, 1 ER, 3 K). Boston scored in the 3rd: Wade Boggs doubled, Nomar Garciaparra lined out, Carlton Fisk's groundout moved Boggs to third, and Tris Speaker singled him home. San Francisco tied it in the 5th on Matt Williams's solo home run off Clemens. Jimmie Foxx's solo home run off Carl Hubbell in the 7th put Boston ahead 2-1. Boston added one in the 8th: Garciaparra singled, Fisk struck out, Speaker singled, Sergio Romo relieved Hubbell, and Dustin Pedroia singled home Garciaparra; Romo is charged with one of his two inherited runners scoring (IR 2/1) in the Rec extra list, exactly as printed. Hubbell took the loss (7.2 IP, 5 H, 3 R, 3 ER, 0 BB, 4 SO, 1 HR). Clemens took the win (8.0 IP, 4 H, 1 R, 1 ER, 3 BB, 3 SO, 1 HR). Romo threw the last 1.1 innings for San Francisco (2 H, 0 ER, 1 BB, 1 SO). Jonathan Papelbon threw a scoreless 9th (1.0 IP, 0 H, 0 ER) for the save. Errors: Boston 1 (Boggs, on Will Clark's reach in the 1st, a two-base error), San Francisco 0, confirmed by the play rows' rebuilt error count (BOS 1 / SF 0). Double plays: one DP-coded row (Mel Ott 3-4-3 in the 8th), matching San Francisco's printed GIDP total of 1 (Boston printed 0), so there is no GIDP-practice divergence to document in this game. Caught stealing: none; no stolen bases in the game, and Art Fletcher was held on both of his 5th-inning steal attempts. Hit by pitch: none on the printed pitching lines. Wild pitches: none on the printed pitching lines. Substitutes: Mookie Betts replaced Dwight Evans in right field for defense in the 8th and batted in the 9th. San Francisco drops to Losers Round 6 with its first series loss of the tournament; it is not eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W4-02-G7"
   }
  ]
 }
