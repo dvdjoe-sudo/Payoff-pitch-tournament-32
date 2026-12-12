@@ -15,14 +15,14 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
 | Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
-| Frank Thomas | Chicago White Sox | 107.5 | 61 | 16 | 23 | 6 |
+| Frank Thomas | Chicago White Sox | 108.0 | 61 | 16 | 23 | 6 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
+| Eddie Collins | Chicago White Sox | 105.5 | 58 | 19 | 16 | 4 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
 | Shohei Ohtani | Los Angeles Dodgers | 104.5 | 58 | 19 | 23 | 10 |
-| Eddie Collins | Chicago White Sox | 103.5 | 56 | 19 | 16 | 4 |
-| Joe Jackson | Chicago White Sox | 103.5 | 59 | 22 | 17 | 3 |
+| Rogers Hornsby | St. Louis Cardinals | 104.0 | 59 | 18 | 20 | 5 |
+| Joe Jackson | Chicago White Sox | 103.0 | 59 | 22 | 17 | 3 |
 | Craig Biggio | Houston Astros | 102.0 | 55 | 24 | 16 | 5 |
-| Rogers Hornsby | St. Louis Cardinals | 102.0 | 57 | 18 | 20 | 5 |
 
 ## Cy Young
 
@@ -30,13 +30,13 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
+| Bob Gibson | St. Louis Cardinals | 75.0 | 52.2 | 5 | 39 | 8 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
-| Bob Gibson | St. Louis Cardinals | 67.5 | 46.2 | 5 | 33 | 8 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
+| Ed Walsh | Chicago White Sox | 61.2 | 53.2 | 5 | 41 | 20 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
-| Ed Walsh | Chicago White Sox | 53.8 | 45.0 | 5 | 30 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 53.3 | 48.2 | 3 | 43 | 14 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
@@ -55,15 +55,15 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
-| Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
+| Jason Isringhausen | St. Louis Cardinals | 54.3 | 6 | 12.0 | 12 | 3 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
+| Ryan Helsley | St. Louis Cardinals | 38.1 | 2 | 16.0 | 9 | 5 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
 | Lindy McDaniel | St. Louis Cardinals | 36.9 | 1 | 20.2 | 14 | 10 |
-| Ryan Helsley | St. Louis Cardinals | 36.9 | 2 | 14.2 | 9 | 4 |
 | Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |

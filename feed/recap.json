@@ -327,6 +327,18 @@
    "home_runs": 1,
    "winner": "BOS",
    "recap": "Boston beat San Francisco 3-1 in Game 7 of Winners Round 4, Series 2 at Oracle Park, winning the series 4-3 and advancing to the Winners Bracket Final against New York. Roger Clemens was the export's Player of the Game (8.0 IP, 4 H, 1 R, 1 ER, 3 K). Boston scored in the 3rd: Wade Boggs doubled, Nomar Garciaparra lined out, Carlton Fisk's groundout moved Boggs to third, and Tris Speaker singled him home. San Francisco tied it in the 5th on Matt Williams's solo home run off Clemens. Jimmie Foxx's solo home run off Carl Hubbell in the 7th put Boston ahead 2-1. Boston added one in the 8th: Garciaparra singled, Fisk struck out, Speaker singled, Sergio Romo relieved Hubbell, and Dustin Pedroia singled home Garciaparra; Romo is charged with one of his two inherited runners scoring (IR 2/1) in the Rec extra list, exactly as printed. Hubbell took the loss (7.2 IP, 5 H, 3 R, 3 ER, 0 BB, 4 SO, 1 HR). Clemens took the win (8.0 IP, 4 H, 1 R, 1 ER, 3 BB, 3 SO, 1 HR). Romo threw the last 1.1 innings for San Francisco (2 H, 0 ER, 1 BB, 1 SO). Jonathan Papelbon threw a scoreless 9th (1.0 IP, 0 H, 0 ER) for the save. Errors: Boston 1 (Boggs, on Will Clark's reach in the 1st, a two-base error), San Francisco 0, confirmed by the play rows' rebuilt error count (BOS 1 / SF 0). Double plays: one DP-coded row (Mel Ott 3-4-3 in the 8th), matching San Francisco's printed GIDP total of 1 (Boston printed 0), so there is no GIDP-practice divergence to document in this game. Caught stealing: none; no stolen bases in the game, and Art Fletcher was held on both of his 5th-inning steal attempts. Hit by pitch: none on the printed pitching lines. Wild pitches: none on the printed pitching lines. Substitutes: Mookie Betts replaced Dwight Evans in right field for defense in the 8th and batted in the 9th. San Francisco drops to Losers Round 6 with its first series loss of the tournament; it is not eliminated."
+  },
+  {
+   "id": "L5-01-G1",
+   "date": "2026-12-11",
+   "away": "CWS",
+   "home": "STL",
+   "away_name": "Chicago White Sox",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 2,
+   "home_runs": 3,
+   "winner": "STL",
+   "recap": "St. Louis beat Chicago 3-2 in the opener of Losers Round 5, Series 1 at Busch Stadium, walking it off in the bottom of the 9th. Mark McGwire was the export's Player of the Game (1 for 1, a home run, 2 RBI, 2 runs scored, 3 walks): his two-run homer off Ed Walsh in the 2nd gave St. Louis a 2-0 lead that held into the 8th. Bob Gibson threw six scoreless innings for St. Louis (4 H, 3 BB, 6 SO). Al Brazle recorded the first two outs of the 7th and is charged with a hold as printed; Ryan Helsley finished the 7th and threw the 8th (1.1 IP, 2 H, 1 ER) and is charged with a hold as printed, giving up Luke Appling's solo home run in the 8th that cut the lead to 2-1. Jason Isringhausen took the 9th and is charged with the blown save as printed: Minnie Mi\u00f1oso walked and, after Joe Jackson's groundout moved him up, Robin Ventura singled him home to tie the game 2-2. In the bottom of the 9th, Joe Medwick singled, Lou Brock pinch-ran for him, McGwire walked, Yadier Molina's groundout on the hit and run moved the runners up, Ken Boyer's fielder's choice cut Brock down at home, and Ozzie Smith singled to left to score McGwire with the winning run; Chicago recorded 26 outs. Isringhausen takes the win (1.0 IP, 1 H, 1 ER, 1 BB, 2 SO, 1 WP). Walsh takes the loss with a complete game in defeat (8.2 IP, 7 H, 3 ER, 4 BB, 11 SO, 1 HR). Neither club committed an error. The game's one double play (Appling 6-4-3 in the 5th) matches Chicago's printed GIDP total of 1, so there is no GIDP-practice divergence to document in this game. Stolen bases: Robin Ventura and Carlton Fisk, both off Molina; caught stealing: Joe Jackson and Luke Appling, both thrown out by Molina. Substitutes: Red Schoendienst replaced Rogers Hornsby at second base for defense in the 7th and batted once; Lou Brock pinch-ran for Medwick in the 9th. The loser of this series is eliminated."
   }
  ],
  "undated": [],
@@ -446,6 +458,13 @@
     "team": "MIN",
     "k": 11,
     "ip": "9.0"
+   },
+   {
+    "game": "L5-01-G1",
+    "name": "Ed Walsh",
+    "team": "CWS",
+    "k": 11,
+    "ip": "8.2"
    },
    {
     "game": "R1-03-G1",
