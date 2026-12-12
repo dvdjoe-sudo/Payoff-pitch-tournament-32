@@ -12,17 +12,17 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
+| Joe Jackson | Chicago White Sox | 118.5 | 69 | 25 | 18 | 4 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Joe Jackson | Chicago White Sox | 115.5 | 66 | 25 | 18 | 4 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
 | Frank Thomas | Chicago White Sox | 115.0 | 66 | 17 | 24 | 7 |
+| Rogers Hornsby | St. Louis Cardinals | 113.5 | 63 | 20 | 21 | 5 |
 | Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
-| Rogers Hornsby | St. Louis Cardinals | 109.5 | 63 | 18 | 21 | 5 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
+| Stan Musial | St. Louis Cardinals | 106.0 | 57 | 21 | 19 | 2 |
+| Albert Pujols | St. Louis Cardinals | 105.5 | 53 | 27 | 17 | 4 |
 | Eddie Collins | Chicago White Sox | 105.5 | 58 | 19 | 16 | 4 |
-| Stan Musial | St. Louis Cardinals | 105.0 | 56 | 21 | 19 | 2 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
-| Shohei Ohtani | Los Angeles Dodgers | 104.5 | 58 | 19 | 23 | 10 |
 
 ## Cy Young
 
@@ -52,7 +52,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bobby Jenks | Chicago White Sox | 67.4 | 8 | 13.0 | 11 | 2 |
+| Bobby Jenks | Chicago White Sox | 64.4 | 8 | 13.0 | 11 | 4 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Jason Isringhausen | St. Louis Cardinals | 54.3 | 6 | 12.0 | 12 | 3 |
