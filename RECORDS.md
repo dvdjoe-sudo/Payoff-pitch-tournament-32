@@ -125,3 +125,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - St. Louis Cardinals scored 12 against Chicago White Sox in L5-01-G5.
 - St. Louis Cardinals scored 14 against Detroit Tigers in L6-02-G6.
 - San Francisco Giants scored 13 against Los Angeles Dodgers in L6-01-G3.
+- San Francisco Giants scored 11 against Los Angeles Dodgers in L6-01-G6.

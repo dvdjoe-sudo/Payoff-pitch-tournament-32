@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 321,
+ "games_played": 322,
  "next_up": {
   "series_id": "L6-01",
-  "game_in_series": 6,
-  "home": "LAD",
-  "away": "SF",
-  "home_name": "Los Angeles Dodgers",
-  "away_name": "San Francisco Giants",
+  "game_in_series": 7,
+  "home": "SF",
+  "away": "LAD",
+  "home_name": "San Francisco Giants",
+  "away_name": "Los Angeles Dodgers",
   "starters": {}
  },
  "games": [
@@ -5147,6 +5147,22 @@
    "recap": "Los Angeles beat San Francisco 5-3 in Game 5 of Losers Round 6, Series 1 at Oracle Park, and Los Angeles leads the series 3-2. Duke Snider was the export's Player of the Game (2 for 4, one double, 2 runs). Tim Lincecum held Los Angeles to one hit over 7.0 scoreless innings (21 BF, 6 SO), and San Francisco led 1-0 on Barry Bonds' solo home run off Orel Hershiser in the bottom of the 2nd. Gary Lavelle took over for the top of the 8th and is charged with the blown save as printed: Shohei Ohtani struck out, Snider singled, Gil Hodges and Ron Cey walked around Roy Campanella's pop out, Pee Wee Reese walked to force in Snider, and Jackie Robinson singled home Hodges and Cey for a 3-1 lead. Santiago Casilla relieved Lavelle and is charged with two inherited runners, neither of whom scored (IR 2/0), exactly as printed: Zack Wheat flied out to end the inning. San Francisco tied it in the bottom of the 8th off Hershiser: Jeff Kent singled and Art Fletcher hit a two-run home run; Willie Mays walked and Will Clark singled, and Kenley Jansen relieved Hershiser and is charged with two inherited runners, neither of whom scored (IR 2/0), exactly as printed: Mel Ott struck out to end the inning. Los Angeles won it in the top of the 9th off Casilla: Mookie Betts singled, Ohtani struck out, Snider doubled, Hodges struck out, Campanella was hit by a pitch to load the bases, and Cey singled home Betts and Snider. Carl Hubbell relieved Casilla and is charged with two inherited runners, neither of whom scored (IR 2/0), exactly as printed: Reese struck out to end the inning. Jansen finished the bottom of the 9th in order. Jansen took the win (1.1 IP, 0 H, 0 ER, 2 SO). Casilla took the loss (1.0 IP, 3 H, 2 ER, 1 HB, 2 SO). Hershiser started for Los Angeles (7.2 IP, 29 BF, 5 H, 3 ER, 2 BB, 7 SO, 2 HR). Lavelle threw 0.2 (7 BF, 2 H, 3 ER, 3 BB, 1 SO) and Hubbell 0.1 (1 BF, 1 SO). No save was credited in this game. Double plays: no DP-coded rows, matching the printed GIDP totals (0 both sides), so there is no GIDP-practice divergence to document in this game. The play rows total runs 8, RBI 8, errors 0, and every run carries an RBI. Stolen bases: none. Caught stealing: Robinson 1, McCovey 1. Wild pitches: none. Passed balls: none. Hit by pitch: Campanella, by Casilla. Substitutes: Bob Brenly replaced Buster Posey at catcher for defense in the 8th and batted in the bottom of the 8th. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L6-01-G5"
+  },
+  {
+   "id": "L6-01-G6",
+   "series_id": "L6-01",
+   "game_in_series": 6,
+   "date": "2026-12-12",
+   "away": "SF",
+   "home": "LAD",
+   "away_name": "San Francisco Giants",
+   "home_name": "Los Angeles Dodgers",
+   "away_runs": 11,
+   "home_runs": 4,
+   "winner": "SF",
+   "recap": "San Francisco beat Los Angeles 11-4 in Game 6 of Losers Round 6, Series 1 at Dodger Stadium, and the series is tied 3-3. Matt Williams was the export's Player of the Game (2 for 4, one home run, 4 RBI, 2 runs), his sixth-inning grand slam off Jim Brewer breaking the game open. Christy Mathewson went the distance for the win (9.0 IP, 34 BF, 7 H, 4 ER, 2 BB, 9 SO, 3 HR). San Francisco scored in the top of the 1st: Willie Mays singled, stole second, advanced on Will Clark's groundout and scored when Darrell Evans reached on Ron Cey's error, a run the rows charge with no RBI; Barry Bonds then grounded into a double play on the hit and run. The clubs traded zeroes until the top of the 6th: Mays walked, stole second and took third on Roy Campanella's throwing error, Clark walked, and Sandy Koufax (5.0 IP, 20 BF, 2 H, 3 ER, 2 BB, 5 SO) gave way to Brewer; Evans' groundout scored Mays, the rows again charging no RBI on the play, Bonds walked, Willie McCovey's forceout scored Clark, Jeff Kent doubled, Buster Posey walked, and Williams hit the grand slam. Clem Labine relieved Brewer and finished the inning. San Francisco added two in the 8th off Labine (Williams singled, Art Fletcher doubled home Williams, and Mays doubled home Fletcher) and two in the 9th off Ron Perranoski (Evans walked and Bonds hit a two-run home run; Kent singled and was caught stealing). Los Angeles scored on back-to-back home runs by Duke Snider and Gil Hodges off Mathewson in the 7th and on Mookie Betts' two-run home run in the 8th. Brewer threw 0.2 (6 BF, 2 H, 4 ER, 2 BB, 1 HR, 1 WP) and is charged with two inherited runners, both of whom scored (IR 2/2), exactly as printed. Labine threw 2.1 (12 BF, 3 H, 2 ER, 1 BB, 2 SO, 1 HB) and Perranoski 1.0 (5 BF, 2 H, 2 ER, 1 BB, 1 HR). Koufax took the loss. No save was credited in this game. Double plays: the play rows carry two DP-coded rows. Roy Campanella's 6-4-3 double play in the 5th matches Los Angeles's printed GIDP 1. Barry Bonds' hit-and-run double play in the 1st is a double play in the rows while San Francisco's printed GIDP is 0; under Joe's standing GIDP rule (2026-11-10) the play rows govern, so the row is adopted as a GIDP, the printed book line stays unchanged, and the divergence is documented in the official record as GIDP-practice case 31. Gil Hodges was caught stealing on Campanella's hit-and-run strikeout in the 2nd, a strikeout-plus-caught-stealing double play, which is not a GIDP. The play rows total runs 15, RBI 13, errors 3, and San Francisco's eleven runs came on nine RBI, the two runs without an RBI both scored by Mays (on Cey's error in the 1st and on Evans' groundout in the 6th). Stolen bases: Mays 2, Robinson 1. Caught stealing: Kent 1, Hodges 1. Wild pitches: Brewer 1. Passed balls: none. Hit by pitch: Bonds, by Labine. Substitutes: none on either side; every change was on the mound. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L6-01-G6"
   }
  ]
 }

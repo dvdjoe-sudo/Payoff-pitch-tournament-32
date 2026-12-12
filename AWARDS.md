@@ -8,7 +8,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Duke Snider | Los Angeles Dodgers | 159.0 | 93 | 30 | 28 | 12 |
+| Duke Snider | Los Angeles Dodgers | 165.0 | 97 | 31 | 29 | 13 |
 | Rogers Hornsby | St. Louis Cardinals | 152.5 | 85 | 28 | 28 | 6 |
 | Stan Musial | St. Louis Cardinals | 150.5 | 85 | 26 | 26 | 4 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
@@ -20,9 +20,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Ty Cobb | Detroit Tigers | 116.5 | 69 | 25 | 13 | 4 |
-| Hank Greenberg | Detroit Tigers | 116.0 | 61 | 19 | 28 | 7 |
+| Barry Bonds | San Francisco Giants | 119.0 | 66 | 19 | 21 | 9 |
+| Jackie Robinson | Los Angeles Dodgers | 118.0 | 61 | 27 | 21 | 4 |
+| Mookie Betts | Los Angeles Dodgers | 118.0 | 67 | 22 | 23 | 7 |
 
 ## Cy Young
 
@@ -37,11 +37,11 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
-| Sandy Koufax | Los Angeles Dodgers | 59.0 | 56.1 | 3 | 51 | 17 |
+| Sandy Koufax | Los Angeles Dodgers | 60.9 | 61.1 | 3 | 56 | 20 |
+| Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Don Drysdale | Los Angeles Dodgers | 53.1 | 48.2 | 3 | 41 | 15 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
-| Christy Mathewson | San Francisco Giants | 48.0 | 49.0 | 3 | 47 | 21 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
 | Dazzy Vance | Los Angeles Dodgers | 46.0 | 49.0 | 4 | 46 | 25 |
@@ -62,8 +62,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Kenley Jansen | Los Angeles Dodgers | 48.7 | 3 | 16.0 | 23 | 5 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
+| Clem Labine | Los Angeles Dodgers | 44.1 | 2 | 18.2 | 22 | 8 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
-| Clem Labine | Los Angeles Dodgers | 41.7 | 2 | 16.1 | 20 | 6 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
