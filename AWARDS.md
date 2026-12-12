@@ -32,7 +32,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | --- | --- | --- | --- | --- | --- | --- |
 | Bob Gibson | St. Louis Cardinals | 96.9 | 82.0 | 7 | 63 | 24 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
-| Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
+| Pedro Martinez | Boston Red Sox | 73.7 | 58.0 | 4 | 68 | 17 |
 | Sandy Koufax | Los Angeles Dodgers | 69.5 | 72.0 | 3 | 65 | 23 |
 | Don Drysdale | Los Angeles Dodgers | 68.9 | 57.2 | 4 | 47 | 15 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
@@ -60,10 +60,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
+| Mariano Rivera | New York Yankees | 48.7 | 7 | 7.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 48.6 | 3 | 18.1 | 26 | 9 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
-| Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Hoyt Wilhelm | San Francisco Giants | 41.1 | 1 | 21.1 | 21 | 10 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
