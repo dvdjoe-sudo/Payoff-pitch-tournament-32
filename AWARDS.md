@@ -8,9 +8,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
+| Duke Snider | Los Angeles Dodgers | 154.0 | 90 | 28 | 28 | 12 |
 | Rogers Hornsby | St. Louis Cardinals | 152.5 | 85 | 28 | 28 | 6 |
 | Stan Musial | St. Louis Cardinals | 150.5 | 85 | 26 | 26 | 4 |
-| Duke Snider | Los Angeles Dodgers | 149.5 | 87 | 27 | 28 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Albert Pujols | St. Louis Cardinals | 147.5 | 75 | 35 | 26 | 7 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
@@ -39,8 +39,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
 | Sandy Koufax | Los Angeles Dodgers | 59.0 | 56.1 | 3 | 51 | 17 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
+| Don Drysdale | Los Angeles Dodgers | 53.1 | 48.2 | 3 | 41 | 15 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
-| Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Christy Mathewson | San Francisco Giants | 48.0 | 49.0 | 3 | 47 | 21 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
@@ -66,4 +66,4 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Clem Labine | Los Angeles Dodgers | 41.7 | 2 | 16.1 | 20 | 6 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
-| Robb Nen | San Francisco Giants | 38.7 | 5 | 9.1 | 10 | 6 |
+| Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |

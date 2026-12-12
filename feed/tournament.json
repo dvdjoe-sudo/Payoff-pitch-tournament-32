@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 319,
+ "games_played": 320,
  "next_up": {
   "series_id": "L6-01",
-  "game_in_series": 4,
-  "home": "LAD",
-  "away": "SF",
-  "home_name": "Los Angeles Dodgers",
-  "away_name": "San Francisco Giants",
+  "game_in_series": 5,
+  "home": "SF",
+  "away": "LAD",
+  "home_name": "San Francisco Giants",
+  "away_name": "Los Angeles Dodgers",
   "starters": {}
  },
  "games": [
@@ -5115,6 +5115,22 @@
    "recap": "San Francisco beat Los Angeles 13-8 in Game 3 of Losers Round 6, Series 1 at Dodger Stadium, and San Francisco leads the series 2-1. Barry Bonds was the export's Player of the Game (2 for 3, two home runs, 3 RBI, 3 runs, 2 walks). Los Angeles scored first: Duke Snider doubled in the bottom of the 2nd and Roy Campanella hit a two-run home run off Juan Marichal. In the bottom of the 3rd, Zack Wheat walked, Mookie Betts singled, and Shohei Ohtani struck out; Wheat then scored from third on Marichal's wild pitch during Snider's strikeout, the game's only run without an RBI, and Gil Hodges struck out to end the inning with Los Angeles up 3-0. San Francisco went ahead with four in the top of the 5th off Dazzy Vance: Bonds hit a solo home run, Buster Posey singled, Matt Williams walked, Art Fletcher doubled home two runs, and Willie Mays singled Fletcher home. Los Angeles tied it in the bottom of the 5th: Jackie Robinson singled, stole second, and scored on Ohtani's single. In the top of the 6th, Mel Ott singled and Bonds hit a two-run home run off Vance for a 6-4 lead; Eric Gagne relieved Vance and finished the inning. Los Angeles retook the lead with four in the bottom of the 6th off Marichal: Hodges singled, Campanella's hit-and-run single scored Hodges from first, and Ron Cey hit a two-run home run; Hoyt Wilhelm relieved Marichal, Pee Wee Reese grounded out, Robinson doubled, Sergio Romo relieved Wilhelm, and Wheat singled Robinson home. Romo is charged with one inherited runner, who scored (IR 1/1), exactly as printed. San Francisco tied it in the top of the 7th: Williams singled and Fletcher singled on the hit and run off Gagne; Mike Marshall relieved Gagne and is charged with two inherited runners, both of whom scored (IR 2/2), exactly as printed; Mays hit a sacrifice fly, Will Clark struck out on the hit and run, and Ott singled Fletcher home. Marshall is charged with the blown save as printed. San Francisco took the lead for good in the top of the 8th off Marshall: Jeff Kent singled, Frankie Frisch pinch-ran, Posey struck out, Williams doubled, and Fletcher singled home two runs. Rod Beck threw a scoreless bottom of the 8th for San Francisco, with Bob Brenly replacing Posey at catcher for defense; Beck is charged with a hold as printed. San Francisco added three in the top of the 9th: Bonds walked and Willie McCovey doubled him home off Marshall; Clem Labine relieved Marshall and is charged with one inherited runner, who scored (IR 1/1), exactly as printed; Frisch singled McCovey home, Campanella's throwing error on the play sent Frisch to third (Los Angeles's only error of the game), Brenly struck out, and Williams grounded out to score Frisch. Santiago Casilla closed it with a scoreless 9th. Romo took the win (1.2 IP, 1 H, 0 ER, 0 BB, 3 SO): he finished the 6th and threw a scoreless 7th and was the pitcher of record when San Francisco took the lead in the 8th. Marshall took the loss (2.0 IP, 5 H, 4 ER, 3 BB, 2 SO). No save was credited in this game. There were no double plays and no printed GIDP on either side, so there is no GIDP-practice divergence to document in this game. The play rows total runs 21, RBI 20, errors 1. Stolen bases: Robinson 2, Fletcher 1, Frisch 1. Caught stealing: none. Wild pitches: Marichal 1, Casilla 1. Passed balls: none. Hit by pitch: none. Substitutes: Frankie Frisch pinch-ran for Jeff Kent in the 8th and stayed in the game; Bob Brenly replaced Buster Posey at catcher for defense in the 8th and batted in the 9th. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L6-01-G3"
+  },
+  {
+   "id": "L6-01-G4",
+   "series_id": "L6-01",
+   "game_in_series": 4,
+   "date": "2026-12-12",
+   "away": "SF",
+   "home": "LAD",
+   "away_name": "San Francisco Giants",
+   "home_name": "Los Angeles Dodgers",
+   "away_runs": 6,
+   "home_runs": 8,
+   "winner": "LAD",
+   "recap": "Los Angeles beat San Francisco 8-6 in 11 innings in Game 4 of Losers Round 6, Series 1 at Dodger Stadium, and the series is tied 2-2. Mookie Betts was the export's Player of the Game (4 for 6, two home runs, 4 RBI, 2 runs). Betts homered off Gaylord Perry in the bottom of the 1st for a 1-0 lead. In the bottom of the 4th, Duke Snider doubled and Roy Campanella singled him home off Perry for 2-0. San Francisco went ahead with three in the top of the 5th off Don Drysdale: Buster Posey hit a solo home run; Art Fletcher singled and Willie Mays singled him home on the hit and run; Mays stole second and took third on Campanella's throwing error; Will Clark grounded out; and Mel Ott reached on Campanella's two-base error as Mays scored, the first of San Francisco's two runs without an RBI. Posey homered again off Drysdale in the top of the 6th for a 4-2 lead. Drysdale stayed in to open the 9th and Bob Brenly doubled; Jim Brewer relieved and is charged with one inherited runner, who scored (IR 1/1), exactly as printed: Matt Williams grounded Brenly to third and Fletcher grounded out to score him for a 5-2 lead. Robb Nen came on for the bottom of the 9th and is charged with a hold as printed; he hit Campanella with a pitch and walked Ron Cey, Pee Wee Reese struck out, and Jackie Robinson doubled home two runs. Rod Beck relieved Nen and is charged with one inherited runner, who scored (IR 1/1), exactly as printed, and with the blown save as printed: Pedro Guerrero pinch-hit and struck out, and Betts singled Robinson home to tie the game 5-5. Neither side scored in the 10th. San Francisco went ahead in the top of the 11th off Ron Perranoski: Jeff Kent singled, Frankie Frisch pinch-ran and stole second on Brenly's hit-and-run strikeout, Matt Williams was walked intentionally, and on Art Fletcher's hit-and-run strikeout Frisch stole third and scored on Campanella's throwing error, San Francisco's second run without an RBI. Gary Lavelle took the bottom of the 11th for San Francisco and is charged with the blown save as printed: Cey homered to tie it 6-6, Reese flied out, Robinson grounded out, Guerrero walked, and Betts hit a two-run walk-off home run. Perranoski took the win (1.0 IP, 1 H, 1 ER, 1 BB, 2 SO). Lavelle took the loss (0.2 IP, 2 H, 3 ER, 1 BB, 0 SO). No save was credited in this game. Double plays: one DP-coded row (Clark 5-4-3 in the 7th), matching the printed GIDP totals (San Francisco 1, Los Angeles 0), so there is no GIDP-practice divergence to document in this game. The play rows total runs 14, RBI 12, errors 6. Stolen bases: Mays 1, Frisch 2. Caught stealing: Clark 1. Wild pitches: Drysdale 2. Passed balls: none. Hit by pitch: Campanella, by Nen. Substitutes: Bob Brenly replaced Buster Posey at catcher for defense in the 8th and doubled and scored in the 9th; Monte Irvin replaced Barry Bonds in left field for defense in the 9th and batted in the 10th; Frankie Frisch pinch-ran for Jeff Kent in the 11th and scored the go-ahead run; Pedro Guerrero pinch-hit for Zack Wheat in the 9th and stayed in the game, walking and scoring the winning run in the 11th. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L6-01-G4"
   }
  ]
 }
