@@ -1,10 +1,10 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 298,
+ "games_played": 299,
  "next_up": {
   "series_id": "W4-02",
-  "game_in_series": 3,
+  "game_in_series": 4,
   "home": "BOS",
   "away": "SF",
   "home_name": "Boston Red Sox",
@@ -4779,6 +4779,22 @@
    "recap": "San Francisco beat Boston 7-6 on a walk-off in Game 2 of Winners Round 4, Series 2 at Oracle Park. Will Clark was the export's Player of the Game (2 for 3, 1 2B, 2 R, 2 BB). Boston scored four in the 3rd off Carl Hubbell: Tris Speaker and Dustin Pedroia singled and Ted Williams hit a three-run home run; David Ortiz walked, Jimmie Foxx grounded into a double play, and Dwight Evans hit a solo home run. San Francisco got one back in the 4th off Roger Clemens: Clark doubled, Mel Ott flied to right to move him to third, Barry Bonds and Willie McCovey walked to load the bases, and Jeff Kent grounded out to second to score Clark. Matt Williams's solo home run in the 5th made it 4-2. San Francisco tied it in the 6th: Ott walked, Bonds singled, McCovey grounded out on the hit and run to move both runners up, Kent popped out, and Buster Posey's two-out single scored Ott and Bonds. Boston went back ahead in the 7th: Carlton Fisk walked and Speaker singled on the hit and run to put runners at first and third; Sergio Romo relieved Hubbell, charged with both inherited runners, and both scored (IR 2/2): pinch-hitter Bobby Doerr reached on Williams's one-base error and Fisk scored without an RBI, and walks to Ted Williams and Ortiz forced in Speaker, before Romo struck out Foxx and Evans and got Wade Boggs to end the inning with the bases loaded. Hoyt Wilhelm threw two scoreless innings for San Francisco and took the win. Boston brought in Jonathan Papelbon for the 9th and he took the loss and the blown save, both as printed: Matt Williams singled, Art Fletcher flied out, Willie Mays popped out on the hit and run, Clark, Ott and Bonds walked in succession to force in Williams and tie the game, and McCovey singled to left to score Clark and Ott; Boston recorded 26 outs. Wilhelm took the win (2.0 IP, 1 H, 0 ER, 1 BB, 3 SO); Papelbon took the loss (0.2 IP, 2 H, 3 ER, 3 BB, 0 SO). Other pitching: Hubbell 6.0 IP, 7 H, 6 R, 6 ER, 4 BB, 2 SO, 2 HR for San Francisco; Romo 1.0 IP, 0 ER, 2 BB, 2 SO; Clemens 8.0 IP, 5 H, 4 R, 4 ER, 5 BB, 1 HBP, 8 SO, 1 HR for Boston. San Francisco's only error was Williams's in the 7th, confirmed by the play rows' rebuilt error count (BOS 0 / SF 1); Boston committed none. The game's only double play was Foxx's 4-6-3 in the 3rd, matching Boston's printed GIDP total of 1 (San Francisco printed 0), so there is no GIDP-practice divergence to document in this game. Stolen bases: Fletcher stole second and third in the 7th (Fisk SB against 2, CS 1 on the game); Clark was caught stealing in the 1st, on the hit-and-run strikeout. Substitutes: Doerr pinch-hit for Pedroia in the 7th and stayed in the game; Mookie Betts replaced Evans in right field for defense in the 8th. The loser of this series drops to Losers Round 6; neither club is eliminated by a loss in this series.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W4-02-G2"
+  },
+  {
+   "id": "W4-02-G3",
+   "series_id": "W4-02",
+   "game_in_series": 3,
+   "date": "2026-12-11",
+   "away": "SF",
+   "home": "BOS",
+   "away_name": "San Francisco Giants",
+   "home_name": "Boston Red Sox",
+   "away_runs": 3,
+   "home_runs": 4,
+   "winner": "BOS",
+   "recap": "Boston beat San Francisco 4-3 in Game 3 of Winners Round 4, Series 2 at Fenway Park. Ted Williams was the export's Player of the Game (1 for 3, 1 HR, 2 RBI, 1 R, 1 BB). San Francisco scored first off Cy Young: Barry Bonds hit a solo home run in the 3rd. Boston answered in the 4th off Juan Marichal: Dustin Pedroia singled and Ted Williams hit a two-run home run. Will Clark's solo home run in the 5th tied it 2-2. San Francisco went ahead in the 8th: Bonds walked, Willie McCovey singled on the hit and run with the runners taking two, Jeff Kent struck out, and Buster Posey singled to right to score Bonds. Boston won it in the bottom of the 8th: Bob Brenly replaced Posey at catcher, Carlton Fisk doubled off Marichal, and Sergio Romo relieved, charged with the one runner he inherited, and that runner scored (IR 1/1): Tris Speaker singled to score Fisk and tie the game, pinch-hitter Bobby Doerr struck out, Ted Williams walked, David Ortiz reached on Matt Williams's two-base error and Speaker scored without an RBI, Jimmie Foxx was intentionally walked, and Dwight Evans was forced at home and out at first with the infield in to end the inning. Jonathan Papelbon threw a scoreless 9th for the save. Young took the win (8.0 IP, 6 H, 3 R, 3 ER, 4 BB, 7 SO, 2 HR); Romo took the loss (1.0 IP, 1 H, 1 R, 1 ER, 2 BB, 1 SO) and is charged with the blown save as printed. Other pitching: Marichal 7.0 IP, 8 H, 3 R, 3 ER, 1 BB, 6 SO, 1 HR for San Francisco; Papelbon 1.0 IP, 0 H, 0 ER, 1 SO for Boston. Errors: San Francisco 1 (Williams, the two-base error in the 8th), Boston 2 (Garciaparra in the 7th, Pedroia in the 2nd), confirmed by the play rows' rebuilt error count (SF 1 / BOS 2). Double plays: three DP-coded rows, all Boston batters (Pedroia 3-4-3 in the 1st, Evans 1-4-3 in the 2nd, Boggs 4-6-3 in the 4th), matching Boston's printed GIDP total of 3 (San Francisco printed 0), so there is no GIDP-practice divergence to document in this game. No stolen bases or caught stealings; Mays's steal attempt in the 7th was held at first. Substitutes: Kent pinch-hit for Frankie Frisch in the 6th; Brenly replaced Posey at catcher for defense in the 8th; Doerr pinch-hit for Pedroia in the 8th; Mookie Betts replaced Evans in right field for defense in the 9th. The loser of this series drops to Losers Round 6; neither club is eliminated by a loss in this series.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W4-02-G3"
   }
  ]
 }

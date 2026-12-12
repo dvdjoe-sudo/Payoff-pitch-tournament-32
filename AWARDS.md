@@ -57,6 +57,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jason Isringhausen | St. Louis Cardinals | 53.0 | 6 | 11.0 | 10 | 2 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
+| Jonathan Papelbon | Boston Red Sox | 42.3 | 5 | 11.2 | 15 | 8 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
@@ -66,4 +67,3 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
 | Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |
-| Clay Carroll | Cincinnati Reds | 35.1 | 1 | 17.1 | 11 | 6 |
