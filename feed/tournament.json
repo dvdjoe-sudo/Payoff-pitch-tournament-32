@@ -1,16 +1,8 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 309,
- "next_up": {
-  "series_id": "L5-01",
-  "game_in_series": 7,
-  "home": "STL",
-  "away": "CWS",
-  "home_name": "St. Louis Cardinals",
-  "away_name": "Chicago White Sox",
-  "starters": {}
- },
+ "games_played": 310,
+ "next_up": null,
  "games": [
   {
    "id": "R1-01-G1",
@@ -4955,6 +4947,22 @@
    "recap": "Chicago beat St. Louis 8-7 in Game 6 of Losers Round 5, Series 1 at Guaranteed Rate Field to tie the series 3-3 and force a Game 7. Joe Jackson was the export's Player of the Game (2 for 5, a triple, a home run, 2 RBI, 2 runs), the home run a walk-off shot in the bottom of the 9th. Chicago scored four in the 3rd off Bob Gibson: Fielder Jones, who manages Chicago and also played center field and batted leadoff, walked, Eddie Collins sacrificed him up, Frank Thomas singled, Minnie Miñoso's groundout scored Jones, Jackson tripled home Thomas, and Robin Ventura hit a two-run home run. St. Louis chipped back: Jim Edmonds walked and Lou Brock tripled him home in the 4th; Ken Boyer's home run and Stan Musial's run-scoring single, after Ozzie Smith singled and stole second, made it 4-3 in the 5th; and Brock's solo home run off Ed Walsh tied it 4-4 in the 6th. St. Louis went ahead with two in the 8th: Brock reached on Walsh's error, Mark McGwire and Boyer walked around Yadier Molina's flyout to load the bases, and Dámaso Marte, charged with three inherited runners, two of whom scored (IR 3/2), walked Smith to force in Brock and gave up Musial's fielder's-choice grounder, which scored McGwire. Chicago tied it in the bottom of the 8th: Ventura and Magglio Ordóñez singled off Gibson, and Luke Appling's hit-and-run single scored both runners; Ryan Helsley, charged with one inherited runner, who did not score (IR 1/0), relieved Gibson and recorded three outs on two batters faced: Carlton Fisk flied out, and Fielder Jones struck out on the hit and run, which forced Appling to attempt the steal, and Appling was caught stealing on Molina's throw for the third out. Joe Medwick, pinch-hitting for Brock, homered off Marte in the 9th to put St. Louis ahead 7-6. Todd Worrell, charged with the blown save as printed, took the 9th for St. Louis: Collins grounded out, Thomas homered to tie it, Miñoso flied out, and Jackson hit the walk-off home run. Marte took the win (1.2 IP, 1 H, 1 ER, 2 BB, 1 SO, 1 HR); Worrell took the loss (0.2 IP, 2 H, 2 ER, 2 HR). Gibson went seven innings for St. Louis (7.0 IP, 12 H, 6 ER, 2 BB, 6 SO, 1 HR) and Walsh seven and a third for Chicago (7.1 IP, 7 H, 6 R, 4 ER, 6 BB, 9 SO, 2 HR). Errors: St. Louis 1 (Molina, whose throw sailed after Collins's 5th-inning single), Chicago 1 (Walsh), confirmed by the play rows' rebuilt error count (STL 1 / CWS 1). No double plays were turned and neither club grounded into one, so there is no GIDP-practice divergence to document in this game. Stolen bases: Smith and Musial for St. Louis, Collins for Chicago; caught stealing: Appling, thrown out by Molina in the 8th. Catching lines as the Rec carries them: Molina PB 0, SB against 1, CS 1; Fisk PB 0, SB against 2, CS 0. Substitutes: Medwick pinch-hit for Brock in the 9th and homered; Red Schoendienst replaced Rogers Hornsby at second base in the 8th and did not bat. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L5-01-G6"
+  },
+  {
+   "id": "L5-01-G7",
+   "series_id": "L5-01",
+   "game_in_series": 7,
+   "date": "2026-12-12",
+   "away": "CWS",
+   "home": "STL",
+   "away_name": "Chicago White Sox",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 6,
+   "home_runs": 7,
+   "winner": "STL",
+   "recap": "St. Louis beat Chicago 7-6 in 10 innings in Game 7 of Losers Round 5, Series 1 at Busch Stadium to win the series 4-3 and eliminate Chicago. Rogers Hornsby was the export's Player of the Game (3 for 5, a home run, 2 RBI, 1 run, 1 stolen base), his 10th-inning home run off Bobby Jenks tying the game before Lou Brock's single won it. Chicago struck first in the 4th off Dizzy Dean: Minnie Miñoso doubled, Joe Jackson's groundout moved him up, Robin Ventura's sacrifice fly scored him, and Magglio Ordóñez homered for a 2-0 lead. St. Louis tied it in the 5th off Red Faber: Jim Edmonds homered, Lou Brock tripled, and Yadier Molina singled Brock home. Chicago went back ahead in the 6th when Miñoso reached on Edmonds's three-base error in center field and Jackson's sacrifice fly scored him, unearned. Chicago added two in the 7th: Luke Appling singled and Carlton Fisk walked, Dean leaving hurt on the walk; Fielder Jones, who manages Chicago and also played center field and batted leadoff, sacrificed both runners up, Eddie Collins singled Appling home, and Frank Thomas's sacrifice fly scored Fisk. Ryan Helsley, who relieved Dean, was charged with two inherited runners, both of whom scored (IR 2/2). St. Louis answered with three in the bottom of the 7th to tie it 5-5: Brock singled, Mark McGwire was hit by a pitch, Molina grounded into a 5-4-3 double play, and then Ken Boyer hit a two-run home run, Ozzie Smith and Stan Musial singled, and Hornsby's single scored Smith. Todd Worrell pitched a scoreless 8th for St. Louis: Jackson walked, and Ventura struck out on the hit and run, Jackson caught stealing on Molina's throw for the double play. Bruce Sutter pitched a perfect 9th, and Faber finished nine innings for Chicago. In the 10th, Lindy McDaniel took over for St. Louis: Collins struck out, Thomas singled, Miñoso popped out, and Jackson doubled Thomas home to put Chicago ahead 6-5. Jenks, charged with the blown save as printed, took the bottom of the 10th for Chicago: Musial grounded out, Hornsby homered to tie it, Albert Pujols flied out, Edmonds doubled, and Brock singled Edmonds home with the winning run. McDaniel took the win (1.0 IP, 2 H, 1 ER, 2 SO); Jenks took the loss (0.2 IP, 3 H, 2 ER, 1 HR). Faber went nine innings for Chicago (9.0 IP, 10 H, 5 ER, 7 SO, 2 HR, 1 HBP) and Dean six for St. Louis (6.0 IP, 4 H, 5 R, 4 ER, 3 BB, 3 SO, 1 HR, 1 HBP), with Helsley (1.0 IP, 0 ER), Worrell (1.0 IP, 0 ER) and Sutter (1.0 IP, 0 ER) bridging to McDaniel. Errors: St. Louis 1 (Edmonds), Chicago 0, confirmed by the play rows' rebuilt error count (CWS 0 / STL 1). The game's one double play, Molina's 5-4-3 grounder in the 7th, matched St. Louis's printed GIDP 1, so there is no GIDP-practice divergence to document in this game. Stolen bases: Collins for Chicago, Hornsby for St. Louis; caught stealing: Jackson, thrown out by Molina in the 8th. Catching lines as the Rec carries them: Molina PB 0, SB against 1, CS 1; Fisk PB 0, SB against 1, CS 0. No substitutes batted for either club. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L5-01-G7"
   }
  ]
 }
