@@ -9,15 +9,15 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
+| Albert Pujols | St. Louis Cardinals | 142.0 | 72 | 34 | 25 | 7 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Rogers Hornsby | St. Louis Cardinals | 141.5 | 79 | 25 | 26 | 6 |
-| Albert Pujols | St. Louis Cardinals | 138.5 | 70 | 33 | 25 | 7 |
+| Stan Musial | St. Louis Cardinals | 137.0 | 77 | 25 | 24 | 4 |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
-| Stan Musial | St. Louis Cardinals | 130.0 | 73 | 24 | 22 | 3 |
+| Ozzie Smith | St. Louis Cardinals | 131.5 | 66 | 26 | 24 | 2 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Ozzie Smith | St. Louis Cardinals | 122.5 | 60 | 24 | 23 | 1 |
 | Ken Boyer | St. Louis Cardinals | 118.5 | 67 | 24 | 21 | 9 |
 | Bill Freehan | Detroit Tigers | 116.5 | 65 | 21 | 26 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
@@ -52,13 +52,13 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jason Isringhausen | St. Louis Cardinals | 83.8 | 8 | 22.0 | 22 | 6 |
+| Jason Isringhausen | St. Louis Cardinals | 89.7 | 9 | 23.0 | 23 | 7 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
+| Ryan Helsley | St. Louis Cardinals | 49.5 | 2 | 21.2 | 13 | 6 |
 | Lindy McDaniel | St. Louis Cardinals | 49.0 | 1 | 27.0 | 20 | 12 |
-| Ryan Helsley | St. Louis Cardinals | 48.6 | 2 | 20.2 | 12 | 5 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
