@@ -17,12 +17,12 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Ozzie Smith | St. Louis Cardinals | 137.0 | 69 | 28 | 24 | 2 |
 | Ken Boyer | St. Louis Cardinals | 132.5 | 73 | 26 | 26 | 10 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
+| Barry Bonds | San Francisco Giants | 126.5 | 70 | 20 | 23 | 10 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Barry Bonds | San Francisco Giants | 119.0 | 66 | 19 | 21 | 9 |
-| Jackie Robinson | Los Angeles Dodgers | 118.0 | 61 | 27 | 21 | 4 |
-| Mookie Betts | Los Angeles Dodgers | 118.0 | 67 | 22 | 23 | 7 |
+| Shohei Ohtani | Los Angeles Dodgers | 120.5 | 67 | 22 | 27 | 11 |
+| Willie Mays | San Francisco Giants | 119.5 | 70 | 22 | 23 | 6 |
 
 ## Cy Young
 
@@ -42,9 +42,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Don Drysdale | Los Angeles Dodgers | 53.1 | 48.2 | 3 | 41 | 15 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
+| Clayton Kershaw | Los Angeles Dodgers | 48.6 | 44.2 | 4 | 40 | 17 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
-| Dazzy Vance | Los Angeles Dodgers | 46.0 | 49.0 | 4 | 46 | 25 |
 
 ## Reliever
 
@@ -64,6 +64,6 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
 | Clem Labine | Los Angeles Dodgers | 44.1 | 2 | 18.2 | 22 | 8 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
+| Hoyt Wilhelm | San Francisco Giants | 41.1 | 1 | 21.1 | 21 | 10 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
-| Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
