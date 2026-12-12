@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 326,
+ "games_played": 327,
  "next_up": {
   "series_id": "L7-01",
-  "game_in_series": 4,
-  "home": "LAD",
-  "away": "STL",
-  "home_name": "Los Angeles Dodgers",
-  "away_name": "St. Louis Cardinals",
+  "game_in_series": 5,
+  "home": "STL",
+  "away": "LAD",
+  "home_name": "St. Louis Cardinals",
+  "away_name": "Los Angeles Dodgers",
   "starters": {}
  },
  "games": [
@@ -5227,6 +5227,22 @@
    "recap": "St. Louis routed Los Angeles 12-2 in Game 3 of Losers Round 7 at Dodger Stadium. Stan Musial was the export's Player of the Game (3 for 4, 1 2B, 2 HR, 4 RBI, 2 R, 1 BB). St. Louis hit seven home runs in all. The Cardinals scored three in the 1st off Dazzy Vance on solo home runs by Ozzie Smith, Musial and Lou Brock, three in the 3rd (Musial's second home run and Joe Medwick's two-run home run, both off Vance), one in the 4th (Ken Boyer scored from first on Ozzie Smith's hit-and-run single), one in the 5th (Albert Pujols's home run), two in the 6th (Musial's double scored Ted Simmons and Boyer), one in the 7th (Brock scored on Clem Labine's wild pitch during Simmons's at-bat) and one in the 8th (Boyer's home run). Adam Wainwright got the win (5.1 IP, 21 BF, 4 H, 0 ER, 1 BB, 4 SO). Lindy McDaniel earned the save with 3.2 innings of relief (18 BF, 4 H, 2 ER, 3 BB, 3 SO, 1 HR). Vance took the loss (2.2 IP, 15 BF, 7 H, 6 ER, 1 SO, 5 HR) and Labine threw 6.1 innings of long relief (28 BF, 7 H, 6 ER, 4 BB, 6 SO, 2 HR). Los Angeles scored in the 7th on Ron Cey's home run off McDaniel and in the 9th when Roy Campanella, who had walked and reached third on Cey's hit-and-run single, scored on Pee Wee Reese's fielder's-choice forceout at second, with no RBI charged on the play. Three double plays match the printed GIDP totals (St. Louis 2, Los Angeles 1): Campanella's 4-6-3 in the 2nd, Rogers Hornsby's 6-4-3 in the 4th and Medwick's 1-6-3 in the 5th. A fourth DP-coded row, Reese's bottom-9th forceout (5-4-3), is a GIDP-practice non-case, documented here under Joe's standing rule (2026-11-10): the row's own text and steps say the play was a forceout at second with no double play (range C), and the row records only one out (outs 0 to 1, the batter reaching first), so no double play happened on the play; Los Angeles's printed GIDP total of 1 stands as booked and the printed book line is unchanged. The converter's row rebuild counts that DP-coded row as a GIDP for Reese, which is the single documented gate_bat divergence in this game. Jackie Robinson stole one base. Wainwright hit one batter (Mookie Betts). Simmons pinch-hit for Yadier Molina in the 6th and caught the rest of the game. There were no errors and no passed balls; Labine's wild pitch in the 7th was the game's only wild pitch. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L7-01-G3"
+  },
+  {
+   "id": "L7-01-G4",
+   "series_id": "L7-01",
+   "game_in_series": 4,
+   "date": "2026-12-12",
+   "away": "STL",
+   "home": "LAD",
+   "away_name": "St. Louis Cardinals",
+   "home_name": "Los Angeles Dodgers",
+   "away_runs": 0,
+   "home_runs": 6,
+   "winner": "LAD",
+   "recap": "Los Angeles shut out St. Louis 6-0 in Game 4 of Losers Round 7 at Dodger Stadium. Don Drysdale was the export's Player of the Game, throwing a complete-game shutout (9.0 IP, 34 BF, 6 H, 0 ER, 2 BB, 6 SO). Los Angeles scored four in the 3rd off Harry Brecheen (Roy Campanella walked, Pee Wee Reese sacrificed him to second, Jackie Robinson's single scored Campanella, Zack Wheat singled, Mookie Betts's single scored Robinson, and Shohei Ohtani's two-run triple scored Wheat and Betts), one in the 4th (Campanella's solo home run off Brecheen) and one in the 6th (Campanella's second home run, off Ryan Helsley). Campanella finished 3 for 3 with 3 runs scored, 2 home runs, 2 RBI and a walk. Brecheen took the loss (5.0 IP, 23 BF, 7 H, 5 ER, 1 BB, 2 SO, 1 HR) and Helsley threw 3.0 innings of relief (12 BF, 3 H, 1 ER, 1 SO, 1 HR). Every run in the game scored on an RBI play. One double play matches the printed GIDP totals (St. Louis 1, Los Angeles 0): Mark McGwire's 5-4-3 in the 5th. Reese's sacrifice bunt in the 3rd was the game's only sacrifice. There were no errors, no stolen bases, no caught stealings, no wild pitches, no passed balls and no hit batters. The only change on either side was Helsley relieving Brecheen in the 6th. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L7-01-G4"
   }
  ]
 }
