@@ -10,9 +10,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Rogers Hornsby | St. Louis Cardinals | 152.5 | 85 | 28 | 28 | 6 |
 | Stan Musial | St. Louis Cardinals | 150.5 | 85 | 26 | 26 | 4 |
+| Duke Snider | Los Angeles Dodgers | 149.5 | 87 | 27 | 28 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Albert Pujols | St. Louis Cardinals | 147.5 | 75 | 35 | 26 | 7 |
-| Duke Snider | Los Angeles Dodgers | 146.5 | 85 | 26 | 28 | 12 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Ozzie Smith | St. Louis Cardinals | 137.0 | 69 | 28 | 24 | 2 |
 | Ken Boyer | St. Louis Cardinals | 132.5 | 73 | 26 | 26 | 10 |
@@ -42,9 +42,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Christy Mathewson | San Francisco Giants | 48.0 | 49.0 | 3 | 47 | 21 |
-| Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
 | Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
+| Dazzy Vance | Los Angeles Dodgers | 46.0 | 49.0 | 4 | 46 | 25 |
 
 ## Reliever
 
@@ -63,7 +63,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Kenley Jansen | Los Angeles Dodgers | 45.2 | 3 | 14.2 | 21 | 5 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
+| Clem Labine | Los Angeles Dodgers | 41.7 | 2 | 16.1 | 20 | 6 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
-| Clem Labine | Los Angeles Dodgers | 40.8 | 2 | 15.1 | 19 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Robb Nen | San Francisco Giants | 38.7 | 5 | 9.1 | 10 | 6 |
