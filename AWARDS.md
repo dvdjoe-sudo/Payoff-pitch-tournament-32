@@ -8,7 +8,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Duke Snider | Los Angeles Dodgers | 154.0 | 90 | 28 | 28 | 12 |
+| Duke Snider | Los Angeles Dodgers | 159.0 | 93 | 30 | 28 | 12 |
 | Rogers Hornsby | St. Louis Cardinals | 152.5 | 85 | 28 | 28 | 6 |
 | Stan Musial | St. Louis Cardinals | 150.5 | 85 | 26 | 26 | 4 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
@@ -59,8 +59,8 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 51.8 | 2 | 23.1 | 14 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 50.2 | 1 | 31.2 | 26 | 19 |
+| Kenley Jansen | Los Angeles Dodgers | 48.7 | 3 | 16.0 | 23 | 5 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Kenley Jansen | Los Angeles Dodgers | 45.2 | 3 | 14.2 | 21 | 5 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Clem Labine | Los Angeles Dodgers | 41.7 | 2 | 16.1 | 20 | 6 |
