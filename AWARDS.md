@@ -9,20 +9,20 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
-| Albert Pujols | St. Louis Cardinals | 142.0 | 72 | 34 | 25 | 7 |
+| Albert Pujols | St. Louis Cardinals | 144.5 | 73 | 34 | 26 | 7 |
+| Rogers Hornsby | St. Louis Cardinals | 142.5 | 79 | 26 | 26 | 6 |
+| Stan Musial | St. Louis Cardinals | 142.5 | 81 | 25 | 25 | 4 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Rogers Hornsby | St. Louis Cardinals | 141.5 | 79 | 25 | 26 | 6 |
-| Stan Musial | St. Louis Cardinals | 137.0 | 77 | 25 | 24 | 4 |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
-| Ozzie Smith | St. Louis Cardinals | 131.5 | 66 | 26 | 24 | 2 |
+| Ozzie Smith | St. Louis Cardinals | 134.0 | 67 | 27 | 24 | 2 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Ken Boyer | St. Louis Cardinals | 118.5 | 67 | 24 | 21 | 9 |
-| Bill Freehan | Detroit Tigers | 116.5 | 65 | 21 | 26 | 9 |
+| Ken Boyer | St. Louis Cardinals | 123.0 | 69 | 25 | 22 | 9 |
+| Bill Freehan | Detroit Tigers | 122.5 | 68 | 22 | 28 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Eddie Collins | Chicago White Sox | 114.5 | 62 | 20 | 17 | 4 |
-| Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
+| Ty Cobb | Detroit Tigers | 114.5 | 68 | 25 | 12 | 4 |
 
 ## Cy Young
 
@@ -43,8 +43,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Don Drysdale | Los Angeles Dodgers | 50.8 | 40.2 | 3 | 35 | 10 |
 | Dazzy Vance | Los Angeles Dodgers | 47.9 | 44.0 | 4 | 40 | 19 |
 | Carl Hubbell | San Francisco Giants | 46.6 | 45.0 | 4 | 23 | 15 |
+| Tommy Bridges | Detroit Tigers | 46.0 | 39.1 | 4 | 35 | 14 |
 | Lefty Gomez | New York Yankees | 45.7 | 32.1 | 3 | 35 | 8 |
-| Clayton Kershaw | Los Angeles Dodgers | 44.5 | 36.2 | 3 | 30 | 10 |
 
 ## Reliever
 
@@ -57,13 +57,13 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
-| Ryan Helsley | St. Louis Cardinals | 49.5 | 2 | 21.2 | 13 | 6 |
-| Lindy McDaniel | St. Louis Cardinals | 49.0 | 1 | 27.0 | 20 | 12 |
+| Ryan Helsley | St. Louis Cardinals | 51.8 | 2 | 23.1 | 14 | 7 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
+| Lindy McDaniel | St. Louis Cardinals | 46.7 | 1 | 29.0 | 23 | 17 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
+| Willie Hernandez | Detroit Tigers | 41.1 | 3 | 15.1 | 11 | 6 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
-| Willie Hernandez | Detroit Tigers | 40.4 | 3 | 15.0 | 11 | 6 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
-| Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
+| Aurelio Lopez | Detroit Tigers | 36.8 | 2 | 16.0 | 17 | 8 |
