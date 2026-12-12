@@ -10,14 +10,14 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Rogers Hornsby | St. Louis Cardinals | 138.0 | 77 | 24 | 26 | 6 |
+| Rogers Hornsby | St. Louis Cardinals | 141.5 | 79 | 25 | 26 | 6 |
+| Albert Pujols | St. Louis Cardinals | 138.5 | 70 | 33 | 25 | 7 |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
-| Albert Pujols | St. Louis Cardinals | 135.5 | 69 | 33 | 23 | 7 |
+| Stan Musial | St. Louis Cardinals | 130.0 | 73 | 24 | 22 | 3 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Stan Musial | St. Louis Cardinals | 122.0 | 68 | 22 | 21 | 2 |
-| Ozzie Smith | St. Louis Cardinals | 120.5 | 59 | 23 | 23 | 1 |
+| Ozzie Smith | St. Louis Cardinals | 122.5 | 60 | 24 | 23 | 1 |
 | Ken Boyer | St. Louis Cardinals | 118.5 | 67 | 24 | 21 | 9 |
 | Bill Freehan | Detroit Tigers | 116.5 | 65 | 21 | 26 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
