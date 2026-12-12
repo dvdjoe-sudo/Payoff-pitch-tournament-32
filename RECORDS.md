@@ -120,3 +120,5 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Los Angeles Dodgers scored 10 against Chicago Cubs in L5-02-G3.
 - Los Angeles Dodgers scored 11 against Chicago Cubs in L5-02-G5.
 - Chicago White Sox scored 12 against St. Louis Cardinals in L5-01-G2.
+- Chicago White Sox scored 11 against St. Louis Cardinals in L5-01-G5.
+- St. Louis Cardinals scored 12 against Chicago White Sox in L5-01-G5.

@@ -375,6 +375,18 @@
    "home_runs": 4,
    "winner": "STL",
    "recap": "St. Louis beat Chicago 7-4 in Game 4 of Losers Round 5, Series 1 at Guaranteed Rate Field to tie the series 2-2. Ozzie Smith was the export's Player of the Game (3 for 5, a double, a home run, 4 RBI). Frank Thomas staked Chicago to a 2-0 lead with solo home runs off Harry Brecheen in the 1st and 4th. St. Louis tied it in the 5th: Mark McGwire walked and Smith hit a two-run home run off Ted Lyons. The Cardinals broke it open with five in the 6th off Keith Foulke, who had relieved Lyons with Rogers Hornsby on second and is charged with that inherited runner scoring (IR 1/1): Hornsby scored on Lou Brock's single, Joe Medwick singled, McGwire walked, pinch-hitter Ted Simmons doubled home two, and Smith singled home two more. Eddie Cicotte relieved Foulke and threw 3.1 scoreless innings, charged with one inherited runner, who did not score (IR 1/0). Brecheen took the win (5.0 IP, 3 H, 2 ER, 1 BB, 4 SO, 2 HR); Lyons took the loss (5.0 IP, 4 H, 3 ER, 2 BB, 2 SO, 1 HR). Chicago cut it to 7-3 in the 6th: Chet Lemon doubled off Brecheen, Nellie Fox reached on Smith's error, and Lemon scored on Thomas's double-play grounder, a run with no RBI on the play; Lindy McDaniel, charged with one inherited runner, who scored (IR 1/1), finished the inning and threw three innings in all (3.0 IP, 3 H, 1 ER). Chicago added one in the 7th: Joe Jackson walked, stole second, and scored on Magglio Ord\u00f3\u00f1ez's single. Jason Isringhausen threw a scoreless 9th for the save, striking out Luke Appling and Carlton Fisk. Errors: St. Louis 2 (Ken Boyer, Ozzie Smith), Chicago 1 (Chet Lemon), confirmed by the play rows' rebuilt error count (STL 2 / CWS 1). The game's one double play (Thomas 5-4-3 in the 6th) matches Chicago's printed GIDP total of 1, so there is no GIDP-practice divergence to document in this game. Substitutes: Simmons pinch-hit for Yadier Molina in the 6th and stayed to catch; Red Schoendienst replaced Hornsby at second base in the 8th and batted once; Jim Edmonds replaced Brock in center field in the 9th and did not bat. The loser of this series is eliminated."
+  },
+  {
+   "id": "L5-01-G5",
+   "date": "2026-12-11",
+   "away": "CWS",
+   "home": "STL",
+   "away_name": "Chicago White Sox",
+   "home_name": "St. Louis Cardinals",
+   "away_runs": 11,
+   "home_runs": 12,
+   "winner": "STL",
+   "recap": "St. Louis beat Chicago 12-11 in 16 innings in Game 5 of Losers Round 5, Series 1 at Busch Stadium to lead the series 3-2. At 16 innings it is the longest game in tournament history, passing the 14-inning L1-08 Game 3. Albert Pujols was the export's Player of the Game (3 for 6, three home runs, 6 RBI, 4 runs, 2 walks). Pujols opened the scoring with a two-run home run off Mark Buehrle in the 1st after Rogers Hornsby's double. Chicago tied it in the 2nd: Joe Jackson walked, Robin Ventura's hit-and-run single moved him up, Luke Appling singled him home, and Carlton Fisk singled home Ventura. Chicago scored four in the 3rd off Chris Carpenter: Minnie Mi\u00f1oso's hit-and-run single and Jackson's single scored Eddie Collins, Ventura's triple scored Mi\u00f1oso and Jackson, and Appling's single scored Ventura; Todd Worrell relieved Carpenter with Appling aboard and is charged with one inherited runner, who did not score (IR 1/0). Hornsby doubled home Ozzie Smith in the 3rd, and Mark McGwire's two-run home run off Buehrle in the 4th cut it to 6-5. Magglio Ord\u00f3\u00f1ez's solo home run off Bruce Sutter in the 5th made it 7-5. St. Louis took the lead with three in the 5th: Smith singled, stole second, and scored on Hornsby's single off Buehrle, and D\u00e1maso Marte, charged with one inherited runner, who scored (IR 1/1), gave up Pujols's second two-run home run and is charged with the blown save as printed. Pujols's third two-run home run, off Keith Foulke in the 7th after Stan Musial's double, made it 10-7. Chicago rallied: Fielder Jones, who manages Chicago and also played center field and batted leadoff, walked in the 8th and Frank Thomas hit a two-run home run off Dizzy Dean to cut it to 10-9, and in the 9th Fisk singled and Jones hit a two-run home run off Jason Isringhausen, who is charged with the blown save as printed, to put Chicago ahead 11-10. Ted Simmons, who had pinch-hit for Yadier Molina in the 8th and stayed to catch, singled home Pujols off Bobby Jenks in the bottom of the 9th to tie it 11-11; Jenks is charged with the blown save as printed. Ryan Helsley and Dizzy Dean are each charged with a hold as printed. From there Isringhausen and Hoyt Wilhelm matched scoreless innings: Wilhelm escaped the 15th after Musial's double and an intentional walk to Pujols, retiring Jim Edmonds on a groundout with the infield in and striking out Joe Medwick, and in the 16th Isringhausen stranded Fisk, who had walked and been sacrificed to second. In the bottom of the 16th, after McGwire struck out, Simmons hit the walk-off home run off Wilhelm. Isringhausen took the win with eight innings of relief (8.0 IP, 7 H, 2 ER, 2 BB, 7 SO, 1 HR, 1 WP); Wilhelm took the loss (6.1 IP, 6 H, 1 ER, 2 BB, 6 SO, 1 HR). Errors: none by either club, confirmed by the play rows' rebuilt error count (CWS 0 / STL 0). The game's two double plays (Molina 6-4-3 in the 2nd, Ozzie Smith 4-6-3 in the 14th) match St. Louis's printed GIDP total of 2, and Chicago grounded into none, so there is no GIDP-practice divergence to document in this game. Substitutes: Red Schoendienst replaced Hornsby at second base in the 7th; Simmons pinch-hit for Molina in the 8th and stayed to catch; Medwick replaced Lou Brock in left field in the 8th. The loser of this series is eliminated."
   }
  ],
  "undated": [],
@@ -1069,6 +1081,18 @@
     "team": "CWS",
     "runs": 12,
     "opponent": "STL"
+   },
+   {
+    "game": "L5-01-G5",
+    "team": "CWS",
+    "runs": 11,
+    "opponent": "STL"
+   },
+   {
+    "game": "L5-01-G5",
+    "team": "STL",
+    "runs": 12,
+    "opponent": "CWS"
    }
   ]
  }
