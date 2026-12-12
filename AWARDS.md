@@ -9,17 +9,17 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
+| Frank Thomas | Chicago White Sox | 127.0 | 74 | 19 | 26 | 9 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Joe Jackson | Chicago White Sox | 118.5 | 69 | 25 | 18 | 4 |
+| Joe Jackson | Chicago White Sox | 121.0 | 69 | 26 | 18 | 4 |
+| Rogers Hornsby | St. Louis Cardinals | 117.5 | 66 | 21 | 21 | 5 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
 | Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
-| Frank Thomas | Chicago White Sox | 115.0 | 66 | 17 | 24 | 7 |
-| Rogers Hornsby | St. Louis Cardinals | 113.5 | 63 | 20 | 21 | 5 |
 | Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
+| Stan Musial | St. Louis Cardinals | 106.5 | 57 | 21 | 19 | 2 |
 | Brooks Robinson | Baltimore Orioles | 106.0 | 59 | 20 | 24 | 5 |
-| Stan Musial | St. Louis Cardinals | 106.0 | 57 | 21 | 19 | 2 |
 | Albert Pujols | St. Louis Cardinals | 105.5 | 53 | 27 | 17 | 4 |
 | Eddie Collins | Chicago White Sox | 105.5 | 58 | 19 | 16 | 4 |
 | Jeff Bagwell | Houston Astros | 104.5 | 66 | 17 | 15 | 8 |
@@ -53,17 +53,17 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Bobby Jenks | Chicago White Sox | 64.4 | 8 | 13.0 | 11 | 4 |
+| Jason Isringhausen | St. Louis Cardinals | 62.1 | 7 | 13.0 | 14 | 3 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
-| Jason Isringhausen | St. Louis Cardinals | 54.3 | 6 | 12.0 | 12 | 3 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
+| Lindy McDaniel | St. Louis Cardinals | 47.7 | 1 | 26.0 | 18 | 11 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Lindy McDaniel | St. Louis Cardinals | 42.8 | 1 | 23.0 | 17 | 10 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
+| Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Ryan Helsley | St. Louis Cardinals | 38.1 | 2 | 16.0 | 9 | 5 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
 | Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
-| Aurelio Lopez | Detroit Tigers | 36.1 | 2 | 15.2 | 17 | 8 |
