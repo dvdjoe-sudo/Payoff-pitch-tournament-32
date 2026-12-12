@@ -1,8 +1,16 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 310,
- "next_up": null,
+ "games_played": 311,
+ "next_up": {
+  "series_id": "L6-02",
+  "game_in_series": 2,
+  "home": "DET",
+  "away": "STL",
+  "home_name": "Detroit Tigers",
+  "away_name": "St. Louis Cardinals",
+  "starters": {}
+ },
  "games": [
   {
    "id": "R1-01-G1",
@@ -4963,6 +4971,22 @@
    "recap": "St. Louis beat Chicago 7-6 in 10 innings in Game 7 of Losers Round 5, Series 1 at Busch Stadium to win the series 4-3 and eliminate Chicago. Rogers Hornsby was the export's Player of the Game (3 for 5, a home run, 2 RBI, 1 run, 1 stolen base), his 10th-inning home run off Bobby Jenks tying the game before Lou Brock's single won it. Chicago struck first in the 4th off Dizzy Dean: Minnie Miñoso doubled, Joe Jackson's groundout moved him up, Robin Ventura's sacrifice fly scored him, and Magglio Ordóñez homered for a 2-0 lead. St. Louis tied it in the 5th off Red Faber: Jim Edmonds homered, Lou Brock tripled, and Yadier Molina singled Brock home. Chicago went back ahead in the 6th when Miñoso reached on Edmonds's three-base error in center field and Jackson's sacrifice fly scored him, unearned. Chicago added two in the 7th: Luke Appling singled and Carlton Fisk walked, Dean leaving hurt on the walk; Fielder Jones, who manages Chicago and also played center field and batted leadoff, sacrificed both runners up, Eddie Collins singled Appling home, and Frank Thomas's sacrifice fly scored Fisk. Ryan Helsley, who relieved Dean, was charged with two inherited runners, both of whom scored (IR 2/2). St. Louis answered with three in the bottom of the 7th to tie it 5-5: Brock singled, Mark McGwire was hit by a pitch, Molina grounded into a 5-4-3 double play, and then Ken Boyer hit a two-run home run, Ozzie Smith and Stan Musial singled, and Hornsby's single scored Smith. Todd Worrell pitched a scoreless 8th for St. Louis: Jackson walked, and Ventura struck out on the hit and run, Jackson caught stealing on Molina's throw for the double play. Bruce Sutter pitched a perfect 9th, and Faber finished nine innings for Chicago. In the 10th, Lindy McDaniel took over for St. Louis: Collins struck out, Thomas singled, Miñoso popped out, and Jackson doubled Thomas home to put Chicago ahead 6-5. Jenks, charged with the blown save as printed, took the bottom of the 10th for Chicago: Musial grounded out, Hornsby homered to tie it, Albert Pujols flied out, Edmonds doubled, and Brock singled Edmonds home with the winning run. McDaniel took the win (1.0 IP, 2 H, 1 ER, 2 SO); Jenks took the loss (0.2 IP, 3 H, 2 ER, 1 HR). Faber went nine innings for Chicago (9.0 IP, 10 H, 5 ER, 7 SO, 2 HR, 1 HBP) and Dean six for St. Louis (6.0 IP, 4 H, 5 R, 4 ER, 3 BB, 3 SO, 1 HR, 1 HBP), with Helsley (1.0 IP, 0 ER), Worrell (1.0 IP, 0 ER) and Sutter (1.0 IP, 0 ER) bridging to McDaniel. Errors: St. Louis 1 (Edmonds), Chicago 0, confirmed by the play rows' rebuilt error count (CWS 0 / STL 1). The game's one double play, Molina's 5-4-3 grounder in the 7th, matched St. Louis's printed GIDP 1, so there is no GIDP-practice divergence to document in this game. Stolen bases: Collins for Chicago, Hornsby for St. Louis; caught stealing: Jackson, thrown out by Molina in the 8th. Catching lines as the Rec carries them: Molina PB 0, SB against 1, CS 1; Fisk PB 0, SB against 1, CS 0. No substitutes batted for either club. The loser of this series is eliminated.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L5-01-G7"
+  },
+  {
+   "id": "L6-02-G1",
+   "series_id": "L6-02",
+   "game_in_series": 1,
+   "date": "2026-12-12",
+   "away": "STL",
+   "home": "DET",
+   "away_name": "St. Louis Cardinals",
+   "home_name": "Detroit Tigers",
+   "away_runs": 5,
+   "home_runs": 3,
+   "winner": "STL",
+   "recap": "St. Louis beat Detroit 5-3 in the opener of Losers Round 6, Series 2 at Comerica Park. Joe Medwick was the export's Player of the Game (3 for 3, a double, a home run, 3 RBI, 1 run scored, 1 walk). St. Louis scored in the 1st when Ozzie Smith singled and Rogers Hornsby's sacrifice fly brought him home. Detroit answered in the bottom of the 1st: Ty Cobb singled and Al Kaline hit a two-run home run off Bob Gibson. Medwick's solo home run off Hal Newhouser in the 2nd tied the game 2-2, and it stayed tied into the 6th. In the 6th, Albert Pujols walked off Newhouser, Mike Henneman relieved, and Medwick doubled Pujols home for a 3-2 lead; the run was charged to Newhouser, and Henneman is charged with one inherited runner, who scored (IR 1/1), exactly as printed. Newhouser took the loss (5.1 IP, 7 H, 3 ER, 1 BB, 4 SO, 1 HR); Henneman threw 1.2 scoreless innings. Gibson took the win (6.0 IP, 6 H, 2 ER, 1 BB, 4 SO, 1 HR). St. Louis added two in the 8th: John Hiller faced two batters and both reached (Red Schoendienst and Pujols), Willie Hernandez relieved him, and Medwick's single scored Schoendienst and Ted Simmons' single scored Pujols; both runs were charged to Hiller (0.0 IP, 1 H, 2 ER, 1 BB), and Hernandez is charged with two inherited runners, both of whom scored (IR 2/2), exactly as printed; Hernandez threw 2.0 scoreless innings. Mark McGwire pinch-hit for Enos Slaughter in the 8th. Al Brazle recorded the first out of the 7th for St. Louis and is charged with a hold as printed; Ryan Helsley finished the 7th and threw the 8th (1.2 IP, 0 H, 0 ER, 3 BB, 1 SO) and is charged with a hold as printed. Ted Simmons pinch-hit for Yadier Molina in the 7th, stayed in at catcher, and drove in the 8th's second run. Red Schoendienst took over at second base for Hornsby in the 7th and scored in the 8th. Jason Isringhausen took the 9th for the save (1.0 IP, 3 H, 1 ER, 1 SO): Bobby Veach scored on Alan Trammell's forceout before Charlie Gehringer's flyout ended the game. Cobb went 4 for 5 in defeat for Detroit. Neither club committed an error. The game's three double plays (Boyer 4-6-3 and Slaughter 4-6-3 for St. Louis, Freehan 5-4-3 for Detroit) match the printed GIDP totals (St. Louis 2, Detroit 1), so there is no GIDP-practice divergence to document in this game. Caught stealing: Ty Cobb, thrown out by Molina; there were no stolen bases. The loser of this series is eliminated.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L6-02-G1"
   }
  ]
 }

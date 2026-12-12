@@ -10,17 +10,17 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Rogers Hornsby | St. Louis Cardinals | 137.0 | 77 | 24 | 25 | 6 |
+| Rogers Hornsby | St. Louis Cardinals | 138.0 | 77 | 24 | 26 | 6 |
 | Duke Snider | Los Angeles Dodgers | 136.5 | 78 | 25 | 26 | 11 |
-| Albert Pujols | St. Louis Cardinals | 130.0 | 66 | 31 | 23 | 7 |
+| Albert Pujols | St. Louis Cardinals | 135.5 | 69 | 33 | 23 | 7 |
 | Yordan Alvarez | Houston Astros | 126.0 | 73 | 17 | 29 | 9 |
 | Babe Ruth | New York Yankees | 125.0 | 68 | 23 | 25 | 11 |
 | Frank Robinson | Baltimore Orioles | 123.5 | 76 | 19 | 20 | 11 |
-| Stan Musial | St. Louis Cardinals | 120.0 | 66 | 22 | 21 | 2 |
+| Stan Musial | St. Louis Cardinals | 122.0 | 68 | 22 | 21 | 2 |
+| Ozzie Smith | St. Louis Cardinals | 120.5 | 59 | 23 | 23 | 1 |
+| Ken Boyer | St. Louis Cardinals | 118.5 | 67 | 24 | 21 | 9 |
+| Bill Freehan | Detroit Tigers | 116.5 | 65 | 21 | 26 | 9 |
 | Cal Ripken Jr. | Baltimore Orioles | 116.5 | 62 | 20 | 28 | 6 |
-| Ken Boyer | St. Louis Cardinals | 116.5 | 65 | 24 | 21 | 9 |
-| Ozzie Smith | St. Louis Cardinals | 116.5 | 56 | 22 | 23 | 1 |
-| Bill Freehan | Detroit Tigers | 115.0 | 64 | 21 | 26 | 9 |
 | Eddie Collins | Chicago White Sox | 114.5 | 62 | 20 | 17 | 4 |
 | Zack Wheat | Los Angeles Dodgers | 111.0 | 67 | 20 | 19 | 6 |
 
@@ -30,7 +30,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bob Gibson | St. Louis Cardinals | 74.8 | 59.2 | 5 | 45 | 14 |
+| Bob Gibson | St. Louis Cardinals | 84.1 | 65.2 | 6 | 49 | 16 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
@@ -52,18 +52,18 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jason Isringhausen | St. Louis Cardinals | 77.9 | 7 | 21.0 | 21 | 5 |
+| Jason Isringhausen | St. Louis Cardinals | 83.8 | 8 | 22.0 | 22 | 6 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Lindy McDaniel | St. Louis Cardinals | 49.0 | 1 | 27.0 | 20 | 12 |
+| Ryan Helsley | St. Louis Cardinals | 48.6 | 2 | 20.2 | 12 | 5 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
-| Ryan Helsley | St. Louis Cardinals | 44.9 | 2 | 19.0 | 11 | 5 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 41.5 | 3 | 13.0 | 20 | 5 |
 | Eddie Cicotte | Chicago White Sox | 41.0 | 0 | 20.2 | 18 | 5 |
+| Willie Hernandez | Detroit Tigers | 40.4 | 3 | 15.0 | 11 | 6 |
 | John Wetteland | Montreal Expos | 40.0 | 3 | 11.0 | 15 | 2 |
 | Cody Allen | Cleveland Guardians | 37.0 | 3 | 11.0 | 15 | 4 |
-| Willie Hernandez | Detroit Tigers | 36.4 | 3 | 13.0 | 11 | 6 |
 | Dave Smith | Houston Astros | 36.3 | 1 | 17.0 | 12 | 5 |
