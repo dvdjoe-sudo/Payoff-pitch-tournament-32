@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stan Musial | St. Louis Cardinals | 176.0 | 100 | 30 | 31 | 6 |
-| Albert Pujols | St. Louis Cardinals | 169.0 | 89 | 38 | 30 | 9 |
-| Duke Snider | Los Angeles Dodgers | 168.0 | 99 | 31 | 29 | 13 |
-| Rogers Hornsby | St. Louis Cardinals | 164.0 | 92 | 30 | 30 | 7 |
-| Ozzie Smith | St. Louis Cardinals | 153.5 | 80 | 31 | 26 | 3 |
+| Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
+| Duke Snider | Los Angeles Dodgers | 173.0 | 101 | 33 | 29 | 13 |
+| Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
+| Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
+| Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
+| Shohei Ohtani | Los Angeles Dodgers | 151.0 | 87 | 25 | 33 | 13 |
+| Ken Boyer | St. Louis Cardinals | 149.5 | 83 | 31 | 27 | 11 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
-| Ken Boyer | St. Louis Cardinals | 145.0 | 81 | 29 | 27 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Jackie Robinson | Los Angeles Dodgers | 140.5 | 73 | 29 | 27 | 5 |
-| Shohei Ohtani | Los Angeles Dodgers | 139.5 | 80 | 23 | 31 | 12 |
-| Roy Campanella | Los Angeles Dodgers | 133.0 | 81 | 24 | 26 | 11 |
-| Zack Wheat | Los Angeles Dodgers | 131.5 | 80 | 22 | 23 | 6 |
+| Zack Wheat | Los Angeles Dodgers | 135.5 | 82 | 23 | 24 | 6 |
+| Mookie Betts | Los Angeles Dodgers | 134.0 | 75 | 26 | 26 | 8 |
+| Roy Campanella | Los Angeles Dodgers | 134.0 | 81 | 24 | 27 | 11 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
-| Joe Medwick | St. Louis Cardinals | 128.5 | 73 | 20 | 27 | 6 |
-| Barry Bonds | San Francisco Giants | 126.5 | 70 | 20 | 23 | 10 |
+| Joe Medwick | St. Louis Cardinals | 129.0 | 73 | 20 | 27 | 6 |
 
 ## Cy Young
 
@@ -30,14 +30,14 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bob Gibson | St. Louis Cardinals | 97.8 | 74.2 | 7 | 58 | 18 |
+| Bob Gibson | St. Louis Cardinals | 96.9 | 82.0 | 7 | 63 | 24 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Pedro Martinez | Boston Red Sox | 69.6 | 51.0 | 4 | 58 | 13 |
+| Sandy Koufax | Los Angeles Dodgers | 69.5 | 72.0 | 3 | 65 | 23 |
 | Don Drysdale | Los Angeles Dodgers | 68.9 | 57.2 | 4 | 47 | 15 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Roger Clemens | Boston Red Sox | 64.8 | 48.0 | 4 | 55 | 14 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
-| Sandy Koufax | Los Angeles Dodgers | 64.3 | 67.0 | 3 | 60 | 22 |
 | Clayton Kershaw | Los Angeles Dodgers | 63.1 | 51.2 | 5 | 47 | 17 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
@@ -52,15 +52,15 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jason Isringhausen | St. Louis Cardinals | 116.9 | 11 | 30.0 | 31 | 7 |
+| Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
-| Ryan Helsley | St. Louis Cardinals | 58.8 | 2 | 27.0 | 17 | 8 |
+| Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
-| Kenley Jansen | Los Angeles Dodgers | 50.9 | 3 | 18.0 | 26 | 7 |
 | Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
+| Kenley Jansen | Los Angeles Dodgers | 48.6 | 3 | 18.1 | 26 | 9 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
 | Mariano Rivera | New York Yankees | 41.7 | 6 | 6.1 | 5 | 2 |
