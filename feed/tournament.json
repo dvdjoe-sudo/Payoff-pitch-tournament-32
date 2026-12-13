@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 335,
+ "games_played": 336,
  "next_up": {
   "series_id": "L8-01",
-  "game_in_series": 2,
-  "home": "BOS",
-  "away": "LAD",
-  "home_name": "Boston Red Sox",
-  "away_name": "Los Angeles Dodgers",
+  "game_in_series": 3,
+  "home": "LAD",
+  "away": "BOS",
+  "home_name": "Los Angeles Dodgers",
+  "away_name": "Boston Red Sox",
   "starters": {}
  },
  "games": [
@@ -5371,6 +5371,22 @@
    "recap": "Los Angeles beat Boston 3-0 in the opener of the Losers Bracket Final at Fenway Park. Gil Hodges was the export's Player of the Game (2 for 4, a home run, 2 RBI, 1 run scored); his two-run home run off Pedro Martinez in the top of the 2nd, after Duke Snider's single, was the decisive play. Sandy Koufax took the win with 5.2 scoreless innings (19 BF, 1 H, 0 ER, 1 BB, 5 SO); the only hit off him was Tris Speaker's two-out double in the 6th. Jim Brewer relieved Koufax with Speaker at second and retired Dustin Pedroia to end the 6th, then worked a scoreless 7th (1.1 IP, 4 BF, 0 H, 0 ER, 2 SO); he is credited with a hold as printed, and with one inherited runner, who did not score (IR 1/0: Speaker, aboard at second when Brewer entered in the 6th, stranded there). Eric Gagne worked a scoreless 8th (1.0 IP, 4 BF, 0 H, 0 ER, 1 BB, 1 SO) and is also credited with a hold as printed. Kenley Jansen earned the save with a scoreless 9th (1.0 IP, 5 BF, 2 H, 0 ER): Speaker popped out and Pedroia flied out, Ted Williams and David Ortiz singled, and Jimmie Foxx grounded out to end it. Pedro Martinez took the loss (7.0 IP, 27 BF, 6 H, 2 R, 2 ER, 0 BB, 1 HBP, 6 SO, 1 HR, Hodges's); he hit Mookie Betts with a pitch in the 3rd and threw a wild pitch in the 5th. Dick Radatz threw the last two innings for Boston (2.0 IP, 9 BF, 3 H, 1 R, 1 ER, 2 SO, 1 HR): Roy Campanella's 9th-inning home run closed the scoring, and Ron Cey doubled after it. Boston's three hits were Speaker's double and the two 9th-inning singles by Williams and Ortiz. Every run scored on an RBI play; the play rows total runs 3, RBI 3, errors 0. Neither club committed an error, confirmed by the play rows' rebuilt error count (LAD 0 / BOS 0). There were no double plays, matching the printed GIDP totals (0 for both clubs), so no GIDP-practice divergence arises in this game. There were no stolen bases, no caught stealings, no passed balls and no sacrifices. No substitute batted on either side; every change was on the mound.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L8-01-G1"
+  },
+  {
+   "id": "L8-01-G2",
+   "series_id": "L8-01",
+   "game_in_series": 2,
+   "date": "2026-12-12",
+   "away": "LAD",
+   "home": "BOS",
+   "away_name": "Los Angeles Dodgers",
+   "home_name": "Boston Red Sox",
+   "away_runs": 3,
+   "home_runs": 7,
+   "winner": "BOS",
+   "recap": "Boston beat Los Angeles 7-3 in Game 2 of the Losers Bracket Final at Fenway Park, tying the series 1-1. Roger Clemens was the export's Player of the Game and went the distance for the win (9.0 IP, 40 BF, 10 H, 3 R, 3 ER, 5 BB, 7 SO, 1 HBP, no home runs allowed); he held Los Angeles scoreless through five innings, gave up three in the 6th, and closed it out with a double play in the 9th. He hit Gil Hodges with a pitch in the 2nd. Clayton Kershaw matched him for seven scoreless innings (7.0 IP, 25 BF, 2 H, 0 ER, 2 BB, 7 SO) and left with the game still scoreless. Los Angeles scored its three runs in the 6th: Shohei Ohtani walked, Duke Snider doubled him home, Hodges's groundout moved Snider to third, Ron Cey singled him home, Pee Wee Reese singled, and Jackie Robinson singled Cey home. Reese went 3 for 4 for Los Angeles. The game turned in the bottom of the 8th, when Boston scored all seven of its runs. Eric Gagne took over from Kershaw and faced three batters without recording an out (0.0 IP, 3 BF, 2 H, 3 R, 3 ER, 1 BB): Nomar Garciaparra singled, Carlton Fisk walked, and Tris Speaker singled Garciaparra home. Kenley Jansen took the loss and is charged with a blown save as printed (0.1 IP, 5 BF, 1 H, 4 R, 4 ER, 2 BB, 1 SO): Bobby Doerr pinch-hit for Dustin Pedroia and walked to load the bases, Ted Williams walked to force Fisk home, David Ortiz struck out, Jimmie Foxx's fielder's choice scored Speaker, and Dwight Evans doubled to left to clear the bases, the decisive play of the game. Jansen is charged with two inherited runners, both of whom scored (IR 2/2: Fisk, aboard at second when Jansen entered, scored on Williams's bases-loaded walk, and Speaker, aboard at first, scored on Foxx's fielder's choice; both runs are charged to Gagne). Clem Labine finished the 8th (0.2 IP, 3 BF, 1 H, 0 ER, 1 SO) and is charged with one inherited runner, who scored (IR 1/1: Evans, aboard at second when Labine entered, scored on Wade Boggs's single; the run is charged to Jansen). Garciaparra had 3 hits for Boston. Every run scored on an RBI play; the play rows total runs 10, RBI 10, errors 1. The game's only error was Boston's, by Boggs at third base on Reese's 8th-inning single (Reese took second), confirmed by the play rows' rebuilt error count (LAD 0 / BOS 1). All three double-play rows match the printed GIDP totals (Campanella 5-4-3 in the 2nd, Robinson 4-6-3 in the 3rd and Betts 3-4-3 in the 9th, all for Los Angeles; printed GIDP LAD 3, BOS 0), so no GIDP-practice divergence arises in this game. There were no stolen bases, no caught stealings, no wild pitches, no passed balls and no sacrifices. The only substitute to bat was Doerr, pinch-hitting for Pedroia in the 8th; every other change was on the mound.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/L8-01-G2"
   }
  ]
 }
