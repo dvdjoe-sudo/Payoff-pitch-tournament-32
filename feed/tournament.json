@@ -1,16 +1,8 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 343,
- "next_up": {
-  "series_id": "F-01",
-  "game_in_series": 5,
-  "home": "NYY",
-  "away": "BOS",
-  "home_name": "New York Yankees",
-  "away_name": "Boston Red Sox",
-  "starters": {}
- },
+ "games_played": 344,
+ "next_up": null,
  "games": [
   {
    "id": "R1-01-G1",
@@ -5499,6 +5491,22 @@
    "recap": "New York beat Boston 5-4 in Game 4 of the Grand Final at Fenway Park to take a 3-1 series lead. Ron Guidry took the win and was the export's Player of the Game (8.0 IP, 34 BF, 7 H, 4 ER, 3 BB, 13 SO, 2 HR). New York scored all five of its runs in the 3rd off Smoky Joe Wood: Willie Randolph and Derek Jeter singled, Babe Ruth singled to center to score Randolph (the decisive play of the game), Lou Gehrig walked, Mickey Mantle singled to left to score Jeter, Alex Rodriguez singled to left to score Ruth and Gehrig, and Yogi Berra singled to center to score Mantle. Wood took the loss with a complete game (9.0 IP, 43 BF, 12 H, 5 ER, 6 BB, 9 SO). Boston got on the board in the 7th on Dwight Evans's solo home run off Guidry, and closed to 5-4 in the 8th: Tris Speaker doubled, Dustin Pedroia doubled him home, and Ted Williams hit a two-run home run. Stengel left the fatigued Guidry in for the 8th and he finished the inning, striking out Boggs to end it, and Mariano Rivera threw a perfect 9th (1.0 IP, 3 BF, 0 H, 0 ER) to earn the save. Derek Jeter went 3 for 3 with a double and two walks for New York; Dwight Evans went 2 for 4 with a home run for Boston. The play rows total runs 9, RBI 9, errors 0; every run scored on an RBI play. Neither club made an error, confirmed by the play rows' rebuilt error count (NYY 0 / BOS 0). Double plays: the one DP-coded row matches the printed GIDP totals (New York 1, Boston 0): Alex Rodriguez 6-4-3 in the 7th, so there is no GIDP-practice divergence to document in this game. There were no stolen bases, no caught stealings, no wild pitches, no passed balls and no hit batsmen. Substitutes: Bernie Williams replaced Joe DiMaggio in center field for the 7th and batted once, flying out in the 9th; every other change was on the mound.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/F-01-G4"
+  },
+  {
+   "id": "F-01-G5",
+   "series_id": "F-01",
+   "game_in_series": 5,
+   "date": "2026-12-12",
+   "away": "BOS",
+   "home": "NYY",
+   "away_name": "Boston Red Sox",
+   "home_name": "New York Yankees",
+   "away_runs": 5,
+   "home_runs": 8,
+   "winner": "NYY",
+   "recap": "New York beat Boston 8-5 in 11 innings in Game 5 of the Grand Final at Yankee Stadium to win the series four games to one and the tournament championship. Boston struck first in the 1st: Tris Speaker and Dustin Pedroia singled, and Ted Williams grounded into a 3-4-3 double play with Pedroia scoring from third, the game's one run without an RBI. Aaron Judge tied it in the 3rd with a solo home run off Lefty Grove. Boston went ahead 4-1 in the 4th: Pedroia singled, Williams doubled, Dwight Evans singled to right to score Pedroia and Williams, and Wade Boggs doubled to left to score Evans. Boston added one in the 5th: Pedroia walked and Williams doubled him home off Andy Pettitte, and Dave Righetti relieved and stranded Williams at second. New York answered in the 5th: Judge and Babe Ruth singled, Mickey Mantle's forceout moved Judge to third, and Joe DiMaggio hit a three-run home run off Grove to cut it to 5-4. New York tied it in the 6th: Derek Jeter singled and Judge doubled him home. Boston threatened in the 9th: Goose Gossage struck out Boggs, Nomar Garciaparra and Speaker singled, and Mariano Rivera came in and retired Bobby Doerr on a flyout to center, stranding both inherited runners. In the bottom of the 9th Jonathan Papelbon walked Jeter, Judge and Lou Gehrig to load the bases and left hurt; Koji Uehara took over with three inherited runners, got Mantle on a fielder's choice with Jeter cut down at home, and retired DiMaggio on a flyout to right to send the game to extra innings scoreless. Mike Stanton took the win (1.0 IP, 3 BF, 1 H, 0 ER): Boggs singled in the 11th, Garciaparra flied out, and Carlton Fisk grounded into a 4-6-3 double play. Dick Radatz took the loss (0.0 IP, 3 BF, 3 H, 3 ER, 1 HR): Jeter and Judge singled, and Babe Ruth, the export's Player of the Game (2 for 5, 1 HR, 3 RBI, 1 R, 1 BB), hit a walk-off three-run home run in the bottom of the 11th to end the game, the series and the tournament. Judge went 5 for 5 with two doubles, a home run, 2 RBI and 3 runs scored for New York; Boggs went 3 for 5 with a double and an RBI for Boston. Lefty Grove started for Boston (8.0 IP, 36 BF, 11 H, 5 R, 5 ER, 1 BB, 9 SO, 2 HR) and Andy Pettitte for New York (4.2 IP, 21 BF, 7 H, 5 R, 5 ER, 1 BB, 5 SO). The play rows total runs 13, RBI 12, errors 0; the one run without an RBI is Pedroia's in the 1st, scoring on Williams's double-play grounder. Neither club made an error, confirmed by the play rows' rebuilt error count (BOS 0 / NYY 0). Double plays: both DP-coded rows match the printed GIDP totals (Boston 2, New York 0): Williams 3-4-3 in the 1st and Fisk 4-6-3 in the 11th, so there is no GIDP-practice divergence to document in this game. There were no stolen bases, no caught stealings, no wild pitches, no passed balls and no hit batsmen. Substitutes: Bobby Doerr pinch-hit for Dustin Pedroia in the 7th and stayed in at second base; every other change was on the mound.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/F-01-G5"
   }
  ]
 }

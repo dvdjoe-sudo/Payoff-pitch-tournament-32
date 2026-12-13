@@ -9,8 +9,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Duke Snider | Los Angeles Dodgers | 192.0 | 111 | 36 | 33 | 14 |
+| Babe Ruth | New York Yankees | 188.5 | 99 | 34 | 42 | 15 |
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
-| Babe Ruth | New York Yankees | 179.0 | 94 | 33 | 39 | 14 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
@@ -22,7 +22,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Roy Campanella | Los Angeles Dodgers | 145.5 | 89 | 25 | 28 | 12 |
 | Zack Wheat | Los Angeles Dodgers | 144.0 | 89 | 24 | 24 | 6 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Gil Hodges | Los Angeles Dodgers | 134.5 | 79 | 24 | 24 | 12 |
+| Ted Williams | Boston Red Sox | 136.0 | 72 | 25 | 26 | 7 |
 
 ## Cy Young
 
@@ -53,9 +53,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
-| Jonathan Papelbon | Boston Red Sox | 94.5 | 12 | 18.2 | 23 | 8 |
+| Jonathan Papelbon | Boston Red Sox | 95.6 | 12 | 19.0 | 24 | 8 |
+| Mariano Rivera | New York Yankees | 66.5 | 9 | 10.2 | 8 | 2 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
-| Mariano Rivera | New York Yankees | 63.9 | 9 | 9.1 | 8 | 2 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
