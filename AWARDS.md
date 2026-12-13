@@ -12,11 +12,11 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
+| Babe Ruth | New York Yankees | 158.0 | 83 | 29 | 35 | 12 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
 | Shohei Ohtani | Los Angeles Dodgers | 154.5 | 88 | 27 | 33 | 13 |
 | Jackie Robinson | Los Angeles Dodgers | 151.0 | 81 | 29 | 28 | 5 |
 | Ken Boyer | St. Louis Cardinals | 149.5 | 83 | 31 | 27 | 11 |
-| Babe Ruth | New York Yankees | 148.5 | 79 | 28 | 31 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Mookie Betts | Los Angeles Dodgers | 147.5 | 83 | 28 | 28 | 9 |
 | Roy Campanella | Los Angeles Dodgers | 145.5 | 89 | 25 | 28 | 12 |
@@ -32,7 +32,7 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | --- | --- | --- | --- | --- | --- | --- |
 | Bob Gibson | St. Louis Cardinals | 96.9 | 82.0 | 7 | 63 | 24 |
 | Sandy Koufax | Los Angeles Dodgers | 81.9 | 77.2 | 4 | 70 | 23 |
-| Pedro Martinez | Boston Red Sox | 80.1 | 65.0 | 4 | 74 | 19 |
+| Pedro Martinez | Boston Red Sox | 76.5 | 68.2 | 4 | 79 | 25 |
 | Roger Clemens | Boston Red Sox | 75.2 | 63.2 | 5 | 69 | 23 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Clayton Kershaw | Los Angeles Dodgers | 72.3 | 58.2 | 5 | 54 | 17 |

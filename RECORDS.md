@@ -134,3 +134,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - New York Yankees scored 10 against Boston Red Sox in W5-01-G1.
 - New York Yankees scored 11 against Boston Red Sox in W5-01-G2.
 - New York Yankees scored 12 against Boston Red Sox in W5-01-G4.
+- New York Yankees scored 10 against Boston Red Sox in F-01-G1.
