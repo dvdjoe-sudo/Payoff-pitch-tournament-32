@@ -12,7 +12,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
-| Babe Ruth | New York Yankees | 158.0 | 83 | 29 | 35 | 12 |
+| Babe Ruth | New York Yankees | 159.0 | 83 | 29 | 35 | 12 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
 | Shohei Ohtani | Los Angeles Dodgers | 154.5 | 88 | 27 | 33 | 13 |
 | Jackie Robinson | Los Angeles Dodgers | 151.0 | 81 | 29 | 28 | 5 |
@@ -31,9 +31,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Bob Gibson | St. Louis Cardinals | 96.9 | 82.0 | 7 | 63 | 24 |
+| Roger Clemens | Boston Red Sox | 86.2 | 71.2 | 6 | 76 | 25 |
 | Sandy Koufax | Los Angeles Dodgers | 81.9 | 77.2 | 4 | 70 | 23 |
 | Pedro Martinez | Boston Red Sox | 76.5 | 68.2 | 4 | 79 | 25 |
-| Roger Clemens | Boston Red Sox | 75.2 | 63.2 | 5 | 69 | 23 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Clayton Kershaw | Los Angeles Dodgers | 72.3 | 58.2 | 5 | 54 | 17 |
 | Don Drysdale | Los Angeles Dodgers | 70.7 | 64.0 | 4 | 53 | 19 |
@@ -53,7 +53,7 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
-| Jonathan Papelbon | Boston Red Sox | 86.7 | 11 | 17.2 | 21 | 8 |
+| Jonathan Papelbon | Boston Red Sox | 94.5 | 12 | 18.2 | 23 | 8 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |

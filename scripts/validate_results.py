@@ -740,7 +740,9 @@ def documents(check: Check) -> None:
     # (20 outs) moves the pin 2.62 to 3.29 (164 outs, 20 ER in the tournament).
     # Clemens ERA pin reset 2026-12-12 for L8-01 Game 2: 3 ER in 9.0 IP
     # (27 outs) moves the pin 3.29 to 3.25 (191 outs, 23 ER in the tournament).
-    check.expect("| Roger Clemens | Boston Red Sox | 3.25 |" in leaders_text, "Clemens ERA is 3.25")
+    # Clemens ERA pin reset 2026-12-12 for F-01 Game 2: 2 ER in 8.0 IP
+    # (24 outs) moves the pin 3.25 to 3.14 (215 outs, 25 ER in the tournament).
+    check.expect("| Roger Clemens | Boston Red Sox | 3.14 |" in leaders_text, "Clemens ERA is 3.14")
     # Hubbell ERA pin reset 2026-11-26 for W3-02 Game 2: his first earned
     # run of the tournament (1 ER in the 10-inning complete game, 30 outs)
     # moves the pin 0.00 to 0.39 (69 outs, 1 ER in the tournament).
