@@ -43,8 +43,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
-| Orel Hershiser | Los Angeles Dodgers | 49.4 | 42.1 | 4 | 36 | 16 |
-| Jack Morris | Detroit Tigers | 46.6 | 34.1 | 4 | 31 | 11 |
+| Cy Young | Boston Red Sox | 51.8 | 41.1 | 3 | 36 | 11 |
+| Lefty Gomez | New York Yankees | 51.3 | 40.1 | 3 | 44 | 11 |
 
 ## Reliever
 
@@ -53,11 +53,11 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
+| Jonathan Papelbon | Boston Red Sox | 64.1 | 8 | 14.2 | 17 | 8 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
-| Jonathan Papelbon | Boston Red Sox | 57.1 | 7 | 13.2 | 17 | 8 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
 | Mariano Rivera | New York Yankees | 48.7 | 7 | 7.1 | 5 | 2 |

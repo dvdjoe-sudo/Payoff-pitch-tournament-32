@@ -110,15 +110,15 @@ Owner-approved final Yankees bench completion (2026-10-27): Rickey Henderson (`h
 
 ### Lineup slots that have batted
 
-- Slot 1: Derek Jeter (`jeterde01`) in R1-01-G1; Derek Jeter (`jeterde01`) in R1-01-G2; Derek Jeter (`jeterde01`) in R1-01-G3; Derek Jeter (`jeterde01`) in R1-01-G4; Derek Jeter (`jeterde01`) in W2-01-G1; Derek Jeter (`jeterde01`) in W2-01-G2; Derek Jeter (`jeterde01`) in W2-01-G3; Derek Jeter (`jeterde01`) in W2-01-G4; Derek Jeter (`jeterde01`) in W2-01-G5; Rickey Henderson (`henderi01`) in W2-01-G6; Derek Jeter (`jeterde01`) in W3-01-G1; Derek Jeter (`jeterde01`) in W3-01-G2; Derek Jeter (`jeterde01`) in W3-01-G3; Derek Jeter (`jeterde01`) in W3-01-G4; Derek Jeter (`jeterde01`) in W4-01-G1; Derek Jeter (`jeterde01`) in W4-01-G2; Derek Jeter (`jeterde01`) in W4-01-G3; Derek Jeter (`jeterde01`) in W4-01-G4; Derek Jeter (`jeterde01`) in W4-01-G5; Derek Jeter (`jeterde01`) in W4-01-G6; Derek Jeter (`jeterde01`) in W5-01-G1; Derek Jeter (`jeterde01`) in W5-01-G2
-- Slot 2: Aaron Judge (`judgeaa01`) in R1-01-G1; Aaron Judge (`judgeaa01`) in R1-01-G2; Aaron Judge (`judgeaa01`) in R1-01-G3; Aaron Judge (`judgeaa01`) in R1-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G1; Aaron Judge (`judgeaa01`) in W2-01-G2; Aaron Judge (`judgeaa01`) in W2-01-G3; Aaron Judge (`judgeaa01`) in W2-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G5; Derek Jeter (`jeterde01`) in W2-01-G6; Aaron Judge (`judgeaa01`) in W3-01-G1; Aaron Judge (`judgeaa01`) in W3-01-G2; Aaron Judge (`judgeaa01`) in W3-01-G3; Aaron Judge (`judgeaa01`) in W3-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G1; Aaron Judge (`judgeaa01`) in W4-01-G2; Aaron Judge (`judgeaa01`) in W4-01-G3; Aaron Judge (`judgeaa01`) in W4-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G5; Aaron Judge (`judgeaa01`) in W4-01-G6; Aaron Judge (`judgeaa01`) in W5-01-G1; Aaron Judge (`judgeaa01`) in W5-01-G2
-- Slot 3: Babe Ruth (`ruthba01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 4: Lou Gehrig (`gehrilo01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 5: Mickey Mantle (`mantlmi01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 6: Joe DiMaggio (`dimagjo01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 7: Alex Rodriguez (`rodrial01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 8: Yogi Berra (`berrayo01`) in R1-01-G1 (same starter in 21 later games)
-- Slot 9: Willie Randolph (`randowi01`) in R1-01-G1; Willie Randolph (`randowi01`) in R1-01-G2; Willie Randolph (`randowi01`) in R1-01-G3; Willie Randolph (`randowi01`) in R1-01-G4; Tony Lazzeri (`lazzeto01`) in W2-01-G1; Tony Lazzeri (`lazzeto01`) in W2-01-G2; Willie Randolph (`randowi01`) in W2-01-G3; Willie Randolph (`randowi01`) in W2-01-G4; Willie Randolph (`randowi01`) in W2-01-G5; Willie Randolph (`randowi01`) in W2-01-G6; Willie Randolph (`randowi01`) in W3-01-G1; Tony Lazzeri (`lazzeto01`) in W3-01-G2; Willie Randolph (`randowi01`) in W3-01-G3; Willie Randolph (`randowi01`) in W3-01-G4; Willie Randolph (`randowi01`) in W4-01-G1; Willie Randolph (`randowi01`) in W4-01-G2; Willie Randolph (`randowi01`) in W4-01-G3; Willie Randolph (`randowi01`) in W4-01-G4; Willie Randolph (`randowi01`) in W4-01-G5; Willie Randolph (`randowi01`) in W4-01-G6; Willie Randolph (`randowi01`) in W5-01-G1; Willie Randolph (`randowi01`) in W5-01-G2
+- Slot 1: Derek Jeter (`jeterde01`) in R1-01-G1; Derek Jeter (`jeterde01`) in R1-01-G2; Derek Jeter (`jeterde01`) in R1-01-G3; Derek Jeter (`jeterde01`) in R1-01-G4; Derek Jeter (`jeterde01`) in W2-01-G1; Derek Jeter (`jeterde01`) in W2-01-G2; Derek Jeter (`jeterde01`) in W2-01-G3; Derek Jeter (`jeterde01`) in W2-01-G4; Derek Jeter (`jeterde01`) in W2-01-G5; Rickey Henderson (`henderi01`) in W2-01-G6; Derek Jeter (`jeterde01`) in W3-01-G1; Derek Jeter (`jeterde01`) in W3-01-G2; Derek Jeter (`jeterde01`) in W3-01-G3; Derek Jeter (`jeterde01`) in W3-01-G4; Derek Jeter (`jeterde01`) in W4-01-G1; Derek Jeter (`jeterde01`) in W4-01-G2; Derek Jeter (`jeterde01`) in W4-01-G3; Derek Jeter (`jeterde01`) in W4-01-G4; Derek Jeter (`jeterde01`) in W4-01-G5; Derek Jeter (`jeterde01`) in W4-01-G6; Derek Jeter (`jeterde01`) in W5-01-G1; Derek Jeter (`jeterde01`) in W5-01-G2; Derek Jeter (`jeterde01`) in W5-01-G3
+- Slot 2: Aaron Judge (`judgeaa01`) in R1-01-G1; Aaron Judge (`judgeaa01`) in R1-01-G2; Aaron Judge (`judgeaa01`) in R1-01-G3; Aaron Judge (`judgeaa01`) in R1-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G1; Aaron Judge (`judgeaa01`) in W2-01-G2; Aaron Judge (`judgeaa01`) in W2-01-G3; Aaron Judge (`judgeaa01`) in W2-01-G4; Aaron Judge (`judgeaa01`) in W2-01-G5; Derek Jeter (`jeterde01`) in W2-01-G6; Aaron Judge (`judgeaa01`) in W3-01-G1; Aaron Judge (`judgeaa01`) in W3-01-G2; Aaron Judge (`judgeaa01`) in W3-01-G3; Aaron Judge (`judgeaa01`) in W3-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G1; Aaron Judge (`judgeaa01`) in W4-01-G2; Aaron Judge (`judgeaa01`) in W4-01-G3; Aaron Judge (`judgeaa01`) in W4-01-G4; Aaron Judge (`judgeaa01`) in W4-01-G5; Aaron Judge (`judgeaa01`) in W4-01-G6; Aaron Judge (`judgeaa01`) in W5-01-G1; Aaron Judge (`judgeaa01`) in W5-01-G2; Aaron Judge (`judgeaa01`) in W5-01-G3
+- Slot 3: Babe Ruth (`ruthba01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 4: Lou Gehrig (`gehrilo01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 5: Mickey Mantle (`mantlmi01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 6: Joe DiMaggio (`dimagjo01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 7: Alex Rodriguez (`rodrial01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 8: Yogi Berra (`berrayo01`) in R1-01-G1 (same starter in 22 later games)
+- Slot 9: Willie Randolph (`randowi01`) in R1-01-G1; Willie Randolph (`randowi01`) in R1-01-G2; Willie Randolph (`randowi01`) in R1-01-G3; Willie Randolph (`randowi01`) in R1-01-G4; Tony Lazzeri (`lazzeto01`) in W2-01-G1; Tony Lazzeri (`lazzeto01`) in W2-01-G2; Willie Randolph (`randowi01`) in W2-01-G3; Willie Randolph (`randowi01`) in W2-01-G4; Willie Randolph (`randowi01`) in W2-01-G5; Willie Randolph (`randowi01`) in W2-01-G6; Willie Randolph (`randowi01`) in W3-01-G1; Tony Lazzeri (`lazzeto01`) in W3-01-G2; Willie Randolph (`randowi01`) in W3-01-G3; Willie Randolph (`randowi01`) in W3-01-G4; Willie Randolph (`randowi01`) in W4-01-G1; Willie Randolph (`randowi01`) in W4-01-G2; Willie Randolph (`randowi01`) in W4-01-G3; Willie Randolph (`randowi01`) in W4-01-G4; Willie Randolph (`randowi01`) in W4-01-G5; Willie Randolph (`randowi01`) in W4-01-G6; Willie Randolph (`randowi01`) in W5-01-G1; Willie Randolph (`randowi01`) in W5-01-G2; Willie Randolph (`randowi01`) in W5-01-G3
 
 ### Substitutes who have batted
 
@@ -151,6 +151,7 @@ Owner-approved final Yankees bench completion (2026-10-27): Rickey Henderson (`h
 - Whitey Ford (`fordwh01`) started W4-01-G6
 - Whitey Ford (`fordwh01`) started W5-01-G1
 - Red Ruffing (`ruffire01`) started W5-01-G2
+- Lefty Gomez (`gomezle01`) started W5-01-G3
 
 ### Relievers who have appeared
 
@@ -256,15 +257,15 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 
 ### Lineup slots that have batted
 
-- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1; David Ortiz (`ortizda01`) in R1-03-G2; David Ortiz (`ortizda01`) in R1-03-G3; David Ortiz (`ortizda01`) in R1-03-G4; David Ortiz (`ortizda01`) in R1-03-G5; David Ortiz (`ortizda01`) in R1-03-G6; David Ortiz (`ortizda01`) in R1-03-G7; David Ortiz (`ortizda01`) in W2-03-G1; David Ortiz (`ortizda01`) in W2-03-G2; David Ortiz (`ortizda01`) in W2-03-G3; David Ortiz (`ortizda01`) in W2-03-G4; David Ortiz (`ortizda01`) in W3-03-G1; David Ortiz (`ortizda01`) in W3-03-G2; David Ortiz (`ortizda01`) in W3-03-G3; Carl Yastrzemski (`yastrca01`) in W3-03-G4; Carl Yastrzemski (`yastrca01`) in W3-03-G5; Carl Yastrzemski (`yastrca01`) in W3-03-G6; David Ortiz (`ortizda01`) in W4-02-G1; David Ortiz (`ortizda01`) in W4-02-G2; David Ortiz (`ortizda01`) in W4-02-G3; Carl Yastrzemski (`yastrca01`) in W4-02-G4; Carl Yastrzemski (`yastrca01`) in W4-02-G5; Carl Yastrzemski (`yastrca01`) in W4-02-G6; Carl Yastrzemski (`yastrca01`) in W4-02-G7; David Ortiz (`ortizda01`) in W5-01-G1; David Ortiz (`ortizda01`) in W5-01-G2
-- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 25 later games)
-- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 25 later games)
+- Slot 1: Tris Speaker (`speaktr01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 2: Dustin Pedroia (`pedrodu01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 3: Ted Williams (`willite01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 4: David Ortiz (`ortizda01`) in R1-03-G1; David Ortiz (`ortizda01`) in R1-03-G2; David Ortiz (`ortizda01`) in R1-03-G3; David Ortiz (`ortizda01`) in R1-03-G4; David Ortiz (`ortizda01`) in R1-03-G5; David Ortiz (`ortizda01`) in R1-03-G6; David Ortiz (`ortizda01`) in R1-03-G7; David Ortiz (`ortizda01`) in W2-03-G1; David Ortiz (`ortizda01`) in W2-03-G2; David Ortiz (`ortizda01`) in W2-03-G3; David Ortiz (`ortizda01`) in W2-03-G4; David Ortiz (`ortizda01`) in W3-03-G1; David Ortiz (`ortizda01`) in W3-03-G2; David Ortiz (`ortizda01`) in W3-03-G3; Carl Yastrzemski (`yastrca01`) in W3-03-G4; Carl Yastrzemski (`yastrca01`) in W3-03-G5; Carl Yastrzemski (`yastrca01`) in W3-03-G6; David Ortiz (`ortizda01`) in W4-02-G1; David Ortiz (`ortizda01`) in W4-02-G2; David Ortiz (`ortizda01`) in W4-02-G3; Carl Yastrzemski (`yastrca01`) in W4-02-G4; Carl Yastrzemski (`yastrca01`) in W4-02-G5; Carl Yastrzemski (`yastrca01`) in W4-02-G6; Carl Yastrzemski (`yastrca01`) in W4-02-G7; David Ortiz (`ortizda01`) in W5-01-G1; David Ortiz (`ortizda01`) in W5-01-G2; David Ortiz (`ortizda01`) in W5-01-G3
+- Slot 5: Jimmie Foxx (`foxxji01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 6: Dwight Evans (`evansdw01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 7: Wade Boggs (`boggswa01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 8: Nomar Garciaparra (`garcino01`) in R1-03-G1 (same starter in 26 later games)
+- Slot 9: Carlton Fisk (`fiskca01`) in R1-03-G1 (same starter in 26 later games)
 
 ### Substitutes who have batted
 
@@ -301,6 +302,7 @@ Positions are not in the results file. TODO for Joe: positions, manager, and any
 - Roger Clemens (`clemero02`) started W4-02-G7
 - Pedro Martinez (`martipe02`) started W5-01-G1
 - Roger Clemens (`clemero02`) started W5-01-G2
+- Cy Young (`youngcy01`) started W5-01-G3
 
 ### Relievers who have appeared
 
