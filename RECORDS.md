@@ -21,6 +21,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Nolan Ryan (Houston Astros), L4-01-G4: 12 K in 7.2 IP.
 - Sandy Koufax (Los Angeles Dodgers), L5-02-G1: 12 K in 9.0 IP.
 - Gaylord Perry (San Francisco Giants), L6-01-G4: 12 K in 8.0 IP.
+- Lefty Grove (Boston Red Sox), L8-01-G5: 12 K in 8.0 IP.
 - Jacob deGrom (New York Mets), R1-12-G3: 12 K in 6.0 IP.
 - Hal Newhouser (Detroit Tigers), W3-04-G1: 12 K in 9.0 IP.
 - Grover Cleveland Alexander (Philadelphia Phillies), L1-01-G3: 11 K in 7.2 IP.

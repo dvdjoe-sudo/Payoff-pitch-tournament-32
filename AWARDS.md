@@ -8,21 +8,21 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Duke Snider | Los Angeles Dodgers | 191.0 | 111 | 36 | 33 | 14 |
+| Duke Snider | Los Angeles Dodgers | 192.0 | 111 | 36 | 33 | 14 |
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
 | Shohei Ohtani | Los Angeles Dodgers | 154.5 | 88 | 27 | 33 | 13 |
-| Jackie Robinson | Los Angeles Dodgers | 150.0 | 80 | 29 | 28 | 5 |
+| Jackie Robinson | Los Angeles Dodgers | 151.0 | 81 | 29 | 28 | 5 |
 | Ken Boyer | St. Louis Cardinals | 149.5 | 83 | 31 | 27 | 11 |
 | Babe Ruth | New York Yankees | 148.5 | 79 | 28 | 31 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
-| Mookie Betts | Los Angeles Dodgers | 144.5 | 81 | 28 | 27 | 9 |
-| Roy Campanella | Los Angeles Dodgers | 144.0 | 88 | 25 | 28 | 12 |
+| Mookie Betts | Los Angeles Dodgers | 147.5 | 83 | 28 | 28 | 9 |
+| Roy Campanella | Los Angeles Dodgers | 145.5 | 89 | 25 | 28 | 12 |
+| Zack Wheat | Los Angeles Dodgers | 144.0 | 89 | 24 | 24 | 6 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Zack Wheat | Los Angeles Dodgers | 140.0 | 86 | 23 | 24 | 6 |
-| Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
+| Gil Hodges | Los Angeles Dodgers | 134.5 | 79 | 24 | 24 | 12 |
 
 ## Cy Young
 
@@ -43,8 +43,8 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
+| Orel Hershiser | Los Angeles Dodgers | 54.5 | 49.2 | 4 | 43 | 19 |
 | Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
-| Lefty Gomez | New York Yankees | 51.3 | 40.1 | 3 | 44 | 11 |
 
 ## Reliever
 
@@ -53,13 +53,13 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Player | Team | Pts | SV | IP | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
-| Jonathan Papelbon | Boston Red Sox | 79.7 | 10 | 16.2 | 21 | 8 |
+| Jonathan Papelbon | Boston Red Sox | 86.7 | 11 | 17.2 | 21 | 8 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Mariano Rivera | New York Yankees | 56.9 | 8 | 8.1 | 8 | 2 |
-| Kenley Jansen | Los Angeles Dodgers | 54.0 | 4 | 21.1 | 27 | 13 |
+| Kenley Jansen | Los Angeles Dodgers | 53.8 | 4 | 22.0 | 27 | 14 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 51.9 | 2 | 25.2 | 29 | 14 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
