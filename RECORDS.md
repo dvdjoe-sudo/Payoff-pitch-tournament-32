@@ -48,6 +48,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Tommy Bridges (Detroit Tigers), W3-04-G4: 10 K in 9.0 IP.
 - Ron Guidry (New York Yankees), W4-01-G4: 10 K in 8.0 IP.
 - Pedro Martinez (Boston Red Sox), W5-01-G1: 10 K in 7.0 IP.
+- Ron Guidry (New York Yankees), W5-01-G4: 10 K in 8.1 IP.
 
 ## Games with 10 or more runs
 
@@ -130,3 +131,4 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - St. Louis Cardinals scored 12 against Los Angeles Dodgers in L7-01-G3.
 - New York Yankees scored 10 against Boston Red Sox in W5-01-G1.
 - New York Yankees scored 11 against Boston Red Sox in W5-01-G2.
+- New York Yankees scored 12 against Boston Red Sox in W5-01-G4.

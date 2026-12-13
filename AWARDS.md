@@ -16,9 +16,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Shohei Ohtani | Los Angeles Dodgers | 151.0 | 87 | 25 | 33 | 13 |
 | Ken Boyer | St. Louis Cardinals | 149.5 | 83 | 31 | 27 | 11 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
+| Babe Ruth | New York Yankees | 145.5 | 76 | 28 | 31 | 12 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Jackie Robinson | Los Angeles Dodgers | 140.5 | 73 | 29 | 27 | 5 |
-| Babe Ruth | New York Yankees | 139.5 | 73 | 27 | 29 | 12 |
 | Zack Wheat | Los Angeles Dodgers | 135.5 | 82 | 23 | 24 | 6 |
 | Mookie Betts | Los Angeles Dodgers | 134.0 | 75 | 26 | 26 | 8 |
 | Roy Campanella | Los Angeles Dodgers | 134.0 | 81 | 24 | 27 | 11 |

@@ -1,14 +1,14 @@
 {
  "title": "Payoff Pitch Tournament 32",
  "site": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/",
- "games_played": 332,
+ "games_played": 333,
  "next_up": {
   "series_id": "W5-01",
-  "game_in_series": 4,
-  "home": "BOS",
-  "away": "NYY",
-  "home_name": "Boston Red Sox",
-  "away_name": "New York Yankees",
+  "game_in_series": 5,
+  "home": "NYY",
+  "away": "BOS",
+  "home_name": "New York Yankees",
+  "away_name": "Boston Red Sox",
   "starters": {}
  },
  "games": [
@@ -5323,6 +5323,22 @@
    "recap": "Boston beat New York 3-0 in Game 3 of the Winners Bracket Final at Fenway Park. Cy Young was the export's Player of the Game: eight scoreless innings (8.0 IP, 27 BF, 4 H, 0 R, 0 ER, 0 BB, 7 SO), and Jonathan Papelbon pitched a perfect 9th to close it out (1.0 IP, 3 BF). All three Boston runs scored in the 2nd, the game's only scoring inning: Jimmie Foxx grounded out, Dwight Evans singled, Wade Boggs walked, and Nomar Garciaparra singled to load the bases; Carlton Fisk's forceout at 2nd scored Evans, and Tris Speaker doubled to right field to score Boggs and Fisk. Lefty Gomez took the loss with a complete game of his own (8.0 IP, 35 BF, 7 H, 3 R, 3 ER, 5 BB, 9 SO); after the 2nd he allowed only two more hits, David Ortiz's 5th-inning double and Mookie Betts's 8th-inning single. New York's four hits were Joe DiMaggio's two singles and one single each by Derek Jeter and Alex Rodriguez; the Yankees never drew a walk and never got a runner past second base. Boston's seven hits were Speaker's two (a 1st-inning single and the 2nd-inning double), Ortiz's two (the 5th-inning double and a 7th-inning single), and one single each by Evans, Garciaparra and Betts. Betts had replaced Evans in right field for defense in the top of the 8th, Terry Francona's defensive sub, and it paid off; Francona's pitching change to Papelbon for the 9th also paid off, and those were the game's only two graded decisions, both Boston's. Casey Stengel had no graded decisions. The two double plays were Babe Ruth's 5-4-3 grounder in the 6th and Boggs's 5-4-3 grounder in the 8th, one for each side. There were no errors, no home runs, no stolen bases, no caught stealing, no hit batsmen, no sacrifices, no wild pitches and no passed balls.",
    "rng_seed": 0,
    "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W5-01-G3"
+  },
+  {
+   "id": "W5-01-G4",
+   "series_id": "W5-01",
+   "game_in_series": 4,
+   "date": "2026-12-12",
+   "away": "NYY",
+   "home": "BOS",
+   "away_name": "New York Yankees",
+   "home_name": "Boston Red Sox",
+   "away_runs": 12,
+   "home_runs": 3,
+   "winner": "NYY",
+   "recap": "New York beat Boston 12-3 in Game 4 of the Winners Bracket Final at Fenway Park, and eleven of the twelve runs came in one inning. Boston scored first: Dustin Pedroia walked in the 1st and David Ortiz doubled him home off Ron Guidry. The top of the 2nd decided the game. Lou Gehrig walked and Mickey Mantle hit a two-run home run off Smoky Joe Wood; Joe DiMaggio and Yogi Berra walked around an Alex Rodriguez flyout, Tony Lazzeri doubled two home, Derek Jeter and Aaron Judge walked to load the bases, and Babe Ruth singled two more home. Terry Francona's pitching change to Tom Burgmeier backfired: Gehrig singled Judge home, Mantle doubled Ruth home, DiMaggio singled two home, and after a Rodriguez walk and a Berra popout, Lazzeri singled Gehrig home before Jeter struck out to end it, eleven runs in the inning. Wood took the loss (1.1 IP, 12 BF, 3 H, 8 R, 8 ER, 5 BB, 2 SO, 1 HR): eight of the eleven were charged to him, including the two inherited runners Burgmeier let in, and Burgmeier is charged with two inherited runners, both of whom scored (IR 2/2). Burgmeier took the other three runs of the inning (0.2 IP, 7 BF, 4 H, 3 ER); Bob Stanley (3.0 IP, 11 BF, 1 H, 0 ER) and Babe Ruth (4.0 IP, 16 BF, 3 H, 1 ER), pitching for Boston as his 1910s Red Sox self, held New York to one run the rest of the way, Rodriguez's 6th-inning double scoring DiMaggio. Boston's other runs were Pedroia's 3rd-inning sacrifice fly, after Carlton Fisk singled and Tris Speaker's hit-and-run single moved him to third, and Pedroia's 5th-inning single after Fisk doubled and Speaker's groundout moved him over. Guidry got the win and went nearly the distance (8.1 IP, 35 BF, 8 H, 3 R, 3 ER, 2 BB, 10 SO); the game was called on a weather postponement during Fisk's plate appearance in the bottom of the 9th with one out, an official game, so Guidry is credited with 8.1 innings and New York with 25 putouts. Joe DiMaggio was the export's Player of the Game (2 for 2, 3 BB, 2 RBI, 3 R). Fisk went 2 for 3 with two runs for Boston. The game's only double play was Rodriguez's 1-4-3 grounder off Stanley in the 4th. There were no errors, no stolen bases, no caught stealing, no hit batsmen, no wild pitches and no passed balls. Francona graded six decisions (4 paid off, 1 backfired, 1 neutral): the Burgmeier change backfired, the Stanley change and the hit and run paid off, the Ruth change was neutral, and leaving Burgmeier and later Ruth in both paid off. Casey Stengel graded one decision, leaving Guidry in for the 9th, and it paid off.",
+   "rng_seed": 0,
+   "url": "https://dvdjoe-sudo.github.io/Payoff-pitch-tournament-32/#/game/W5-01-G4"
   }
  ]
 }
