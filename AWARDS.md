@@ -10,7 +10,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Duke Snider | Los Angeles Dodgers | 192.0 | 111 | 36 | 33 | 14 |
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
-| Babe Ruth | New York Yankees | 174.0 | 91 | 32 | 38 | 14 |
+| Babe Ruth | New York Yankees | 179.0 | 94 | 33 | 39 | 14 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
@@ -41,10 +41,10 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
+| Ron Guidry | New York Yankees | 60.0 | 46.1 | 5 | 55 | 20 |
 | Cy Young | Boston Red Sox | 59.9 | 56.0 | 4 | 46 | 20 |
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
-| Orel Hershiser | Los Angeles Dodgers | 54.5 | 49.2 | 4 | 43 | 19 |
 
 ## Reliever
 
@@ -55,10 +55,10 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Jason Isringhausen | St. Louis Cardinals | 115.2 | 11 | 30.2 | 31 | 9 |
 | Jonathan Papelbon | Boston Red Sox | 94.5 | 12 | 18.2 | 23 | 8 |
 | Bobby Jenks | Chicago White Sox | 64.0 | 8 | 14.2 | 13 | 7 |
+| Mariano Rivera | New York Yankees | 63.9 | 9 | 9.1 | 8 | 2 |
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
-| Mariano Rivera | New York Yankees | 56.9 | 8 | 8.1 | 8 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 53.8 | 4 | 22.0 | 27 | 14 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 51.9 | 2 | 25.2 | 29 | 14 |

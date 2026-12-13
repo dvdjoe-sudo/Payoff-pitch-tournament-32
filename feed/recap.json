@@ -795,6 +795,18 @@
    "home_runs": 0,
    "winner": "NYY",
    "recap": "New York beat Boston 9-0 in Game 3 of the Grand Final at Fenway Park to take a 2-1 series lead. Lefty Gomez threw a complete-game shutout (9.0 IP, 38 BF, 9 H, 0 ER, 3 BB, 1 HBP, 11 SO) and took the win. Babe Ruth was the export's Player of the Game (2 for 3, 2 HR, 3 RBI, 3 R, 2 BB). New York scored in the 3rd on back-to-back solo home runs by Ruth and Lou Gehrig off Cy Young, and Ruth homered again in the 6th for a 3-0 lead. The 7th broke it open: Yogi Berra and Willie Randolph singled, Derek Jeter struck out, Aaron Judge walked to load the bases, Ruth walked to force in Berra, and Gehrig singled to left to score Randolph and Judge. Bob Stanley relieved Young and is charged with two inherited runners, both of whom scored (IR 2/2: Ruth, aboard when Stanley entered in the 7th, scored on Mickey Mantle's single, and Gehrig, also aboard when Stanley entered, scored on Joe DiMaggio's triple; both runs are charged to Young). Mantle's single made it 7-0 and DiMaggio's triple scored Gehrig and Mantle to close the scoring at 9-0. Cy Young took the loss (6.2 IP, 31 BF, 9 H, 8 ER, 4 BB, 4 SO, 3 HR). Bob Stanley finished (2.1 IP, 10 BF, 3 H, 1 ER). Tris Speaker went 3 for 5 with a double and a triple for Boston, which stranded the bases loaded in the 7th and never scored. The play rows total runs 9, RBI 9, errors 0; every run scored on an RBI play. Neither club made an error, confirmed by the play rows' rebuilt error count (NYY 0 / BOS 0). Double plays: all four DP-coded rows match the printed GIDP totals (New York 2, Boston 2): David Ortiz 5-4-3 in the 3rd, Alex Rodriguez 4-6-3 in the 4th, Aaron Judge 6-4-3 in the 5th, and Tris Speaker 6-4-3 in the 5th, so there is no GIDP-practice divergence to document in this game. There were no stolen bases, no caught stealings, no wild pitches and no passed balls. The game's one hit batsman was Jimmie Foxx, hit by Gomez in the 6th. No substitute batted for either club; the only change in the game was Boston's pitching change to Stanley in the 7th."
+  },
+  {
+   "id": "F-01-G4",
+   "date": "2026-12-12",
+   "away": "NYY",
+   "home": "BOS",
+   "away_name": "New York Yankees",
+   "home_name": "Boston Red Sox",
+   "away_runs": 5,
+   "home_runs": 4,
+   "winner": "NYY",
+   "recap": "New York beat Boston 5-4 in Game 4 of the Grand Final at Fenway Park to take a 3-1 series lead. Ron Guidry took the win and was the export's Player of the Game (8.0 IP, 34 BF, 7 H, 4 ER, 3 BB, 13 SO, 2 HR). New York scored all five of its runs in the 3rd off Smoky Joe Wood: Willie Randolph and Derek Jeter singled, Babe Ruth singled to center to score Randolph (the decisive play of the game), Lou Gehrig walked, Mickey Mantle singled to left to score Jeter, Alex Rodriguez singled to left to score Ruth and Gehrig, and Yogi Berra singled to center to score Mantle. Wood took the loss with a complete game (9.0 IP, 43 BF, 12 H, 5 ER, 6 BB, 9 SO). Boston got on the board in the 7th on Dwight Evans's solo home run off Guidry, and closed to 5-4 in the 8th: Tris Speaker doubled, Dustin Pedroia doubled him home, and Ted Williams hit a two-run home run. Stengel left the fatigued Guidry in for the 8th and he finished the inning, striking out Boggs to end it, and Mariano Rivera threw a perfect 9th (1.0 IP, 3 BF, 0 H, 0 ER) to earn the save. Derek Jeter went 3 for 3 with a double and two walks for New York; Dwight Evans went 2 for 4 with a home run for Boston. The play rows total runs 9, RBI 9, errors 0; every run scored on an RBI play. Neither club made an error, confirmed by the play rows' rebuilt error count (NYY 0 / BOS 0). Double plays: the one DP-coded row matches the printed GIDP totals (New York 1, Boston 0): Alex Rodriguez 6-4-3 in the 7th, so there is no GIDP-practice divergence to document in this game. There were no stolen bases, no caught stealings, no wild pitches, no passed balls and no hit batsmen. Substitutes: Bernie Williams replaced Joe DiMaggio in center field for the 7th and batted once, flying out in the 9th; every other change was on the mound."
   }
  ],
  "undated": [],
@@ -830,6 +842,13 @@
     "team": "BOS",
     "k": 14,
     "ip": "7.1"
+   },
+   {
+    "game": "F-01-G4",
+    "name": "Ron Guidry",
+    "team": "NYY",
+    "k": 13,
+    "ip": "8.0"
    },
    {
     "game": "L1-05-G2",
