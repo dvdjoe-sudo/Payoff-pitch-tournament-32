@@ -38,6 +38,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Max Scherzer (Washington Nationals), L1-02-G1: 10 K in 7.0 IP.
 - Fergie Jenkins (Chicago Cubs), L4-02-G6: 10 K in 8.0 IP.
 - Don Drysdale (Los Angeles Dodgers), L5-02-G4: 10 K in 9.0 IP.
+- Dazzy Vance (Los Angeles Dodgers), L8-01-G3: 10 K in 9.0 IP.
 - Smoky Joe Wood (Boston Red Sox), R1-03-G4: 10 K in 6.2 IP.
 - Dizzy Dean (St. Louis Cardinals), R1-05-G2: 10 K in 6.0 IP.
 - Gaylord Perry (San Francisco Giants), W3-02-G4: 10 K in 9.0 IP.
