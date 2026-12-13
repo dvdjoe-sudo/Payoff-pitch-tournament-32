@@ -15,8 +15,8 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
 | Shohei Ohtani | Los Angeles Dodgers | 151.0 | 87 | 25 | 33 | 13 |
 | Ken Boyer | St. Louis Cardinals | 149.5 | 83 | 31 | 27 | 11 |
+| Babe Ruth | New York Yankees | 148.5 | 79 | 28 | 31 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
-| Babe Ruth | New York Yankees | 145.5 | 76 | 28 | 31 | 12 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
 | Jackie Robinson | Los Angeles Dodgers | 140.5 | 73 | 29 | 27 | 5 |
 | Zack Wheat | Los Angeles Dodgers | 135.5 | 82 | 23 | 24 | 6 |
@@ -58,9 +58,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Lindy McDaniel | St. Louis Cardinals | 60.8 | 2 | 35.1 | 29 | 21 |
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
+| Mariano Rivera | New York Yankees | 56.9 | 8 | 8.1 | 8 | 2 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
-| Mariano Rivera | New York Yankees | 48.7 | 7 | 7.1 | 5 | 2 |
 | Kenley Jansen | Los Angeles Dodgers | 48.6 | 3 | 18.1 | 26 | 9 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
