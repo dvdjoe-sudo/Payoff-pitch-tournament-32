@@ -9,7 +9,7 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Player | Team | Pts | TB | R | RBI | HR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
-| Duke Snider | Los Angeles Dodgers | 173.0 | 101 | 33 | 29 | 13 |
+| Duke Snider | Los Angeles Dodgers | 175.0 | 102 | 34 | 29 | 13 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
@@ -18,10 +18,10 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | Babe Ruth | New York Yankees | 148.5 | 79 | 28 | 31 | 12 |
 | Frank Thomas | Chicago White Sox | 148.5 | 87 | 23 | 30 | 11 |
 | Joe Jackson | Chicago White Sox | 142.0 | 81 | 30 | 23 | 5 |
-| Jackie Robinson | Los Angeles Dodgers | 140.5 | 73 | 29 | 27 | 5 |
-| Zack Wheat | Los Angeles Dodgers | 135.5 | 82 | 23 | 24 | 6 |
-| Mookie Betts | Los Angeles Dodgers | 134.0 | 75 | 26 | 26 | 8 |
-| Roy Campanella | Los Angeles Dodgers | 134.0 | 81 | 24 | 27 | 11 |
+| Jackie Robinson | Los Angeles Dodgers | 141.5 | 74 | 29 | 27 | 5 |
+| Roy Campanella | Los Angeles Dodgers | 140.0 | 85 | 25 | 28 | 12 |
+| Zack Wheat | Los Angeles Dodgers | 137.5 | 84 | 23 | 24 | 6 |
+| Mookie Betts | Los Angeles Dodgers | 135.5 | 76 | 26 | 26 | 8 |
 | Bill Freehan | Detroit Tigers | 129.5 | 73 | 23 | 29 | 9 |
 
 ## Cy Young
@@ -31,9 +31,9 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Player | Team | Pts | IP | W | K | ER |
 | --- | --- | --- | --- | --- | --- | --- |
 | Bob Gibson | St. Louis Cardinals | 96.9 | 82.0 | 7 | 63 | 24 |
+| Sandy Koufax | Los Angeles Dodgers | 81.9 | 77.2 | 4 | 70 | 23 |
+| Pedro Martinez | Boston Red Sox | 80.1 | 65.0 | 4 | 74 | 19 |
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
-| Pedro Martinez | Boston Red Sox | 73.7 | 58.0 | 4 | 68 | 17 |
-| Sandy Koufax | Los Angeles Dodgers | 69.5 | 72.0 | 3 | 65 | 23 |
 | Don Drysdale | Los Angeles Dodgers | 68.9 | 57.2 | 4 | 47 | 15 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
 | Roger Clemens | Boston Red Sox | 64.4 | 54.2 | 4 | 62 | 20 |
@@ -59,9 +59,9 @@ Pitchers with zero starts. 5×SV + 2×IP + 0.4×K − 1.5×ER.
 | Ryan Helsley | St. Louis Cardinals | 60.1 | 2 | 27.2 | 17 | 8 |
 | Aroldis Chapman | Cincinnati Reds | 57.4 | 6 | 14.1 | 23 | 7 |
 | Mariano Rivera | New York Yankees | 56.9 | 8 | 8.1 | 8 | 2 |
+| Kenley Jansen | Los Angeles Dodgers | 55.6 | 4 | 19.1 | 26 | 9 |
 | Lee Smith | Chicago Cubs | 52.8 | 5 | 12.0 | 17 | 2 |
 | Clem Labine | Los Angeles Dodgers | 50.2 | 2 | 25.0 | 28 | 14 |
-| Kenley Jansen | Los Angeles Dodgers | 48.6 | 3 | 18.1 | 26 | 9 |
 | Craig Kimbrel | Atlanta Braves | 46.9 | 6 | 7.0 | 11 | 1 |
 | Willie Hernandez | Detroit Tigers | 45.2 | 3 | 17.0 | 13 | 6 |
 | Hoyt Wilhelm | San Francisco Giants | 41.1 | 1 | 21.1 | 21 | 10 |
