@@ -10,9 +10,9 @@ Hitters. Total bases + R + RBI + SB + 0.5×BB + 0.5×HBP − CS. Total bases = H
 | --- | --- | --- | --- | --- | --- | --- |
 | Duke Snider | Los Angeles Dodgers | 192.0 | 111 | 36 | 33 | 14 |
 | Stan Musial | St. Louis Cardinals | 183.5 | 104 | 32 | 32 | 7 |
+| Babe Ruth | New York Yankees | 174.0 | 91 | 32 | 38 | 14 |
 | Rogers Hornsby | St. Louis Cardinals | 173.0 | 96 | 31 | 34 | 8 |
 | Albert Pujols | St. Louis Cardinals | 170.5 | 90 | 38 | 30 | 9 |
-| Babe Ruth | New York Yankees | 159.0 | 83 | 29 | 35 | 12 |
 | Ozzie Smith | St. Louis Cardinals | 155.5 | 81 | 32 | 26 | 3 |
 | Shohei Ohtani | Los Angeles Dodgers | 154.5 | 88 | 27 | 33 | 13 |
 | Jackie Robinson | Los Angeles Dodgers | 151.0 | 81 | 29 | 28 | 5 |
@@ -37,14 +37,14 @@ Pitchers with at least one start. IP + 0.4×K + 5×W − 1.5×ER − 0.3×BB. IP
 | Jim Palmer | Baltimore Orioles | 74.6 | 68.0 | 6 | 48 | 24 |
 | Clayton Kershaw | Los Angeles Dodgers | 72.3 | 58.2 | 5 | 54 | 17 |
 | Don Drysdale | Los Angeles Dodgers | 70.7 | 64.0 | 4 | 53 | 19 |
+| Lefty Gomez | New York Yankees | 68.8 | 49.1 | 4 | 55 | 11 |
 | Greg Maddux | Atlanta Braves | 66.3 | 50.0 | 5 | 33 | 13 |
-| Cy Young | Boston Red Sox | 64.8 | 49.1 | 4 | 42 | 12 |
 | Ed Walsh | Chicago White Sox | 64.3 | 61.0 | 5 | 50 | 24 |
 | Red Faber | Chicago White Sox | 62.4 | 56.1 | 5 | 33 | 19 |
+| Cy Young | Boston Red Sox | 59.9 | 56.0 | 4 | 46 | 20 |
 | Christy Mathewson | San Francisco Giants | 59.0 | 58.0 | 4 | 56 | 25 |
 | Lefty Grove | Philadelphia Athletics | 57.1 | 47.1 | 5 | 40 | 18 |
 | Orel Hershiser | Los Angeles Dodgers | 54.5 | 49.2 | 4 | 43 | 19 |
-| Warren Spahn | Atlanta Braves | 51.9 | 50.0 | 5 | 30 | 21 |
 
 ## Reliever
 

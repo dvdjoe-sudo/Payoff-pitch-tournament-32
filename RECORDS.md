@@ -24,6 +24,7 @@ A start of at least 9 innings (27 outs) with 0 hits.
 - Lefty Grove (Boston Red Sox), L8-01-G5: 12 K in 8.0 IP.
 - Jacob deGrom (New York Mets), R1-12-G3: 12 K in 6.0 IP.
 - Hal Newhouser (Detroit Tigers), W3-04-G1: 12 K in 9.0 IP.
+- Lefty Gomez (New York Yankees), F-01-G3: 11 K in 9.0 IP.
 - Grover Cleveland Alexander (Philadelphia Phillies), L1-01-G3: 11 K in 7.2 IP.
 - Lefty Grove (Philadelphia Athletics), L1-03-G1: 11 K in 9.0 IP.
 - Walter Johnson (Minnesota Twins), L2-04-G1: 11 K in 9.0 IP.
